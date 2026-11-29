@@ -1,0 +1,210 @@
+{
+ "slug": "20261129-v2-ig",
+ "format": "品項連發",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.0,
+ "end_y": 0.1,
+ "caption_y": 0.22,
+ "caption_size": 72,
+ "hook": {
+  "stack": [
+   "台中北區",
+   "四盤肉",
+   "你先夾第幾盤？"
+  ]
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.77,
+   "end": 3.97,
+   "text": "1",
+   "size": 190,
+   "color": "0xF5C518",
+   "y": 0.17
+  },
+  {
+   "start": 4.33,
+   "end": 5.53,
+   "text": "2",
+   "size": 190,
+   "color": "0xF5C518",
+   "y": 0.17
+  },
+  {
+   "start": 5.89,
+   "end": 7.09,
+   "text": "3",
+   "size": 190,
+   "color": "0xF5C518",
+   "y": 0.17
+  },
+  {
+   "start": 7.45,
+   "end": 8.65,
+   "text": "4",
+   "size": 190,
+   "color": "0xF5C518",
+   "y": 0.17
+  },
+  {
+   "start": 9.01,
+   "end": 10.41,
+   "text": "關西風 糖先下"
+  },
+  {
+   "start": 10.61,
+   "end": 12.61,
+   "text": "肉貼著糖 先煎"
+  },
+  {
+   "start": 15.89,
+   "end": 18.09,
+   "text": "第一鍋 店員幫你開"
+  },
+  {
+   "start": 18.66,
+   "end": 20.66,
+   "text": "醬色 起鍋"
+  },
+  {
+   "start": 21.28,
+   "end": 22.68,
+   "text": "滾一圈蛋汁"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 8.66,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/sizzle.wav",
+   "at": 10.71,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/sparkle.wav",
+   "at": 22.33,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/shutter.wav",
+   "at": 27.13,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1ELPx9KCHf8yskYTBbxGfblXTLLRVeRA9",
+   "start": 92.4,
+   "end": 94.4,
+   "speed": 0.75,
+   "tag": "淋醬油",
+   "punch": true,
+   "gain_db": 6
+  },
+  {
+   "id": "1xxN4W_4NOr3O5-S4n3IAiZze844xg5RF",
+   "start": 0.2,
+   "end": 1.76,
+   "speed": 1.0,
+   "tag": "雪花盤"
+  },
+  {
+   "id": "1DHgMvkQNMEdWVSrf__uNXgEcf2yEI_7L",
+   "start": 0.4,
+   "end": 1.96,
+   "speed": 1.0,
+   "tag": "厚切盤",
+   "crop_bottom": 0.27,
+   "push": true
+  },
+  {
+   "id": "1I5kptLYCnEYrWSc9YE05FvNDemMwEJcx",
+   "start": 0.2,
+   "end": 1.76,
+   "speed": 1.0,
+   "tag": "油花盤",
+   "crop_top": 0.1,
+   "push": true
+  },
+  {
+   "id": "1_mq-7jcyrqEkYI2GrVOZeThSXHYvWFal",
+   "start": 0.5,
+   "end": 2.06,
+   "speed": 1.0,
+   "tag": "紅白盤",
+   "crop_top": 0.16,
+   "push": true
+  },
+  {
+   "id": "1RJ150Fx268_YwD5Tt81rzcp9JcZaHXZh",
+   "start": 2.0,
+   "end": 3.05,
+   "speed": 0.7,
+   "tag": "下糖"
+  },
+  {
+   "id": "1RJ150Fx268_YwD5Tt81rzcp9JcZaHXZh",
+   "start": 11.9,
+   "end": 13.6,
+   "speed": 0.7,
+   "tag": "下肉",
+   "gain_db": 5
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 84.4,
+   "end": 86.4,
+   "speed": 0.7,
+   "tag": "醬汁滾",
+   "gain_db": 5
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 89.6,
+   "end": 91.2,
+   "speed": 0.6,
+   "tag": "翻肉",
+   "gain_db": 4
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 97.0,
+   "end": 98.8,
+   "speed": 0.65,
+   "tag": "夾起",
+   "gain_db": 3
+  },
+  {
+   "id": "1nFNUQ6Sif7jbD-WoZveKSjmtTIsDOokm",
+   "start": 4.6,
+   "end": 10.9,
+   "speed": 0.7,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.38,
+    "w": 0.7
+   }
+  }
+ ],
+ "copy": {
+  "ig": "四盤肉一上桌，小編的選擇困難症又發作了。\n今天四盤肉輪流上場，關西風的吃法：糖先下鍋，肉貼著糖煎，醬油最後才淋。\n第一鍋店員桌邊幫你開，之後換你自己慢慢煮，起鍋再滾一圈蛋汁。\n1 到 4，你會先夾第幾盤？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "四盤肉輪流上，小編選擇困難又犯了｜台中北區健行路的關西風壽喜燒，1 到 4 你先夾第幾盤？ #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
