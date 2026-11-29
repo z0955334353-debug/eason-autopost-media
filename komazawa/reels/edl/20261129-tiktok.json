@@ -1,0 +1,210 @@
+{
+ "slug": "20261129-tiktok",
+ "format": "品項連發",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.0,
+ "end_y": 0.1,
+ "caption_y": 0.22,
+ "caption_size": 76,
+ "hook": {
+  "stack": [
+   "健行路上",
+   "四盤肉",
+   "先夾哪一盤？"
+  ]
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "健行路837號",
+  "最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.65,
+   "end": 5.25,
+   "text": "油花紋路 都看得到"
+  },
+  {
+   "start": 7.0,
+   "end": 8.4,
+   "text": "關西風 糖先下"
+  },
+  {
+   "start": 8.5,
+   "end": 10.4,
+   "text": "醬油 最後才淋"
+  },
+  {
+   "start": 10.5,
+   "end": 12.4,
+   "text": "甜鹹醬汁 滾起來了"
+  },
+  {
+   "start": 12.6,
+   "end": 14.9,
+   "text": "第一鍋 店員幫你開"
+  },
+  {
+   "start": 17.62,
+   "end": 20.02,
+   "text": "醬色 裹滿整片"
+  },
+  {
+   "start": 20.52,
+   "end": 22.32,
+   "text": "起鍋 滾一圈蛋汁"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 6.65,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/sizzle.wav",
+   "at": 0.3,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/sparkle.wav",
+   "at": 20.72,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/shutter.wav",
+   "at": 24.1,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1H2UAo1IuGBQWXiDipu4fmr1VnhnlGpri",
+   "start": 10.0,
+   "end": 12.5,
+   "speed": 1.0,
+   "tag": "下肉",
+   "zoom": {
+    "x": 0.6,
+    "y": 0.5,
+    "w": 0.7
+   },
+   "punch": true,
+   "gain_db": 5
+  },
+  {
+   "id": "1xxN4W_4NOr3O5-S4n3IAiZze844xg5RF",
+   "start": 0.2,
+   "end": 1.3,
+   "speed": 1.0,
+   "tag": "雪花盤"
+  },
+  {
+   "id": "1DHgMvkQNMEdWVSrf__uNXgEcf2yEI_7L",
+   "start": 0.4,
+   "end": 1.5,
+   "speed": 1.0,
+   "tag": "厚切盤",
+   "push": true
+  },
+  {
+   "id": "1I5kptLYCnEYrWSc9YE05FvNDemMwEJcx",
+   "start": 0.2,
+   "end": 1.3,
+   "speed": 1.0,
+   "tag": "油花盤",
+   "push": true
+  },
+  {
+   "id": "1_mq-7jcyrqEkYI2GrVOZeThSXHYvWFal",
+   "start": 0.5,
+   "end": 1.6,
+   "speed": 1.0,
+   "tag": "紅白盤",
+   "push": true
+  },
+  {
+   "id": "1RJ150Fx268_YwD5Tt81rzcp9JcZaHXZh",
+   "start": 2.0,
+   "end": 3.05,
+   "speed": 0.7,
+   "tag": "下糖"
+  },
+  {
+   "id": "1ELPx9KCHf8yskYTBbxGfblXTLLRVeRA9",
+   "start": 92.9,
+   "end": 94.4,
+   "speed": 0.75,
+   "tag": "淋醬油",
+   "gain_db": 6
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 84.6,
+   "end": 86.0,
+   "speed": 0.7,
+   "tag": "醬汁滾",
+   "gain_db": 5
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 89.0,
+   "end": 90.6,
+   "speed": 0.65,
+   "tag": "翻肉",
+   "gain_db": 4
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 94.6,
+   "end": 96.2,
+   "speed": 0.65,
+   "tag": "醬汁肉",
+   "gain_db": 4
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 97.4,
+   "end": 99.8,
+   "speed": 0.8,
+   "tag": "夾起",
+   "gain_db": 3
+  },
+  {
+   "id": "1nFNUQ6Sif7jbD-WoZveKSjmtTIsDOokm",
+   "start": 5.6,
+   "end": 7.4,
+   "speed": 0.75,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.42,
+    "w": 0.7
+   }
+  },
+  {
+   "id": "1nFNUQ6Sif7jbD-WoZveKSjmtTIsDOokm",
+   "start": 7.4,
+   "end": 10.9,
+   "speed": 0.8,
+   "tag": "蛋汁肉",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.42,
+    "w": 0.7
+   }
+  }
+ ],
+ "copy": {
+  "ig": "小編每天都說「只是來拍個素材」，鏡頭一放下，手就自己伸出去了。\n今天四盤肉一字排開，油花紋路都看得到。\n關西風的吃法：糖先下鍋，整片肉貼著糖煎，醬油最後才淋。\n第一鍋店員桌邊幫你開，之後換你自己慢慢煮，起鍋再滾一圈蛋汁。\n這四盤，你會先夾哪一盤？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "小編拍完這四盤，手已經不受控制往鍋裡伸｜台中北區健行路的關西風壽喜燒 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
