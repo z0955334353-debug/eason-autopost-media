@@ -38,6 +38,7 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
 警告（11/14 加）：clip 可選填 "nofood": true（沒有能吃的東西：空鍋、木桶、招牌、店門…）與 "tag": "倒醬油"（動作名稱）；
   前 10 秒 nofood > 1.5 秒、全片 nofood > 3 秒、同一 tag 在不相鄰的位置再出現、-ig 片段合計不在 30～35 秒（-tiktok 27～32 秒）都會印⚠️。
 警告（11/26 加）：同一支原片隔 2 刀以上再用、或相鄰刀時間倒退（warn_source）。
+警告（11/29 加）：tag 以「盤」結尾（雪花盤、厚切盤…）都算靜態展示（品項連發型連續上限放寬到 4.5 秒）；字幕亮黃 0xF5C518 且字級 > 120 印⚠️。
 警告（11/27 加）：二選一型在最後一句問句之後，沒有 tag 含「原味」與「沾蛋」各 ≥ 0.8 秒的刀（warn_choice）。
 警告（11/15 加）：第一刀標了 nofood 會印⚠️（第一格一定要是食物）；slug 含 "-short"（單品快版，額外加做、不取代 IG／抖音主片）片段合計不在 7～15 秒會印⚠️。
 警告（11/16 加）：同一支原片、原片時間相隔不到 4 秒的兩刀（不論相不相鄰）印⚠️「可能同一動作切兩次」；兩刀標了不同 tag 就不算。
@@ -179,6 +180,9 @@ def warn_pacing(e):
         msgs.append(f"開場同一場景連續 {t:.1f} 秒才換畫面（高流量片 1～2 秒就切到食物），開場那刀剪到 3 秒內")
     for cap in e.get("captions", []):
         d = float(cap["end"]) - float(cap["start"])
+        if str(cap.get("color", "")).upper() == "0XF5C518" and int(cap.get("size", 0)) > 120:
+            # 11/29 檢討：品項連發的「1 2 3 4」190 級亮黃大字蓋在肉盤上方；老闆 11/23：重點字用品牌暗金色、不用刺眼亮黃
+            msgs.append(f"字幕「{cap.get('text', '')}」{cap.get('size')} 級亮黃大字：老闆 11/23 重點字用暗金、不刺眼，字級 ≤ 120、改 0xC9A45C")
         if d > 4.55:
             msgs.append(f"字幕「{cap.get('text', '')}」掛了 {d:.1f} 秒，超過 4.5 秒：畫面換了字也要換，或縮短那段")
     for m in msgs:
@@ -433,8 +437,13 @@ def warn_static(e, limit=1.6, run_limit=3.0):
     """11/24 檢討：IG v1 生和牛盤 2 秒＋配菜吧 5 秒（3 秒同一格不動），像在看照片，不是「越看越想吃」。
     靜態展示 tag 單刀 > limit 秒且沒加 push、或相鄰靜態刀合計 > run_limit 秒，印⚠️。只印不擋，回傳警告清單（測試用）。"""
     msgs, run_t, run_start = [], 0.0, None
+    # 11/29 檢討：品項連發「雪花盤／厚切盤／油花盤／紅白盤」4 刀生肉盤 6.2 秒，tag 不在清單裡沒抓到 → tag 以「盤」結尾一律算靜態展示；
+    # 品項連發型本來就要連發，放寬到 4.5 秒（3 盤），第 4 盤前要插一刀鍋裡的動作
+    if "品項" in str(e.get("format", "")):
+        run_limit = max(run_limit, 4.5)
     for i, c in enumerate(e.get("clips", []) + [{}]):
-        st = canon(c.get("tag")) in STATIC_TAGS or c.get("tag") in STATIC_TAGS
+        tg = str(c.get("tag") or "")
+        st = canon(c.get("tag")) in STATIC_TAGS or tg in STATIC_TAGS or (tg.endswith("盤") and "端" not in tg)
         d = clip_dur(c) if c else 0.0
         if st and d > limit + 0.01 and not c.get("push"):
             msgs.append(f"第 {i + 1} 刀「{c.get('tag')}」靜止展示 {d:.1f} 秒：剪到 1.5 秒內，或加 \"push\": true 慢慢推近")
@@ -443,7 +452,7 @@ def warn_static(e, limit=1.6, run_limit=3.0):
             run_start = i + 1 if run_start is None else run_start
         else:
             if run_t > run_limit + 0.01:
-                msgs.append(f"第 {run_start}～{i} 刀連續靜態展示（盤、菜吧）合計 {run_t:.1f} 秒 > {run_limit:.0f} 秒：中間插一刀鍋裡的動作")
+                msgs.append(f"第 {run_start}～{i} 刀連續靜態展示（盤、菜吧）合計 {run_t:.1f} 秒 > {run_limit:g} 秒：中間插一刀鍋裡的動作")
             run_t, run_start = 0.0, None
     for m in msgs:
         print("⚠️ " + m)
