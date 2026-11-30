@@ -72,6 +72,7 @@ TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tone
 # 老闆 2026-11-23：舊版調色太弱，肉還是死白／偏冷 → 先把冷白燈校成暖色溫，再加飽和、對比、暖色（店內白光燈拍的素材都要）
 # 老闆 2026-11-23 17:30：重調色把和牛油花紋路吃掉 → 改輕微校正：只把冷白燈拉回一點點暖、對比飽和幾乎不動，紋路優先
 GRADE = "colortemperature=temperature=5900:mix=0.6,eq=contrast=1.04:saturation=1.04"
+# 老闆 2026-11-30：「不要調顏色」→ 預設完全不調色（GRADE 不套用）；只保留 HDR 轉一般色彩（不轉上傳後會變灰變淡），剪輯單也不准再開 "grade": true
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]
 
 
@@ -585,7 +586,7 @@ def main(edl_path):
             pd = max(0.1, dur / speed)
             base = (f"{base},scale=w='{W}*(1+{amt}*min(1,t/{pd:.3f}))':h='{H}*(1+{amt}*min(1,t/{pd:.3f}))':eval=frame:flags=lanczos,"
                     f"crop={W}:{H},setsar=1")
-        if e.get("grade", True):
+        if False and e.get("grade", True):  # 11/30 老闆：不要調色，永久關閉
             base = f"{base},{GRADE}"
         ok = False
         if hdr:  # iPhone 的 HDR（HLG）影片要轉成一般色彩，不然上傳後會變灰變淡
