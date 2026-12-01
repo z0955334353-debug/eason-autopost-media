@@ -1,72 +1,56 @@
 {
-  "id": "2026-12-01-晚上",
+  "id": "2026-12-01-美股盤",
   "date": "2026-12-01",
-  "slot": "晚上",
+  "slot": "美股盤",
   "account": "@eason55058",
   "items": [
     {
-      "username": "wnf.lifestyle",
-      "url": "https://www.threads.com/@wnf.lifestyle/post/DgTuK-zkxF0",
-      "summary": "美股 12/6 起開放台灣白天交易，網友笑說要賭整天賠整天",
-      "traffic": "1,299",
-      "comments": "156",
-      "comment": "交易時間變長，不代表機會變多，只代表能犯錯的時段變多。我自己會先寫好哪幾個小時「絕對不看盤」，紀律比開盤時間更重要。"
+      "username": "edn0420",
+      "url": "https://www.threads.com/@edn0420/post/DgWbupLo5ti",
+      "summary": "經濟日報兩週內從「天崩開局」寫到「直衝五萬點」的標題梗，大家在笑報紙反指標",
+      "traffic": 4647,
+      "comments": 401,
+      "comment": "同一份報紙兩週內從天崩寫到直衝，最誠實的其實是K線本身。標題是跟著價格跑的，所以我看盤從來不先看頭條。"
     },
     {
-      "username": "dr.agree88",
-      "url": "https://www.threads.com/@dr.agree88/post/DgZ94lCHZ8j",
-      "summary": "輝達要把算力搬上太空，作者說手上兩檔最近很軟、希望升空一下",
-      "traffic": "252",
-      "comments": "7",
-      "comment": "題材飛得越遠，我反而越會回頭看週線有沒有站回均線。故事負責點火，價格結構才決定火能燒多久。"
+      "username": "yang41235",
+      "url": "https://www.threads.com/@yang41235/post/DgWcv3PEkBO",
+      "summary": "自嘲「別人看好我不冒險」，結果精準在手上股票漲停前停損出場",
+      "traffic": 577,
+      "comments": 98,
+      "comment": "這種精準度如果反過來用就無敵了😂 說真的，照計劃停損不算錯，最痛的是看著一片大好才出場，那是情緒在按鍵，不是規則。"
     },
     {
-      "username": "waysheng",
-      "url": "https://www.threads.com/@waysheng/post/DgXqSrrkt87",
-      "summary": "費半、美光大噴，輝達卻在跌，台灣晚上的期貨跟著翻綠的盤勢梗文",
-      "traffic": "244",
-      "comments": "12",
-      "comment": "白天辦桌、晚上續攤，最怕隔天才發現帳單是自己付的🤣 主力族群走不同調的時候，我會先看量有沒有跟上，再決定要不要相信那根紅K。"
+      "username": "q7581280",
+      "url": "https://www.threads.com/@q7581280/post/DgY7ECqkzCl",
+      "summary": "問「不知道停損的股民有什麼心得」，留言區大家在分享凹單血淚",
+      "traffic": 418,
+      "comments": 160,
+      "comment": "心得就是：虧10%要漲11%才回得來，虧50%要漲100%。教學生時我最常講，停損不是認輸，是把回得來的機會留給自己。"
     },
     {
-      "username": "bruce_love_invest_00631l_tw",
-      "url": "https://www.threads.com/@bruce_love_invest_00631l_tw/post/DgZArjUH6MV",
-      "summary": "爸爸替兒子定期定額，一個月經歷恐慌抄底，兒子什麼都不知道反而最穩",
-      "traffic": "218",
-      "comments": "56",
-      "comment": "定期定額最強的地方不是買在低點，是買的人根本不知道今天是低點😂 教學生時我最常講：最好的風控，有時就是把手機放遠一點。"
+      "username": "tvbslivenews",
+      "url": "https://www.threads.com/@tvbslivenews/post/DgaG-FagjhK",
+      "summary": "TVBS 快訊：今晚台指期夜盤衝高，輝達盤前大漲超過 4%（1 小時前，還在發酵）",
+      "traffic": 274,
+      "comments": 10,
+      "comment": "盤前4%看起來很香，但盤前量很薄，跳空常常被回補。我自己的習慣是等美股開盤後第一根30分K收完再判斷。"
     },
     {
-      "username": "vfann___",
-      "url": "https://www.threads.com/@vfann___/post/DgZ-h5VkvAE",
-      "summary": "列出四檔高股息存股名單，發誓不再亂換、不追高殺低",
-      "traffic": "117",
-      "comments": "10",
-      "comment": "名單定下來最難的不是選，是三年後還守得住。建議把「什麼情況才調整」也先寫進筆記，未來心動的時候就有東西可以對照。"
+      "username": "elepabc",
+      "url": "https://www.threads.com/@elepabc/post/DgY6xjSI-xF",
+      "summary": "一堆利空消息（空單、聽證會、非農、升息）結果都沒事，上週停損的人哭說自己是冤大頭",
+      "traffic": 227,
+      "comments": 37,
+      "comment": "被消息面來回甩的感覺我懂😂 利空出盡反而走強是很常見的劇本。上週停損不見得錯，比較該檢討的是買的位置離停損太遠，一甩就得認。"
     },
     {
-      "username": "ian._.02_19",
-      "url": "https://www.threads.com/@ian._.02_19/post/DgZ5Q8Dkj0G",
-      "summary": "輝達盤前漲 5%，接著有黃仁勳閉門會議和 GTC",
-      "traffic": "109",
-      "comments": "3",
-      "comment": "盤前一口氣跳 5%，後面閉門會議跟 GTC 連著來，等於一晚兩次事件風險。我做指標時發現，這種跳空日開盤前半小時的量價最容易騙人。"
-    },
-    {
-      "username": "_kimtamine",
-      "url": "https://www.threads.com/@_kimtamine/post/DgZ0HfEE4rG",
-      "summary": "存了 200 張月配息標的，開始懷疑領息卻跌價到底有沒有變有錢",
-      "traffic": "38",
-      "comments": "42",
-      "comment": "你已經想到最關鍵的那一步：看總報酬，不看配息金額。每年底把「市值＋累積領到的息－投入本金」算一次，答案會比任何人的意見都清楚。"
-    },
-    {
-      "username": "aistock2498",
-      "url": "https://www.threads.com/@aistock2498/post/DgXVBTwEqrg",
-      "summary": "槓桿型存股日記，目標一億，最近隨反彈持續回血",
-      "traffic": "56",
-      "comments": "3",
-      "comment": "槓桿型拿來長抱，最考驗的從來不是選擇，是回檔三成時還睡不睡得著。能把每天的損益公開記錄下來，這份紀律本身就很少見。"
+      "username": "s31f_du311",
+      "url": "https://www.threads.com/@s31f_du311/post/DgUap7MjqHe",
+      "summary": "韓國散戶上週瘋買 3 倍做多半導體跟那斯達克槓桿商品，作者說是凹單想回本的心理",
+      "traffic": 187,
+      "comments": 22,
+      "comment": "凹單回本最怕的不是方向錯，是3倍槓桿的波動耗損：指數來回震盪回到原點，3倍商品可能已經少一截。這種東西是拿來短打的，不是拿來等解套的。"
     }
   ]
 }
