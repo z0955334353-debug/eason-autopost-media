@@ -1,15 +1,31 @@
 {
-  "id": "2026-11-27-afternoon",
-  "date": "2026-11-27",
-  "slot": "下午",
+  "id": "2026-12-01-noon",
+  "date": "2026-12-01",
+  "slot": "中午",
   "items": [
     {
-      "username": "chen_foodwatch",
-      "url": "https://www.threads.com/@chen_foodwatch/post/DgMfvEPIOxE",
-      "summary": "剛開始拍台中美食reels，請大家和店家留言推薦想被拍的寶藏小店",
-      "traffic": 36,
-      "comments": 73,
-      "comment": "拍reels的話，糖下鍋滋滋那聲很上鏡🎥 北區健行路駒澤屋壽喜燒晚上等你"
+      "username": "luuyu.w",
+      "url": "https://www.threads.com/@luuyu.w/post/DgRcVczn8hb",
+      "summary": "分享台中早午餐清單2.0",
+      "traffic": 4655,
+      "comments": 126,
+      "comment": "清單2.0直接收藏！早午餐歸你管，晚餐換我這個壽喜燒小編接棒🙋"
+    },
+    {
+      "username": "rita_lavie",
+      "url": "https://www.threads.com/@rita_lavie/post/DgXMxwKExv4",
+      "summary": "覺得台中早午餐吃不出特別，跪求好吃早午餐清單",
+      "traffic": 163,
+      "comments": 36,
+      "comment": "跟著一起跪等清單🐷 早午餐我幫不上忙，晚上餓了再想到駒澤屋就好🥹"
+    },
+    {
+      "username": "edina0505",
+      "url": "https://www.threads.com/@edina0505/post/DgR6isUGe8P",
+      "summary": "台中早午餐清單第二集，拼盤和義式料理，還有一家不限時",
+      "traffic": 143,
+      "comments": 4,
+      "comment": "不限時這點太懂人心！聊到一半最怕被趕，小編先默默收藏等第三集✨"
     }
   ]
 }
