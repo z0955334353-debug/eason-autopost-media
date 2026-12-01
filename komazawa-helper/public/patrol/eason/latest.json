@@ -1,48 +1,56 @@
 {
-  "id": "2026-11-27-盤後",
-  "date": "2026-11-27",
-  "slot": "盤後",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "_gracebb_",
-      "url": "https://www.threads.com/@_gracebb_/post/DgOqteKmOAe",
-      "summary": "0050 均價 74 要不要賣？聽說下週一會跌，新手求解",
-      "traffic": 328,
-      "comments": 170,
-      "comment": "「聽說下週一會跌」這種話我聽了十幾年，準的那次大家都記得，不準的沒人提。先問自己這筆錢三年內要不要用，不用的話，該顧的是扣款有沒有繼續，不是週一開盤。"
-    },
-    {
-      "username": "tetsu_chang_",
-      "url": "https://www.threads.com/@tetsu_chang_/post/DgOp_dok6uZ",
-      "summary": "那斯達克電子盤大漲 2.3%，但提醒波動劇烈，+2% 也不代表什麼",
-      "traffic": 295,
-      "comments": 31,
-      "comment": "最後一句最重要。教學生時最常講的是：單日大漲反而常出現在空頭裡，因為波動放大本身就是警訊。看到+2%先看量，再看隔天守不守得住。"
-    },
-    {
-      "username": "liuemilyliu",
-      "url": "https://www.threads.com/@liuemilyliu/post/DgO58FnHWRA",
-      "summary": "美股盤前大漲，台股卻沒反應，到底發生什麼事？",
-      "traffic": 180,
-      "comments": 62,
-      "comment": "美股昨天休市、今天又只開半天，盤前漲幅是在很薄的量上算出來的，看起來猛但參考價值有限。真正的答案要等下週一完整的交易日再說。"
-    },
-    {
-      "username": "howrrr.07",
-      "url": "https://www.threads.com/@howrrr.07/post/DgO4JvwkoPJ",
-      "summary": "11/27 盤後：波動很小，均線走平糾結，下週可能出趨勢",
-      "traffic": 136,
-      "comments": 38,
-      "comment": "均線糾結真的是暴風雨前的安靜。我做指標時發現，糾結越久，突破後第一根長K的方向越值得認真看，但假突破也最多，等收盤確認比搶第一時間重要。"
-    },
-    {
-      "username": "jeremy_hsu__",
-      "url": "https://www.threads.com/@jeremy_hsu__/post/DgOlDCViWIP",
-      "summary": "開盤加碼多單，提醒波動大要隨時停利停損",
-      "traffic": 55,
-      "comments": 11,
-      "comment": "加碼那一刻最該寫下的不是目標，是「錯了在哪裡走」。波動大的時候我會把加碼部位的停損設得比原部位更緊，讓試錯成本自己有上限。"
-    }
-  ]
+ "id": "2026-12-01-盤中",
+ "date": "2026-12-01",
+ "slot": "盤中",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "bibbycheng",
+   "url": "https://www.threads.com/@bibbycheng/post/DgXZ7Cok0M5",
+   "summary": "RSI 設 5 跟 10 抓底部的「抄底秘技」",
+   "traffic": 1229,
+   "comments": 130,
+   "comment": "RSI 短參數抓轉折很好用，但教學生時最常講的是：強勢下跌裡 RSI 可以在 15 以下躺一整週。我會等它站回 30、K 棒收回前一根高點才算數。"
+  },
+  {
+   "username": "banini31",
+   "url": "https://www.threads.com/@banini31/post/DgYzW8Xk1fM",
+   "summary": "經典猶豫文：好猶豫要不要下單",
+   "traffic": 603,
+   "comments": 379,
+   "comment": "猶豫的時候，通常是部位想下太大的訊號。我自己的習慣是先進計畫的三分之一，剩下的等盤證明給我看，心會穩很多。"
+  },
+  {
+   "username": "hamihoney",
+   "url": "https://www.threads.com/@hamihoney/post/DgYyYdgk2WP",
+   "summary": "華通連四根漲停，大家揉眼睛",
+   "traffic": 474,
+   "comments": 135,
+   "comment": "連板最難的從來不是追，是手上有的人怎麼下車。我做指標時發現，開板那根的量才是真訊號，爆量卻收不回漲停價，就要開始提防換手。"
+  },
+  {
+   "username": "tetsu_chang_",
+   "url": "https://www.threads.com/@tetsu_chang_/post/DgWStGFk50-",
+   "summary": "盤中觀察：太空題材籌碼集中、MSCI 尾盤、月線能否站穩",
+   "traffic": 411,
+   "comments": 52,
+   "comment": "MSCI 調整日尾盤那種量是被動資金換倉，不是誰在表態，拿來選股要先扣掉那根量再看。月線站不站得穩，我比較看回測時量有沒有縮。"
+  },
+  {
+   "username": "stock_glee",
+   "url": "https://www.threads.com/@stock_glee/post/DgYhXqFksyy",
+   "summary": "美股收盤速報：AI 股反彈、輝達 11 月跌 25%",
+   "traffic": 288,
+   "comments": 4,
+   "comment": "跌深反彈的第一週，我習慣先看誰帶頭而不是誰跌最多。昨晚領漲的是 Alphabet 不是輝達，資金的選擇其實已經寫在盤上了。"
+  },
+  {
+   "username": "sfy66.66",
+   "url": "https://www.threads.com/@sfy66.66/post/DgYp8_ZEkRL",
+   "summary": "早安盤前：費半漲 2.74%、夜盤卻小跌",
+   "traffic": 67,
+   "comments": 6,
+   "comment": "費半噴近 3%、晚上那盤卻沒跟上，這種背離我先當觀望訊號，不急著當利空。開盤後半小時的量，通常比前一晚的漲跌誠實。"
+  }
+ ]
 }
