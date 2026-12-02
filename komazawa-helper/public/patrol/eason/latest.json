@@ -1,40 +1,48 @@
 {
- "id": "2026-12-02-晚上",
+ "id": "2026-12-02-美股盤",
  "date": "2026-12-02",
- "slot": "晚上",
+ "slot": "美股盤",
  "account": "@eason55058",
  "items": [
   {
-   "username": "blacksunr",
-   "url": "https://www.threads.com/@blacksunr/post/Dgap9weD-Vc",
-   "summary": "11 月剛開戶的新手買了三檔高股息、打算定期定額，問方向對不對",
-   "traffic": 533,
-   "comments": 112,
-   "comment": "剛開戶就懂得先問方向，已經贏過一半的人了。這三檔都是高股息型，性質很像，等於雞蛋放進同一種籃子；定期定額之前先想清楚要的是現金流還是長期成長，挑法會差很多。"
+   "username": "harryspeaks_",
+   "url": "https://www.threads.com/@harryspeaks_/post/Dgbx75uI2FX",
+   "summary": "悼念巴菲特：1965年100美元放大盤 vs 交給波克夏的長期差距",
+   "traffic": 756,
+   "comments": 4,
+   "comment": "他留下最難學的不是選股，是「沒機會就什麼都不做」的耐心。空手也是一種部位，這句話越做越有感。致敬一代傳奇。"
   },
   {
-   "username": "jas_0603",
-   "url": "https://www.threads.com/@jas_0603/post/Dgb1OqSEcIU",
-   "summary": "全職交易者談台指期：聽 call 治標不治本，要自己學會判斷",
-   "traffic": 195,
+   "username": "mori_miki_2021",
+   "url": "https://www.threads.com/@mori_miki_2021/post/DgcHzgxmFyy",
+   "summary": "黃仁勳承認晶片流入中國的快訊出來，擔心今晚美股會大震",
+   "traffic": 326,
+   "comments": 41,
+   "comment": "標題新聞最折磨人的不是跌，是來回洗。這種晚上我只做一件事：先把部位縮到睡得著的大小，方向等開盤半小時後再說。"
+  },
+  {
+   "username": "alberttiess",
+   "url": "https://www.threads.com/@alberttiess/post/DgW2N0goKQI",
+   "summary": "大家討論：一個厲害的交易員要多久才能「悟道」",
+   "traffic": 250,
+   "comments": 99,
+   "comment": "悟道的時間不看年資，看同一個錯你犯幾次才停。我教學生最常講的是：先把每筆最大虧損寫死，剩下的才叫修行。"
+  },
+  {
+   "username": "littleblacker",
+   "url": "https://www.threads.com/@littleblacker/post/DgYpNPdoPC1",
+   "summary": "借券商錢買股被斷頭的真實算式：才跌22%，本金就少一半多",
+   "traffic": 91,
    "comments": 16,
-   "comment": "聽 call 最大的問題不是準不準，是對方出場不會通知你。我做指標時發現，同一個訊號，進場前有沒有先寫好停損條件，最後結果差最多。"
+   "comment": "算得太真實了，跌兩成多本金就剩不到一半，這就是槓桿的數學。我自己的規矩是：還沒碰到追繳線之前，停損就要先到。"
   },
   {
-   "username": "jen_71103",
-   "url": "https://www.threads.com/@jen_71103/post/DgZ9PoXGlfq",
-   "summary": "薪水梗文：房貸、定期定額、卡費一扣，錢變成長大的形狀",
-   "traffic": 35,
-   "comments": 13,
-   "comment": "「長大的形狀」這句太中了😂 我自己的順序是發薪先扣定期定額跟緊急預備金，剩下的才是生活費，反過來做每個月都會剛好花光。"
-  },
-  {
-   "username": "ayu_24520",
-   "url": "https://www.threads.com/@ayu_24520/post/Dgaiz0IE7OU",
-   "summary": "美股 AI 鏈一排全漲的梗文：輝達、SpaceX、美光、閃迪、海力士",
-   "traffic": 32,
-   "comments": 6,
-   "comment": "一整排都在噴的時候最考驗人。這五檔其實都掛在同一條 AI 供應鏈上，看起來分散，遇到同一個消息會一起動，部位大小要當成「一檔」來算才安全。"
+   "username": "__heeae",
+   "url": "https://www.threads.com/@__heeae/post/DgcHhS4msiz",
+   "summary": "輝達＋SpaceX把AI搬上太空，衛星族群同一天走出五種走勢，拆解誰真的吃到",
+   "traffic": 17,
+   "comments": 25,
+   "comment": "同一個題材走出五種表情，這段寫得太準。我做指標時發現，真被資金挑中的，回檔會量縮、守住發動那根K棒低點；沒被挑中的，一拉回就原形畢露。"
   }
  ]
 }
