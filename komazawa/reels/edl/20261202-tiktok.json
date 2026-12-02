@@ -1,0 +1,198 @@
+{
+ "slug": "20261202-tiktok",
+ "format": "情境型",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.0,
+ "end_y": 0.1,
+ "caption_y": 0.22,
+ "caption_size": 76,
+ "hook": {
+  "stack": [
+   "台中北區",
+   "半夜十二點半",
+   "還能開這一鍋"
+  ]
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "健行路837號",
+  "最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.55,
+   "end": 4.6,
+   "text": "蛋 肉 菜 先排好"
+  },
+  {
+   "start": 4.75,
+   "end": 7.63,
+   "text": "關西吃法 糖先化開"
+  },
+  {
+   "start": 7.78,
+   "end": 10.65,
+   "text": "整片肉 攤上去"
+  },
+  {
+   "start": 10.8,
+   "end": 12.79,
+   "text": "醬油 壓軸才淋"
+  },
+  {
+   "start": 12.94,
+   "end": 15.89,
+   "text": "第一輪 店員桌邊開"
+  },
+  {
+   "start": 17.14,
+   "end": 20.09,
+   "text": "咕嘟咕嘟"
+  },
+  {
+   "start": 22.54,
+   "end": 24.39,
+   "text": "起鍋 滾進蛋汁裡"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 4.45,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/sizzle.wav",
+   "at": 9.45,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/ding.wav",
+   "at": 24.49,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1Him5SJJGF4CktUaMiz9dzuHUKsz02nAC",
+   "start": 5.6,
+   "end": 7.6,
+   "speed": 1.0,
+   "tag": "打蛋",
+   "punch": true
+  },
+  {
+   "id": "13IqaUN1mtc_OnrfOYXgCOYlJ997eM33w",
+   "start": 0.3,
+   "end": 1.6,
+   "speed": 1.0,
+   "tag": "菜盤",
+   "push": true,
+   "crop_bottom": 0.2
+  },
+  {
+   "id": "1BR1ZW4-JI_AvCGgBPxhpHWBU750nbB36",
+   "start": 0.1,
+   "end": 1.5,
+   "speed": 1.0,
+   "tag": "蔬菜吧"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 2.6,
+   "end": 3.6,
+   "speed": 0.7,
+   "tag": "下糖"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 33.6,
+   "end": 35.2,
+   "speed": 1.0,
+   "tag": "冒泡"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 39.6,
+   "end": 40.9,
+   "speed": 0.8,
+   "tag": "夾肉"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 41.0,
+   "end": 42.4,
+   "speed": 1.0,
+   "tag": "下肉",
+   "gain_db": 4
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 52.4,
+   "end": 54.0,
+   "speed": 0.75,
+   "tag": "淋醬油",
+   "gain_db": 4
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 71.0,
+   "end": 72.6,
+   "speed": 0.8,
+   "tag": "翻肉",
+   "gain_db": 3
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 74.8,
+   "end": 77.0,
+   "speed": 1.0,
+   "tag": "醬色"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 79.9,
+   "end": 81.7,
+   "speed": 1.0,
+   "tag": "收汁"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 82.6,
+   "end": 84.0,
+   "speed": 1.0,
+   "tag": "吸醬"
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 84.4,
+   "end": 86.16,
+   "speed": 0.8,
+   "tag": "夾起"
+  },
+  {
+   "id": "1nFNUQ6Sif7jbD-WoZveKSjmtTIsDOokm",
+   "start": 6.6,
+   "end": 10.6,
+   "speed": 0.8,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.4,
+    "w": 0.75
+   }
+  }
+ ],
+ "copy": {
+  "ig": "說好今天要早睡，結果十二點半還在等這片肉起鍋。\n關西吃法：糖先化開，整片肉攤上去，醬油壓軸才淋。\n第一輪由店員桌邊開鍋，之後換你自己慢慢煮，起鍋再滾進蛋汁。\n你吃過最晚的一頓宵夜是幾點？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "說好要早睡，十二點半還在等這片肉起鍋｜台中北區健行路，最後入座 00:30 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
