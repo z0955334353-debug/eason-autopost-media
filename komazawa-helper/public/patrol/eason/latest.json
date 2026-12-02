@@ -1,56 +1,64 @@
 {
-  "id": "2026-12-01-美股盤",
-  "date": "2026-12-01",
-  "slot": "美股盤",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "edn0420",
-      "url": "https://www.threads.com/@edn0420/post/DgWbupLo5ti",
-      "summary": "經濟日報兩週內從「天崩開局」寫到「直衝五萬點」的標題梗，大家在笑報紙反指標",
-      "traffic": 4647,
-      "comments": 401,
-      "comment": "同一份報紙兩週內從天崩寫到直衝，最誠實的其實是K線本身。標題是跟著價格跑的，所以我看盤從來不先看頭條。"
-    },
-    {
-      "username": "yang41235",
-      "url": "https://www.threads.com/@yang41235/post/DgWcv3PEkBO",
-      "summary": "自嘲「別人看好我不冒險」，結果精準在手上股票漲停前停損出場",
-      "traffic": 577,
-      "comments": 98,
-      "comment": "這種精準度如果反過來用就無敵了😂 說真的，照計劃停損不算錯，最痛的是看著一片大好才出場，那是情緒在按鍵，不是規則。"
-    },
-    {
-      "username": "q7581280",
-      "url": "https://www.threads.com/@q7581280/post/DgY7ECqkzCl",
-      "summary": "問「不知道停損的股民有什麼心得」，留言區大家在分享凹單血淚",
-      "traffic": 418,
-      "comments": 160,
-      "comment": "心得就是：虧10%要漲11%才回得來，虧50%要漲100%。教學生時我最常講，停損不是認輸，是把回得來的機會留給自己。"
-    },
-    {
-      "username": "tvbslivenews",
-      "url": "https://www.threads.com/@tvbslivenews/post/DgaG-FagjhK",
-      "summary": "TVBS 快訊：今晚台指期夜盤衝高，輝達盤前大漲超過 4%（1 小時前，還在發酵）",
-      "traffic": 274,
-      "comments": 10,
-      "comment": "盤前4%看起來很香，但盤前量很薄，跳空常常被回補。我自己的習慣是等美股開盤後第一根30分K收完再判斷。"
-    },
-    {
-      "username": "elepabc",
-      "url": "https://www.threads.com/@elepabc/post/DgY6xjSI-xF",
-      "summary": "一堆利空消息（空單、聽證會、非農、升息）結果都沒事，上週停損的人哭說自己是冤大頭",
-      "traffic": 227,
-      "comments": 37,
-      "comment": "被消息面來回甩的感覺我懂😂 利空出盡反而走強是很常見的劇本。上週停損不見得錯，比較該檢討的是買的位置離停損太遠，一甩就得認。"
-    },
-    {
-      "username": "s31f_du311",
-      "url": "https://www.threads.com/@s31f_du311/post/DgUap7MjqHe",
-      "summary": "韓國散戶上週瘋買 3 倍做多半導體跟那斯達克槓桿商品，作者說是凹單想回本的心理",
-      "traffic": 187,
-      "comments": 22,
-      "comment": "凹單回本最怕的不是方向錯，是3倍槓桿的波動耗損：指數來回震盪回到原點，3倍商品可能已經少一截。這種東西是拿來短打的，不是拿來等解套的。"
-    }
-  ]
+ "id": "2026-12-02-盤中",
+ "date": "2026-12-02",
+ "slot": "盤中",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "benjaminmarketlab",
+   "url": "https://www.threads.com/@benjaminmarketlab/post/DgZ8oMwn0tE",
+   "summary": "輝達在黃仁勳國會聽證前盤前連發CrowdStrike、SpaceX、Cerebras等一串合作，作者質疑是給聽證會的下馬威",
+   "traffic": 1106,
+   "comments": 37,
+   "comment": "一口氣連發五個合作，時間點挑得比任何分析都有說服力😂 消息越密集我越只看價格反應：好消息出來卻漲不動，那個訊號比新聞本身更值得記下來。"
+  },
+  {
+   "username": "aoyamaa._",
+   "url": "https://www.threads.com/@aoyamaa._/post/DgZw6N8IOQg",
+   "summary": "低軌衛星題材重新受關注，作者重整年初的產業筆記，預告這兩天分享",
+   "traffic": 660,
+   "comments": 34,
+   "comment": "年初的筆記到現在還能更新，這才是做功課的價值。題材回溫時我會先看成交量有沒有跟上，題材熱、量沒出來，通常只是聊天話題。"
+  },
+  {
+   "username": "victor0612",
+   "url": "https://www.threads.com/@victor0612/post/DgXEmViFPIJ",
+   "summary": "外資連賣10天後轉買342億，但期貨空單反而加到快11萬口，作者說這比較像先上車再繫安全帶",
+   "traffic": 556,
+   "comments": 109,
+   "comment": "「先上車再繫安全帶」這比喻太精準，直接存起來了。我自己看的是連續幾天的方向，不是單日金額，一天的轉向常常只是換股的雜訊。"
+  },
+  {
+   "username": "soft_stock_investment",
+   "url": "https://www.threads.com/@soft_stock_investment/post/DgW2gVgCYuq",
+   "summary": "好消息：外資結束連十賣轉買；壞消息：期貨空單快11萬口",
+   "traffic": 217,
+   "comments": 60,
+   "comment": "好消息壞消息一起來的盤最考驗人😂 教學生時最常講的是：籌碼互相打架的時候，部位先縮小，看清楚再放大，一點都不丟臉。"
+  },
+  {
+   "username": "2bro.trading",
+   "url": "https://www.threads.com/@2bro.trading/post/DgZf4LDkeyL",
+   "summary": "一句話梗文：外資期貨空單十一萬口🤫",
+   "traffic": 110,
+   "comments": 34,
+   "comment": "數字很嚇人，但空單不一定是在看空，很多是拿來避險手上的現貨。真正要盯的是它開始減少的那幾天，那才是情緒轉彎的地方。"
+  },
+  {
+   "username": "wunyanglai",
+   "url": "https://www.threads.com/@wunyanglai/post/DgZ7M1jR3V7",
+   "summary": "市場梗文：外資10萬口空單被台灣人嘎爆",
+   "traffic": 36,
+   "comments": 26,
+   "comment": "嘎空最爽的是看戲的人，最痛的是半路追進去的人🤣 我做指標時發現，急拉後第一根爆量長上影線常是情緒最熱的時候，追之前多看一眼K線。"
+  },
+  {
+   "username": "financecatcher",
+   "url": "https://www.threads.com/@financecatcher/post/DgXdS7tmX-B",
+   "summary": "那斯達克跌近20%後，悲觀派（信用利差、CDS沒降）和樂觀派（企業獲利仍強）的論點與盲點整理",
+   "traffic": 42,
+   "comments": 5,
+   "comment": "把兩派的盲點都點出來，這種整理很難得。估值壓縮跟盈餘下修是兩回事，前者靠時間消化，後者才真的傷，分清楚這點，下跌時心態會穩很多。"
+  }
+ ]
 }
