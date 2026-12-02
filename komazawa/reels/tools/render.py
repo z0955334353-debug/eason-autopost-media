@@ -39,6 +39,7 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
   前 10 秒 nofood > 1.5 秒、全片 nofood > 3 秒、同一 tag 在不相鄰的位置再出現、-ig 片段合計不在 30～35 秒（-tiktok 27～32 秒）都會印⚠️。
 警告（11/26 加）：同一支原片隔 2 刀以上再用、或相鄰刀時間倒退（warn_source）。
 警告（11/29 加）：tag 以「盤」結尾（雪花盤、厚切盤…）都算靜態展示（品項連發型連續上限放寬到 4.5 秒）；字幕亮黃 0xF5C518 且字級 > 120 印⚠️。
+警告（12/02 加）：第一刀 tag 是打蛋／菜盤／蔬菜吧／飲料這類（WEAK_OPEN）、同一支原片連續刀合計 > 12 秒、字幕用擬聲字（咕嘟、滋滋…）（warn_open）。
 警告（11/27 加）：二選一型在最後一句問句之後，沒有 tag 含「原味」與「沾蛋」各 ≥ 0.8 秒的刀（warn_choice）。
 警告（11/15 加）：第一刀標了 nofood 會印⚠️（第一格一定要是食物）；slug 含 "-short"（單品快版，額外加做、不取代 IG／抖音主片）片段合計不在 7～15 秒會印⚠️。
 警告（11/16 加）：同一支原片、原片時間相隔不到 4 秒的兩刀（不論相不相鄰）印⚠️「可能同一動作切兩次」；兩刀標了不同 tag 就不算。
@@ -514,6 +515,36 @@ def warn_choice(e, min_each=0.8):
     return msgs
 
 
+WEAK_OPEN = ("打蛋", "蛋液", "菜盤", "蔬菜吧", "蔬菜", "菇類", "配菜", "生啤", "啤酒", "飲料", "空鍋", "加水")
+ONOMATOPOEIA = ("咕嘟", "滋滋", "啵", "嘶", "噗", "沙沙")
+
+
+def warn_open(e, run_limit=12.0):
+    """12/02 檢討：開場第一格是後場打蛋進碗（生蛋黃、手套，hook 大字蓋在手上），不是最想吃的一刀；
+    同週研究 4 支（壽喜燒、牛膝骨麵、金牌牛肉麵、熱炒）第 0.3～1.6 秒都是「夾起熟肉／淋醬／巨大食材下碗」。
+    另外 5.5～25 秒同一支原片連 8 刀＝同一片肉在同一鍋滾 19 秒；字幕「咕嘟咕嘟」寫畫面已經看得出來的聲音。
+    第一刀 tag 是 WEAK_OPEN、同一支原片連續刀合計 > run_limit 秒、字幕是擬聲字，印⚠️。只印不擋，回傳警告清單（測試用）。"""
+    msgs, clips = [], e.get("clips", [])
+    if clips and any(w in str(clips[0].get("tag", "")) for w in WEAK_OPEN):
+        msgs.append(f"第一刀是「{clips[0].get('tag')}」：開場要最想吃的一刀（夾起醬色肉、沾蛋、淋醬油冒煙、肉下鍋），打蛋／菜盤放中段 ≤ 1 秒")
+    run_id, run_t, start_i = None, 0.0, 0
+    for i, c in enumerate(clips + [{}]):
+        sid = c.get("id")
+        if sid and sid == run_id:
+            run_t += clip_dur(c)
+            continue
+        if run_id and run_t > run_limit:
+            msgs.append(f"原片 {run_id[:6]} 第 {start_i + 1}～{i} 刀連續 {run_t:.1f} 秒（同一鍋看太久）：中間換另一支原片或砍到 {run_limit:.0f} 秒內")
+        run_id, run_t, start_i = sid, (clip_dur(c) if sid else 0.0), i
+    for c in e.get("captions", []):
+        t = str(c.get("text", ""))
+        if any(w in t for w in ONOMATOPOEIA):
+            msgs.append(f"字幕「{t}」是擬聲字（畫面已經聽得到／看得到）：改寫口感或畫面看不出來的事")
+    for m in msgs:
+        print("⚠️ " + m)
+    return msgs
+
+
 def warn_zoom(c, src):
     """zoom 後保留的寬度太少（< 640 像素）會放大太多、畫面偏糊，印警告（11/11 研究：1080p 原片 w 0.55 已偏軟）。"""
     z = c.get("zoom")
@@ -545,6 +576,7 @@ def main(edl_path):
     warn_static(e)
     warn_source(e)
     warn_choice(e)
+    warn_open(e)
     tmp = Path("/tmp/kzr")
     tmp.mkdir(exist_ok=True)
     parts = []
