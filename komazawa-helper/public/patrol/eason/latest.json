@@ -1,40 +1,32 @@
 {
- "id": "2026-12-02-盤後",
+ "id": "2026-12-02-下班",
  "date": "2026-12-02",
- "slot": "盤後",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "all_eup",
-   "url": "https://www.threads.com/@all_eup/post/DgWN-tik7Z3",
-   "summary": "選擇權交易者說大漲不在預期內，所以把 call 全部平倉、期貨也早就出場",
-   "traffic": 164,
-   "comments": 6,
-   "comment": "「不是我預期的就先走」這句比很多技術都值錢。走勢對你有利但理由錯了，其實跟看錯一樣該檢討，因為下次同樣的判斷不一定這麼幸運。"
+   "username": "barch421",
+   "url": "https://www.threads.com/@barch421/post/DgZuXOmmMnl",
+   "summary": "22 歲分享股票終於存到 40 萬",
+   "traffic": 1658,
+   "comments": 153,
+   "comment": "22歲就有這個紀律，真的不簡單👏 存到這階段，我教學生時最常講的是：先寫下「帳面回檔兩成我會怎麼做」，答案先想好，真遇到時才不會慌著亂賣。"
   },
   {
-   "username": "emily_lo918",
-   "url": "https://www.threads.com/@emily_lo918/post/DgaN130uFNQ",
-   "summary": "「現在是不是只有我希望股票是跌的」——想低接的人大共鳴",
-   "traffic": 47,
-   "comments": 21,
-   "comment": "不只你，長期買的人本來就該盼跌😂 我自己是把分批的錢先切好份數，跌一段才動一份，盼跌就變成照表操課，不會越跌越慌。"
+   "username": "meimeihsu08",
+   "url": "https://www.threads.com/@meimeihsu08/post/Dgb4BBVEYYl",
+   "summary": "今天開高走低，當沖賠錢的進來互相安慰",
+   "traffic": 450,
+   "comments": 393,
+   "comment": "開高走低的日子最傷當沖，因為開盤那根紅K看起來最像機會。我自己的規矩是開盤前15分鐘不出手，先看量撐不撐得住，少做一筆常常就是今天最好的一筆。"
   },
   {
-   "username": "homefinder07",
-   "url": "https://www.threads.com/@homefinder07/post/DgbfGgYk74j",
-   "summary": "今天開高就殺：多單停損走、不要凹，空手等也是一種做（發文 3 小時、1,500 次瀏覽，還在長）",
-   "traffic": 27,
-   "comments": 2,
-   "comment": "「空手也是一種做」這句我教學生時講到嘴破。開高殺低的日子，最貴的通常不是停損那筆，是砍完不甘心、馬上反手追的那筆。"
-  },
-  {
-   "username": "nash.857",
-   "url": "https://www.threads.com/@nash.857/post/Dgbxvyzk-fj",
-   "summary": "巴菲特辭世消息傳出，網友吐槽「要向股神致敬應該往上漲，怎麼往下掉」，留言區很熱",
-   "traffic": 7,
-   "comments": 17,
-   "comment": "股神如果看到，大概會說這才是致敬：別人追高時你冷靜。今天開高走低，剛好是他那句『別人貪婪我恐懼』的現場教學😅"
+   "username": "collapsesurprise",
+   "url": "https://www.threads.com/@collapsesurprise/post/DgZBviWo3G_",
+   "summary": "當沖 100 天第 14 天：沒訊號就休息、該停損就停損",
+   "traffic": 34,
+   "comments": 26,
+   "comment": "第14天就把「沒訊號就休息」當成規則，已經贏過很多人了。建議順手記一個數字：平均停損幅度，100天後跟平均停利放在一起比，會比只看勝率更準。"
   }
  ]
 }
