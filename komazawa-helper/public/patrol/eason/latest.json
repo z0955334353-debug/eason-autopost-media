@@ -1,32 +1,40 @@
 {
- "id": "2026-12-02-下班",
+ "id": "2026-12-02-晚上",
  "date": "2026-12-02",
- "slot": "下班",
+ "slot": "晚上",
  "account": "@eason55058",
  "items": [
   {
-   "username": "barch421",
-   "url": "https://www.threads.com/@barch421/post/DgZuXOmmMnl",
-   "summary": "22 歲分享股票終於存到 40 萬",
-   "traffic": 1658,
-   "comments": 153,
-   "comment": "22歲就有這個紀律，真的不簡單👏 存到這階段，我教學生時最常講的是：先寫下「帳面回檔兩成我會怎麼做」，答案先想好，真遇到時才不會慌著亂賣。"
+   "username": "blacksunr",
+   "url": "https://www.threads.com/@blacksunr/post/Dgap9weD-Vc",
+   "summary": "11 月剛開戶的新手買了三檔高股息、打算定期定額，問方向對不對",
+   "traffic": 533,
+   "comments": 112,
+   "comment": "剛開戶就懂得先問方向，已經贏過一半的人了。這三檔都是高股息型，性質很像，等於雞蛋放進同一種籃子；定期定額之前先想清楚要的是現金流還是長期成長，挑法會差很多。"
   },
   {
-   "username": "meimeihsu08",
-   "url": "https://www.threads.com/@meimeihsu08/post/Dgb4BBVEYYl",
-   "summary": "今天開高走低，當沖賠錢的進來互相安慰",
-   "traffic": 450,
-   "comments": 393,
-   "comment": "開高走低的日子最傷當沖，因為開盤那根紅K看起來最像機會。我自己的規矩是開盤前15分鐘不出手，先看量撐不撐得住，少做一筆常常就是今天最好的一筆。"
+   "username": "jas_0603",
+   "url": "https://www.threads.com/@jas_0603/post/Dgb1OqSEcIU",
+   "summary": "全職交易者談台指期：聽 call 治標不治本，要自己學會判斷",
+   "traffic": 195,
+   "comments": 16,
+   "comment": "聽 call 最大的問題不是準不準，是對方出場不會通知你。我做指標時發現，同一個訊號，進場前有沒有先寫好停損條件，最後結果差最多。"
   },
   {
-   "username": "collapsesurprise",
-   "url": "https://www.threads.com/@collapsesurprise/post/DgZBviWo3G_",
-   "summary": "當沖 100 天第 14 天：沒訊號就休息、該停損就停損",
-   "traffic": 34,
-   "comments": 26,
-   "comment": "第14天就把「沒訊號就休息」當成規則，已經贏過很多人了。建議順手記一個數字：平均停損幅度，100天後跟平均停利放在一起比，會比只看勝率更準。"
+   "username": "jen_71103",
+   "url": "https://www.threads.com/@jen_71103/post/DgZ9PoXGlfq",
+   "summary": "薪水梗文：房貸、定期定額、卡費一扣，錢變成長大的形狀",
+   "traffic": 35,
+   "comments": 13,
+   "comment": "「長大的形狀」這句太中了😂 我自己的順序是發薪先扣定期定額跟緊急預備金，剩下的才是生活費，反過來做每個月都會剛好花光。"
+  },
+  {
+   "username": "ayu_24520",
+   "url": "https://www.threads.com/@ayu_24520/post/Dgaiz0IE7OU",
+   "summary": "美股 AI 鏈一排全漲的梗文：輝達、SpaceX、美光、閃迪、海力士",
+   "traffic": 32,
+   "comments": 6,
+   "comment": "一整排都在噴的時候最考驗人。這五檔其實都掛在同一條 AI 供應鏈上，看起來分散，遇到同一個消息會一起動，部位大小要當成「一檔」來算才安全。"
   }
  ]
 }
