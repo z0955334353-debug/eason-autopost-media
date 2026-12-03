@@ -56,6 +56,8 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
   命中就直接停止、不出片；推 LINE 前請把文案也放進剪輯單讓程式檢查。
 """
 import json
+import re
+from datetime import datetime, timedelta, timezone
 import subprocess
 import sys
 from pathlib import Path
@@ -560,6 +562,49 @@ def warn_zoom(c, src):
     return px
 
 
+MUSIC_DIR = ROOT / "music"
+MUSIC_VOL = 0.3  # 配樂 -20 LUFS × 0.3 ≈ -30.5 LUFS，比現場聲（-30、鍋裡 +4～+8）小，聽得到但不搶
+
+
+def _day(e):
+    m = re.match(r"(\d{8})", str(e.get("slug", "")))
+    return m.group(1) if m else datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d")
+
+
+def pick_music(e):
+    """自動挑配樂（老闆 12/02 同意）。剪輯單 "music": false 不配；"music": "曲名" 指定；沒寫就自動挑：
+    同一天的 IG／抖音版用同一首；7 天內用過的不再用；依 format／hook 關鍵字挑最適合的。"""
+    if e.get("music") is False or not (MUSIC_DIR / "library.json").exists():
+        return None
+    lib = json.loads((MUSIC_DIR / "library.json").read_text(encoding="utf-8"))
+    if isinstance(e.get("music"), str):
+        return next((t for t in lib if t["name"] == e["music"]), None)
+    usage = json.loads((MUSIC_DIR / "usage.json").read_text(encoding="utf-8")) if (MUSIC_DIR / "usage.json").exists() else {}
+    day = _day(e)
+    if usage.get(day):
+        return next((t for t in lib if t["name"] == usage[day]), None) or lib[0]
+    d0 = datetime.strptime(day, "%Y%m%d")
+    recent = {v for k, v in usage.items() if k.isdigit() and 0 < (d0 - datetime.strptime(k, "%Y%m%d")).days < 7}
+    pool = [t for t in lib if t["name"] not in recent] or lib
+    blob = json.dumps({k: e.get(k) for k in ("format", "hook", "pin", "title", "slug")}, ensure_ascii=False)
+    words = {"深夜": "半夜還開", "半夜": "半夜還開", "時間": "半夜還開", "快": "滋滋開鍋", "一鏡": "滋滋開鍋", "short": "滋滋開鍋",
+             "二選一": "今天哪一派", "哪一派": "今天哪一派", "連發": "小酒館爵士", "EP": "下班一鍋", "開店前": "下班一鍋",
+             "和牛": "和牛油花", "特寫": "和牛油花", "倒帶": "暖鍋慢火", "份量": "暖鍋慢火"}
+    for w, name in words.items():
+        hit = next((t for t in pool if t["name"] == name), None)
+        if w in blob and hit:
+            return hit
+    return pool[int(day) % len(pool)]
+
+
+def log_music(e, music):
+    p = MUSIC_DIR / "usage.json"
+    usage = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    usage[_day(e)] = music["name"]
+    usage = dict(sorted(usage.items())[-30:])
+    p.write_text(json.dumps(usage, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main(edl_path):
     e = json.loads(Path(edl_path).read_text(encoding="utf-8"))
     check_words(e)
@@ -687,8 +732,9 @@ def main(edl_path):
     final = out_dir / f"{e['slug']}.mp4"
     # 音效：[{"file": "komazawa/reels/sfx/pop.wav", "at": 4.8, "vol": 0.5}]，疊在現場聲音上
     sfx = [x for x in e.get("sfx", []) if (repo / x["file"]).exists() and float(x["at"]) < total]
+    music = pick_music(e)
     alabel = "0:a"
-    if sfx:
+    if sfx or music:
         base_idx = len(inputs) // 2
         live_lufs = e.get("live_lufs")
         live_chain = f"loudnorm=I={float(live_lufs)}:TP=-3:LRA=11," if live_lufs is not None else ""
@@ -699,6 +745,13 @@ def main(edl_path):
             ms = int(float(x["at"]) * 1000)
             mix.append(f"[{base_idx + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={float(x.get('vol', 0.6))},adelay={ms}|{ms}[s{k}]")
             names.append(f"[s{k}]")
+        if music:  # 12/03 自動配樂：循環到片長、壓在現場聲底下、最後 1.5 秒淡出
+            inputs += ["-stream_loop", "-1", "-i", str(repo / music["file"])]
+            mi = base_idx + len(sfx)
+            mv = float(e.get("music_vol", MUSIC_VOL))
+            mix.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
+                       f"afade=t=in:d=0.4,afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5,volume={mv}[mus]")
+            names.append("[mus]")
         mix.append("".join(names) + f"amix=inputs={len(names)}:duration=first:normalize=0,"
                    + ("alimiter=limit=0.89[amx]" if live_lufs is not None else "loudnorm=I=-14:TP=-1.5:LRA=11[amx]"))
         filters += mix
@@ -716,7 +769,9 @@ def main(edl_path):
     # IG 主頁格子預覽（中間 3:4），檢查標題有沒有完整出現在格子裡
     run(["ffmpeg", "-v", "error", "-y", "-i", str(out_dir / f"{e['slug']}.jpg"), "-vf", "crop=1080:1440:0:240", "-q:v", "3",
          str(out_dir / f"{e['slug']}_grid.jpg")])
-    print("完成", final, round(total, 1), "秒", final.stat().st_size // 1024, "KB")
+    if music:
+        log_music(e, music)
+    print("完成", final, round(total, 1), "秒", final.stat().st_size // 1024, "KB", f"配樂：{music['name']}" if music else "無配樂")
 
 
 if __name__ == "__main__":
