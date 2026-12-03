@@ -1,16 +1,24 @@
 {
- "id": "2026-12-03-盤中",
- "date": "2026-12-03",
- "slot": "盤中",
- "account": "@eason55058",
- "items": [
-  {
-   "username": "wowwow31001",
-   "url": "https://www.threads.com/@wowwow31001/post/DgbyhbdE7vd",
-   "summary": "黃仁勳國會作證承認部分晶片曾被轉運中國，原PO覺得反應不太妙；輝達昨收跌約3%，今晚23:00還有公開聽證",
-   "traffic": 17000,
-   "comments": 449,
-   "comment": "這種「說不知道」的場面，市場最怕的不是壞消息，是消息還沒落地。今晚還有一場公開聽證，我自己的習慣是事件前先把部位縮到睡得著，讓K線先表態再動。"
-  }
- ]
+  "id": "2026-12-03-盤後",
+  "date": "2026-12-03",
+  "slot": "盤後",
+  "account": "@eason55058",
+  "items": [
+    {
+      "username": "stockoldbull",
+      "url": "https://www.threads.com/@stockoldbull/post/DgcgRCTEuDT",
+      "summary": "持股七成科技股，說11月那幾天像坐雲霄飛車第一排",
+      "traffic": 1309,
+      "comments": 251,
+      "comment": "第一排的好處是風景最清楚，壞處是沒地方吐😂 我自己的做法是先算好單一族群最大回撤能扛幾成，超過那條線就不叫信仰，叫曝險。"
+    },
+    {
+      "username": "missicelandido",
+      "url": "https://www.threads.com/@missicelandido/post/DgeadLxEsby",
+      "summary": "零經驗股市小白求助：想求穩開始學理財，第一步怎麼做",
+      "traffic": 8,
+      "comments": 29,
+      "comment": "零經驗反而是優勢，沒有壞習慣要改。教學生時最常講的是：第一步先決定「跌多少你會睡不著」，這個數字比選哪一檔重要多了。"
+    }
+  ]
 }
