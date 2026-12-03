@@ -1,24 +1,32 @@
 {
-  "id": "2026-12-03-盤後",
-  "date": "2026-12-03",
-  "slot": "盤後",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "stockoldbull",
-      "url": "https://www.threads.com/@stockoldbull/post/DgcgRCTEuDT",
-      "summary": "持股七成科技股，說11月那幾天像坐雲霄飛車第一排",
-      "traffic": 1309,
-      "comments": 251,
-      "comment": "第一排的好處是風景最清楚，壞處是沒地方吐😂 我自己的做法是先算好單一族群最大回撤能扛幾成，超過那條線就不叫信仰，叫曝險。"
-    },
-    {
-      "username": "missicelandido",
-      "url": "https://www.threads.com/@missicelandido/post/DgeadLxEsby",
-      "summary": "零經驗股市小白求助：想求穩開始學理財，第一步怎麼做",
-      "traffic": 8,
-      "comments": 29,
-      "comment": "零經驗反而是優勢，沒有壞習慣要改。教學生時最常講的是：第一步先決定「跌多少你會睡不著」，這個數字比選哪一檔重要多了。"
-    }
-  ]
+ "id": "2026-12-03-下班",
+ "date": "2026-12-03",
+ "slot": "下班",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "jecochen",
+   "url": "https://www.threads.com/@jecochen/post/Dgb1DJYExIi",
+   "summary": "有人在 06:36 班次高鐵上排一堆手機看紅綠線圖，195 萬次瀏覽的爆紅梗文",
+   "traffic": 20000,
+   "comments": 399,
+   "comment": "這陣仗先別急著膜拜😂 高鐵一過山洞報價就延遲，真的在盯盤的話，最怕的不是看錯方向，是單子卡在隧道裡出不來。"
+  },
+  {
+   "username": "liao_5566",
+   "url": "https://www.threads.com/@liao_5566/post/DgbtBH_mRa4",
+   "summary": "「盤點2026：股票套牢、車隊套牢、球隊套牢」自嘲梗文",
+   "traffic": 335,
+   "comments": 3,
+   "comment": "三種套牢裡，只有股票這種是自己能決定要不要繼續陪的😭 我做指標時發現，最傷的往往不是套多深，而是從沒畫好「到哪裡就承認看錯」那條線。"
+  },
+  {
+   "username": "stock_squid",
+   "url": "https://www.threads.com/@stock_squid/post/DgcPXR_k6Sa",
+   "summary": "持股跌破承銷價的籌碼狀況，以及靠組合每月配息扣完房貸照常生活",
+   "traffic": 146,
+   "comments": 5,
+   "comment": "回撤這麼大還能靠配息扣完房貸照常生活，這才是組合真正的價值。教學生時最常講：先算好現金流撐得了幾個月，再談抱不抱得住，心態穩通常是因為帳算過。"
+  }
+ ]
 }
