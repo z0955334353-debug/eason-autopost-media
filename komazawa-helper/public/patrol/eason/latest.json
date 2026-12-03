@@ -1,48 +1,16 @@
 {
- "id": "2026-12-02-美股盤",
- "date": "2026-12-02",
- "slot": "美股盤",
+ "id": "2026-12-03-盤中",
+ "date": "2026-12-03",
+ "slot": "盤中",
  "account": "@eason55058",
  "items": [
   {
-   "username": "harryspeaks_",
-   "url": "https://www.threads.com/@harryspeaks_/post/Dgbx75uI2FX",
-   "summary": "悼念巴菲特：1965年100美元放大盤 vs 交給波克夏的長期差距",
-   "traffic": 756,
-   "comments": 4,
-   "comment": "他留下最難學的不是選股，是「沒機會就什麼都不做」的耐心。空手也是一種部位，這句話越做越有感。致敬一代傳奇。"
-  },
-  {
-   "username": "mori_miki_2021",
-   "url": "https://www.threads.com/@mori_miki_2021/post/DgcHzgxmFyy",
-   "summary": "黃仁勳承認晶片流入中國的快訊出來，擔心今晚美股會大震",
-   "traffic": 326,
-   "comments": 41,
-   "comment": "標題新聞最折磨人的不是跌，是來回洗。這種晚上我只做一件事：先把部位縮到睡得著的大小，方向等開盤半小時後再說。"
-  },
-  {
-   "username": "alberttiess",
-   "url": "https://www.threads.com/@alberttiess/post/DgW2N0goKQI",
-   "summary": "大家討論：一個厲害的交易員要多久才能「悟道」",
-   "traffic": 250,
-   "comments": 99,
-   "comment": "悟道的時間不看年資，看同一個錯你犯幾次才停。我教學生最常講的是：先把每筆最大虧損寫死，剩下的才叫修行。"
-  },
-  {
-   "username": "littleblacker",
-   "url": "https://www.threads.com/@littleblacker/post/DgYpNPdoPC1",
-   "summary": "借券商錢買股被斷頭的真實算式：才跌22%，本金就少一半多",
-   "traffic": 91,
-   "comments": 16,
-   "comment": "算得太真實了，跌兩成多本金就剩不到一半，這就是槓桿的數學。我自己的規矩是：還沒碰到追繳線之前，停損就要先到。"
-  },
-  {
-   "username": "__heeae",
-   "url": "https://www.threads.com/@__heeae/post/DgcHhS4msiz",
-   "summary": "輝達＋SpaceX把AI搬上太空，衛星族群同一天走出五種走勢，拆解誰真的吃到",
-   "traffic": 17,
-   "comments": 25,
-   "comment": "同一個題材走出五種表情，這段寫得太準。我做指標時發現，真被資金挑中的，回檔會量縮、守住發動那根K棒低點；沒被挑中的，一拉回就原形畢露。"
+   "username": "wowwow31001",
+   "url": "https://www.threads.com/@wowwow31001/post/DgbyhbdE7vd",
+   "summary": "黃仁勳國會作證承認部分晶片曾被轉運中國，原PO覺得反應不太妙；輝達昨收跌約3%，今晚23:00還有公開聽證",
+   "traffic": 17000,
+   "comments": 449,
+   "comment": "這種「說不知道」的場面，市場最怕的不是壞消息，是消息還沒落地。今晚還有一場公開聽證，我自己的習慣是事件前先把部位縮到睡得著，讓K線先表態再動。"
   }
  ]
 }
