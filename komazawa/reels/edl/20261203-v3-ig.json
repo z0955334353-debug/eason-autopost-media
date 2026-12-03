@@ -1,0 +1,240 @@
+{
+ "slug": "20261203-v3-ig",
+ "format": "二選一",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.0,
+ "end_y": 0.05,
+ "caption_y": 0.12,
+ "caption_size": 72,
+ "hook": {
+  "title": "沾蛋，還是直接吃？",
+  "sub": "台中北區健行路"
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.8,
+   "end": 4.65,
+   "text": "雪花油花 先上桌"
+  },
+  {
+   "start": 4.8,
+   "end": 6.15,
+   "text": "關西風 糖先下"
+  },
+  {
+   "start": 6.3,
+   "end": 8.15,
+   "text": "整片 貼著糖煎"
+  },
+  {
+   "start": 8.3,
+   "end": 9.65,
+   "text": "一片接一片"
+  },
+  {
+   "start": 9.8,
+   "end": 11.05,
+   "text": "醬油 最後才淋"
+  },
+  {
+   "start": 11.2,
+   "end": 14.05,
+   "text": "第一鍋 店員桌邊開"
+  },
+  {
+   "start": 14.2,
+   "end": 17.05,
+   "text": "肉 下進醬汁"
+  },
+  {
+   "start": 18.8,
+   "end": 20.65,
+   "text": "之後 換你自己煮"
+  },
+  {
+   "start": 20.8,
+   "end": 23.58,
+   "text": "再滾一下 你站哪一派？"
+  },
+  {
+   "start": 23.73,
+   "end": 25.38,
+   "text": "原味派 起鍋就吃"
+  },
+  {
+   "start": 25.53,
+   "end": 27.38,
+   "text": "沾蛋派 滾一圈蛋汁"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/thud.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/sizzle.wav",
+   "at": 6.4,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/riser.wav",
+   "at": 19.75,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 20.8,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 27.48,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1MG6g5PtLn2BcuyWj7bkhq8jyQQwNH6BZ",
+   "start": 1.2,
+   "end": 3.4,
+   "speed": 0.8,
+   "tag": "開場夾起",
+   "punch": true,
+   "zoom": {
+    "x": 0.55,
+    "y": 0.4,
+    "w": 0.62
+   }
+  },
+  {
+   "id": "1KsmsRj24j04EmnxDhxX-mcrsjUs8EQXv",
+   "start": 0.2,
+   "end": 2.2,
+   "speed": 1.0,
+   "tag": "肉盤",
+   "push": true
+  },
+  {
+   "id": "1gmEple5M5t8brM5id2GbushAtWwAFt5s",
+   "start": 7.1,
+   "end": 8.6,
+   "speed": 1.0,
+   "tag": "下糖",
+   "crop_top": 0.2
+  },
+  {
+   "id": "1Pqo9hRcMBlJnGDaVF3qWsADZhx5S7ivf",
+   "start": 31.0,
+   "end": 33.0,
+   "speed": 1.0,
+   "tag": "下肉",
+   "gain_db": 6
+  },
+  {
+   "id": "12sy8st-jjnLj6Mu5aCvEARf7tE0orvnM",
+   "start": 4.2,
+   "end": 5.7,
+   "speed": 1.0,
+   "tag": "加肉",
+   "gain_db": 4
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 78.0,
+   "end": 79.4,
+   "speed": 1.0,
+   "tag": "淋醬油",
+   "crop_top": 0.2,
+   "gain_db": 4
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 88.6,
+   "end": 91.6,
+   "speed": 1.0,
+   "tag": "醬汁滾",
+   "crop_top": 0.2,
+   "gain_db": 4
+  },
+  {
+   "id": "1gLCCba_ueUi219gfH69JZOA70IKtMn9O",
+   "start": 5.4,
+   "end": 8.4,
+   "speed": 1.0,
+   "tag": "收汁",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.58,
+    "w": 0.7
+   },
+   "gain_db": 4
+  },
+  {
+   "id": "1gLCCba_ueUi219gfH69JZOA70IKtMn9O",
+   "start": 10.2,
+   "end": 11.8,
+   "speed": 1.0,
+   "tag": "翻肉",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.58,
+    "w": 0.7
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1kMucL9-NYFF9dX8stnXqbaykPPP9P9rD",
+   "start": 26.0,
+   "end": 28.0,
+   "speed": 1.0,
+   "tag": "夾翻",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.6,
+    "w": 0.7
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 74.8,
+   "end": 77.0,
+   "speed": 0.75,
+   "tag": "醬色",
+   "gain_db": 3
+  },
+  {
+   "id": "127d7V2_cIShEN6eeuRIHg8h9YouRlHE6",
+   "start": 86.0,
+   "end": 87.8,
+   "speed": 1.0,
+   "tag": "原味夾起"
+  },
+  {
+   "id": "1SvnBFKyTtg2MCavO_WMqy6Q6VO4mRPLf",
+   "start": 1.2,
+   "end": 6.2,
+   "speed": 1.0,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.42,
+    "y": 0.64,
+    "w": 0.72
+   }
+  }
+ ],
+ "copy": {
+  "ig": "每次吃壽喜燒，同桌一定有一個人堅持不沾蛋。\n關西風的順序：糖先下鍋，和牛貼著糖煎，醬油最後才淋。\n第一鍋由店員桌邊開鍋，之後換你自己煮，起鍋那一刻就要選邊站。\n你是原味直接吃，還是一定要滾一圈蛋汁？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "同桌永遠有一個不沾蛋的人，是你嗎？台中北區健行路的關西風壽喜燒，起鍋那刻你選原味還是沾蛋？ #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #沾蛋派"
+ }
+}
