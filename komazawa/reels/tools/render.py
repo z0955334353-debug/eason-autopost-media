@@ -614,7 +614,7 @@ def pick_music(e):
     recent = {v for k, v in usage.items() if k.isdigit() and 0 < (d0 - datetime.strptime(k, "%Y%m%d")).days < 7}
     pool = [t for t in lib if t["name"] not in recent] or lib
     blob = json.dumps({k: e.get(k) for k in ("format", "hook", "pin", "title", "slug")}, ensure_ascii=False)
-    words = {"SUKI": "SUKI SUKI 副歌", "主題曲": "SUKI SUKI 副歌", "沾蛋": "SUKI SUKI 副歌",  # 12/04 老闆：主題曲副歌當短影音配樂
+    words = {"SUKI": "SUKI SUKI 副歌", "主題曲": "SUKI SUKI 副歌", "沾蛋": "SUKI SUKI DipIt", "Dip": "SUKI SUKI DipIt",  # 12/04 老闆：主題曲副歌當短影音配樂
              "卡點": "和風Trap", "快剪": "和風Trap", "冒煙": "和風Trap", "備料": "開店日常", "切菜": "開店日常", "切肉": "開店日常", "菜吧": "開店日常", "職人": "開店日常",
              # 12/04 老闆聽過自製 8 首「都不太行」→ 已從 library.json 移除，下面舊對應找不到歌會自動略過
              "深夜": "半夜還開", "半夜": "半夜還開", "時間": "半夜還開", "快": "滋滋開鍋", "一鏡": "滋滋開鍋", "short": "滋滋開鍋",
