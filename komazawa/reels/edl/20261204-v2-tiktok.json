@@ -1,0 +1,220 @@
+{
+ "slug": "20261204-v2-tiktok",
+ "format": "倒帶型",
+ "music": "SUKI SUKI 副歌",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.05,
+ "caption_y": 0.12,
+ "caption_size": 76,
+ "hook": {
+  "title": "這口肉，倒帶看",
+  "sub": "台中北區健行路"
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "健行路837號",
+  "最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.6,
+   "end": 4.3,
+   "text": "倒回 上桌那一刻"
+  },
+  {
+   "start": 4.52,
+   "end": 6.42,
+   "text": "牛之外 也有雞壽喜燒"
+  },
+  {
+   "start": 8.52,
+   "end": 11.42,
+   "text": "關西風 糖先下鍋"
+  },
+  {
+   "start": 11.52,
+   "end": 14.17,
+   "text": "醬油 最後才淋"
+  },
+  {
+   "start": 14.27,
+   "end": 17.87,
+   "text": "第一鍋 店員幫你開"
+  },
+  {
+   "start": 18.27,
+   "end": 21.27,
+   "text": "醬汁 收進肉裡"
+  },
+  {
+   "start": 22.29,
+   "end": 23.84,
+   "text": "一口 滾進蛋汁"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 1.97,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/sizzle.wav",
+   "at": 11.62,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/click.wav",
+   "at": 22.29,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/shutter.wav",
+   "at": 23.89,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1tcEepoEqWKsqJOy-FSTJUVyE2buc6KHd",
+   "start": 0.3,
+   "end": 2.3,
+   "speed": 0.9,
+   "tag": "夾起",
+   "punch": true,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.62,
+    "w": 0.62
+   }
+  },
+  {
+   "id": "1hvoLzhMwoEZS-29Upp4UgjFAeFXhoa8B",
+   "start": 0.1,
+   "end": 2.3,
+   "speed": 1.0,
+   "tag": "和牛盤",
+   "push": true,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.6,
+    "w": 0.75
+   }
+  },
+  {
+   "id": "1rISWGBajR3EwdEZVRGfJxZeFUH5TSSN8",
+   "start": 0.2,
+   "end": 1.9,
+   "speed": 0.85,
+   "tag": "雞壽喜燒",
+   "push": true
+  },
+  {
+   "id": "1DxHL_8MZyyRJpQyfx6u2fH0_i7N4J9kr",
+   "start": 0.1,
+   "end": 1.8,
+   "speed": 0.85,
+   "tag": "上桌",
+   "push": true,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.42,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "123cLmGm3liCSlE6cQU3snhIoUGlSJL4D",
+   "start": 0.1,
+   "end": 1.6,
+   "speed": 1.0,
+   "tag": "下糖"
+  },
+  {
+   "id": "1ELPx9KCHf8yskYTBbxGfblXTLLRVeRA9",
+   "start": 53.4,
+   "end": 54.9,
+   "speed": 1.0,
+   "tag": "下肉",
+   "gain_db": 4
+  },
+  {
+   "id": "1ELPx9KCHf8yskYTBbxGfblXTLLRVeRA9",
+   "start": 91.8,
+   "end": 93.0,
+   "speed": 0.9,
+   "tag": "淋醬油",
+   "gain_db": 5
+  },
+  {
+   "id": "1ELPx9KCHf8yskYTBbxGfblXTLLRVeRA9",
+   "start": 93.0,
+   "end": 94.2,
+   "speed": 0.85,
+   "tag": "醬油入鍋",
+   "gain_db": 5
+  },
+  {
+   "id": "1WA4sKKvs9-4BRH5Y1wfq2t3cg4nH8AdD",
+   "start": 22.0,
+   "end": 23.8,
+   "speed": 0.9,
+   "tag": "醬汁滾",
+   "gain_db": 5,
+   "crop_top": 0.15
+  },
+  {
+   "id": "1WA4sKKvs9-4BRH5Y1wfq2t3cg4nH8AdD",
+   "start": 26.0,
+   "end": 27.8,
+   "speed": 0.9,
+   "tag": "翻肉",
+   "gain_db": 4,
+   "crop_top": 0.15
+  },
+  {
+   "id": "1ns09iU2ifNjG6uAMQDpxjtKd-Veh7pl4",
+   "start": 85.6,
+   "end": 87.4,
+   "speed": 1.0,
+   "tag": "收汁",
+   "gain_db": 4,
+   "crop_top": 0.15
+  },
+  {
+   "id": "1ns09iU2ifNjG6uAMQDpxjtKd-Veh7pl4",
+   "start": 88.0,
+   "end": 90.0,
+   "speed": 0.9,
+   "tag": "醬色",
+   "gain_db": 4,
+   "crop_top": 0.15
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 100.3,
+   "end": 102.0,
+   "speed": 0.85,
+   "tag": "夾進蛋碗"
+  },
+  {
+   "id": "1uGXZmTmKomQ5aJEHAKLp0C-lTDic7FEK",
+   "start": 102.1,
+   "end": 103.9,
+   "speed": 0.62,
+   "tag": "蛋汁裹肉"
+  }
+ ],
+ "copy": {
+  "ig": "每次夾起這一口，我都想按倒帶再看一次。\n這鍋是關西風：糖先下鍋，和牛貼著糖煎，醬油最後才淋。\n第一鍋店員桌邊幫你開，之後換你自己煮；不吃牛的，菜單上也有雞壽喜燒。\n如果今晚只能點一鍋，你選牛還是雞？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "這口肉倒帶給你看是怎麼來的，台中北區健行路半夜還吃得到，你點牛還是雞？ #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #雞壽喜燒"
+ }
+}
