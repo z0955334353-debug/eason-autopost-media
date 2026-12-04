@@ -627,6 +627,34 @@ def pick_music(e):
     return pool[int(day) % len(pool)]
 
 
+VOCAL_VOL = 0.75  # 12/04 老闆：有人聲的主題曲要聽得到歌詞、畫面配合歌詞
+
+
+def apply_lyrics(e):
+    """配到有人聲的歌（library 標 vocal）時：字幕改成 music/lyrics.json 的歌詞（逗號斷兩行），配樂音量拉高。
+    剪輯單 "lyrics": false 可關掉，維持自己的字幕。"""
+    m = pick_music(e)
+    if not m or not m.get("vocal") or e.get("lyrics") is False:
+        return
+    p = MUSIC_DIR / "lyrics.json"
+    cues = json.loads(p.read_text(encoding="utf-8")).get(m["name"], []) if p.exists() else []
+    if not cues:
+        return
+    total = sum(clip_dur(c) for c in e.get("clips", []))
+    cy = float(e.get("caption_y", 0.70))
+    caps = []
+    for q in cues:
+        if q["start"] >= total - 0.2:
+            break
+        parts = [x for x in q["text"].split("，") if x]
+        for j, ptxt in enumerate(parts):
+            caps.append({"start": q["start"], "end": min(q["end"], total), "text": ptxt, "y": cy + j * 0.05,
+                         **({"color": "0xF5C518", "size": 84} if "Suki" in ptxt or "駒澤屋" in ptxt else {})})
+    e["captions"] = caps
+    e.setdefault("music_vol", VOCAL_VOL)
+    print(f"🎵 {m['name']}：字幕改用歌詞 {len(cues)} 句（剪輯單 lyrics:false 可關）")
+
+
 def log_music(e, music):
     p = MUSIC_DIR / "usage.json"
     usage = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
@@ -653,6 +681,7 @@ def main(edl_path):
     warn_choice(e)
     warn_open(e)
     warn_raw(e)
+    apply_lyrics(e)
     tmp = Path("/tmp/kzr")
     tmp.mkdir(exist_ok=True)
     parts = []
@@ -781,7 +810,7 @@ def main(edl_path):
             mi = base_idx + len(sfx)
             mv = float(e.get("music_vol", MUSIC_VOL))
             mix.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-                       f"afade=t=in:d=0.4,afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5,volume={mv}[mus]")
+                       f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5,volume={mv}[mus]")
             names.append("[mus]")
         mix.append("".join(names) + f"amix=inputs={len(names)}:duration=first:normalize=0,"
                    + ("alimiter=limit=0.89[amx]" if live_lufs is not None else "loudnorm=I=-14:TP=-1.5:LRA=11[amx]"))
