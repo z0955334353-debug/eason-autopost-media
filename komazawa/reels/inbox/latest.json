@@ -1,4 +1,93 @@
 {
- "date": "20261203",
- "new": []
+ "date": "20261204",
+ "new": [
+  {
+   "id": "1UgROB-FtNI8Wmo05QipE9GZWUmMUNbpp",
+   "name": "IMG_2454.MOV",
+   "type": "video",
+   "duration": 4.32,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2454_1UgROB.jpg",
+   "raw": "raw/1UgROB-FtNI8Wmo05QipE9GZWUmMUNbpp.mp4"
+  },
+  {
+   "id": "1tcEepoEqWKsqJOy-FSTJUVyE2buc6KHd",
+   "name": "IMG_2457.MOV",
+   "type": "video",
+   "duration": 5.35,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2457_1tcEep.jpg",
+   "raw": "raw/1tcEepoEqWKsqJOy-FSTJUVyE2buc6KHd.mp4"
+  },
+  {
+   "id": "1rISWGBajR3EwdEZVRGfJxZeFUH5TSSN8",
+   "name": "IMG_2458.MOV",
+   "type": "video",
+   "duration": 2.23,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2458_1rISWG.jpg",
+   "raw": "raw/1rISWGBajR3EwdEZVRGfJxZeFUH5TSSN8.mp4"
+  },
+  {
+   "id": "1R5n_cy9oZ5Tw2e7709GJq8501O3eED51",
+   "name": "IMG_2459.MOV",
+   "type": "video",
+   "duration": 80.03,
+   "width": 1920,
+   "height": 1080,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2459_1R5n_c.jpg",
+   "raw": "raw/1R5n_cy9oZ5Tw2e7709GJq8501O3eED51.mp4"
+  },
+  {
+   "id": "1hvoLzhMwoEZS-29Upp4UgjFAeFXhoa8B",
+   "name": "IMG_2460.MOV",
+   "type": "video",
+   "duration": 3.57,
+   "width": 1920,
+   "height": 1080,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2460_1hvoLz.jpg",
+   "raw": "raw/1hvoLzhMwoEZS-29Upp4UgjFAeFXhoa8B.mp4"
+  },
+  {
+   "id": "1WA4sKKvs9-4BRH5Y1wfq2t3cg4nH8AdD",
+   "name": "IMG_2462.MOV",
+   "type": "video",
+   "duration": 28.96,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2462_1WA4sK.jpg",
+   "raw": "raw/1WA4sKKvs9-4BRH5Y1wfq2t3cg4nH8AdD.mp4"
+  },
+  {
+   "id": "1DxHL_8MZyyRJpQyfx6u2fH0_i7N4J9kr",
+   "name": "IMG_2465.MOV",
+   "type": "video",
+   "duration": 2.18,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2465_1DxHL_.jpg",
+   "raw": "raw/1DxHL_8MZyyRJpQyfx6u2fH0_i7N4J9kr.mp4"
+  },
+  {
+   "id": "123cLmGm3liCSlE6cQU3snhIoUGlSJL4D",
+   "name": "IMG_2466.MOV",
+   "type": "video",
+   "duration": 21.74,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20261204/IMG_2466_123cLm.jpg",
+   "raw": "raw/123cLmGm3liCSlE6cQU3snhIoUGlSJL4D.mp4"
+  }
+ ]
 }
