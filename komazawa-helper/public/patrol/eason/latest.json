@@ -1,24 +1,32 @@
 {
- "id": "2026-12-04-盤後",
+ "id": "2026-12-04-下班",
  "date": "2026-12-04",
- "slot": "盤後",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "edn0420",
-   "url": "https://www.threads.com/@edn0420/post/Dggg_M_I55E",
-   "summary": "今天開高 400 點又翻黑、盤中重挫，喊「有人狙擊台股，救命」",
-   "traffic": 276,
-   "comments": 77,
-   "comment": "一天從紅400翻成綠800多，最痛的不是看錯方向，是開高那段追進去的人。開高走低的長黑，我習慣先看隔天收不收得回這根黑K的一半，收不回就別急著撿。"
+   "username": "ven50353",
+   "url": "https://www.threads.com/@ven50353/post/DghBRYeksJe",
+   "summary": "股市大帳號說自己現股降到剩2成，留言區一堆人問要不要停損",
+   "traffic": 274,
+   "comments": 15,
+   "comment": "現股降到兩成不是看空，是先把睡眠品質買回來。教學生時最常講：倉位大小決定你週末睡不睡得著，不是行情決定的。"
   },
   {
-   "username": "vita0982460726",
-   "url": "https://www.threads.com/@vita0982460726/post/DgeSN3FExJg",
-   "summary": "台達電終於漲停，但成本還要再 6 根漲停才解套的套牢心聲",
-   "traffic": 159,
-   "comments": 69,
-   "comment": "「漲停才看到回家的路」這句寫得太真實。教學生時最常講的是：先別盯成本價，問自己今天如果空手還會不會買它，會就照計畫抱，不會的話成本價只是個數字。"
+   "username": "speechless0730",
+   "url": "https://www.threads.com/@speechless0730/post/DgfhGKeE2BS",
+   "summary": "費半前一晚被消息面拉一大段，發文調侃費半忍不住",
+   "traffic": 261,
+   "comments": 15,
+   "comment": "費半前一晚+3.9%，隔天亞洲盤卻一路收黑，消息拉出來的漲最怕隔天沒量接。追消息的單，進場前先想好錯了在哪出，比猜下一則新聞重要。"
+  },
+  {
+   "username": "chenlihua7881",
+   "url": "https://www.threads.com/@chenlihua7881/post/DghSK6AhMD3",
+   "summary": "今天賣超412億、指數跌落41000，問是不是又要回測",
+   "traffic": 74,
+   "comments": 48,
+   "comment": "今天是量增價跌、收在最低的長黑，代表尾盤沒人願意接。我做指標時發現，這種K棒隔天先看能不能收回實體一半，比猜回測到哪裡實際多了。"
   }
  ]
 }
