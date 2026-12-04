@@ -70,5 +70,25 @@
   "seconds": 60.0,
   "fit": "店外夜景、收尾、通用",
   "license": "自製（music_gen.py 程式合成，未取樣他人作品），著作權屬駒澤屋／壹神，可商用、所有平台可用"
+ },
+ {
+  "file": "komazawa/reels/music/SUKI SUKI 副歌.m4a",
+  "name": "SUKI SUKI 副歌",
+  "bpm": 123,
+  "style": "kpop",
+  "seconds": 30.3,
+  "vocal": true,
+  "fit": "駒澤屋主題曲副歌（有人聲：Suki Suki Sukiyaki），品項連發、沾蛋、快節奏卡點；剪輯單寫 \"music\": \"SUKI SUKI 副歌\" 或 hook／format 含 SUKI、主題曲",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/SUKI SUKI 15秒.m4a",
+  "name": "SUKI SUKI 15秒",
+  "bpm": 123,
+  "style": "kpop",
+  "seconds": 15.6,
+  "vocal": true,
+  "fit": "主題曲副歌前半 15 秒（結尾唱到「駒澤屋 就是我的唯一」），-short 7～15 秒短片",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
  }
 ]
