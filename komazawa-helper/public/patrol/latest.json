@@ -1,31 +1,47 @@
 {
- "id": "2026-12-04-afternoon",
- "date": "2026-12-04",
- "slot": "下午",
- "items": [
-  {
-   "username": "giraffe.4206080",
-   "url": "https://www.threads.com/@giraffe.4206080/post/DgeH-kPEimZ",
-   "summary": "問台中人必吃的在地小吃，自己先投「大麵羹」，只限台中才有的",
-   "traffic": 35,
-   "comments": 70,
-   "comment": "大麵羹一票＋1🙋 壽喜燒店小編也承認，這碗才是台中人的靈魂澱粉😂"
-  },
-  {
-   "username": "chaiolinglai",
-   "url": "https://www.threads.com/@chaiolinglai/post/Dggws3rGf3O",
-   "summary": "問台中北區脆友中午吃什麼",
-   "traffic": 30,
-   "comments": 30,
-   "comment": "北區中午吃啥這題小編也天天卡關🤯 晚上倒是好答，餓到天黑再想到我們🍲"
-  },
-  {
-   "username": "anida.fei_2022",
-   "url": "https://www.threads.com/@anida.fei_2022/post/DggiC7Rkgg0",
-   "summary": "徵求逢甲或台中好吃的口袋名單，順便想讓IG突破400粉",
-   "traffic": 15,
-   "comments": 22,
-   "comment": "魔法助攻一下🪄 逢甲吃膩了就往北區健行路跑，晚上6點開門的駒澤屋壽喜燒等你"
-  }
- ]
+  "id": "2026-12-04-evening",
+  "date": "2026-12-04",
+  "slot": "傍晚",
+  "items": [
+    {
+      "username": "tastastastastas",
+      "url": "https://www.threads.com/@tastastastastas/post/DgfpwrvE7Cq",
+      "summary": "大推台中模範街一間壽喜燒（留言區說是肆食二），16 小時 6.6 萬次瀏覽",
+      "traffic": 1253,
+      "comments": 35,
+      "comment": "身為同行看到這標題，小編默默把糖罐抱更緊了😂 冷天果然就是要來鍋壽喜燒🍲"
+    },
+    {
+      "username": "cxa_7",
+      "url": "https://www.threads.com/@cxa_7/post/DgejEsAkftW",
+      "summary": "台中意外挖到的宵夜滷味攤，品項 10～25 元、開到凌晨 02:30",
+      "traffic": 509,
+      "comments": 56,
+      "comment": "滷大腸才20元，口袋零錢都能點滿一盤😳 深夜的罪惡感好像也跟著打折了"
+    },
+    {
+      "username": "elroy.xx",
+      "url": "https://www.threads.com/@elroy.xx/post/DgaaTSvn9ng",
+      "summary": "冷天吃台中寶屋壽喜燒，還是寵物友善",
+      "traffic": 285,
+      "comments": 17,
+      "comment": "冷天＋壽喜燒＋毛孩陪吃，這組合幸福到犯規🐶🍲 同為壽喜燒人舉雙手贊成"
+    },
+    {
+      "username": "chun_vision",
+      "url": "https://www.threads.com/@chun_vision/post/DgfECZNElOg",
+      "summary": "台中北區篤行路的關東煮，天冷吃一鍋很療癒",
+      "traffic": 159,
+      "comments": 8,
+      "comment": "吸飽湯汁的白蘿蔔才是關東煮真正的主角，這點小編完全不敢反駁🍢"
+    },
+    {
+      "username": "j__y__030",
+      "url": "https://www.threads.com/@j__y__030/post/DgfNYJQk1q3",
+      "summary": "求推薦：台中晚餐要吃什麼（33 則留言）",
+      "traffic": 26,
+      "comments": 33,
+      "comment": "這題小編搶答：冷天就吃壽喜燒🍲 北區健行路駒澤屋18:00開門，店員桌邊幫你開鍋"
+    }
+  ]
 }
