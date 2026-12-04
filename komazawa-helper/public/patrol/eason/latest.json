@@ -1,40 +1,24 @@
 {
- "id": "2026-12-04-盤中",
+ "id": "2026-12-04-盤後",
  "date": "2026-12-04",
- "slot": "盤中",
+ "slot": "盤後",
  "account": "@eason55058",
  "items": [
   {
-   "username": "jimmytalks.ai",
-   "url": "https://www.threads.com/@jimmytalks.ai/post/Dgfrq-egjPX",
-   "summary": "黃仁勳參議院聽證會：議員限他 20 秒講完，他說跟中國脫鉤等於把半個市場讓出去",
-   "traffic": 4623,
-   "comments": 462,
-   "comment": "議員只給20秒，市場倒是先交了答案：隔夜費半收漲3.9%。我做指標時發現，大消息當天看收盤比看直播標題準多了。"
+   "username": "edn0420",
+   "url": "https://www.threads.com/@edn0420/post/Dggg_M_I55E",
+   "summary": "今天開高 400 點又翻黑、盤中重挫，喊「有人狙擊台股，救命」",
+   "traffic": 276,
+   "comments": 77,
+   "comment": "一天從紅400翻成綠800多，最痛的不是看錯方向，是開高那段追進去的人。開高走低的長黑，我習慣先看隔天收不收得回這根黑K的一半，收不回就別急著撿。"
   },
   {
-   "username": "johnsonauguston",
-   "url": "https://www.threads.com/@johnsonauguston/post/DgfZmPqkwxI",
-   "summary": "聽證會直播中，台指期夜間盤一度跌 1000 點，後來拉回到只跌 200 點",
-   "traffic": 3411,
-   "comments": 90,
-   "comment": "一千點的下影線看起來很嚇人，但教學生時最常講的是：消息盤的第一根K棒先別追，等收盤確認方向，手比腦快最容易受傷。"
-  },
-  {
-   "username": "bella_vs_888",
-   "url": "https://www.threads.com/@bella_vs_888/post/DgekxxuE-iK",
-   "summary": "昨天外資買超 363 億、三大法人合計買超 526 億，問這是曙光還是最後一道光",
-   "traffic": 1135,
-   "comments": 121,
-   "comment": "曙光還是最後一道光，我會先看量：昨天漲791點但成交值反而縮，價漲量縮的反彈，接下來量能有沒有跟上才是答案。"
-  },
-  {
-   "username": "stock_glee",
-   "url": "https://www.threads.com/@stock_glee/post/DgfKBjmkp3T",
-   "summary": "昨天加權漲近 2%、櫃買大漲 4.5%，但櫃買融資一天大增 26 億",
-   "traffic": 472,
-   "comments": 32,
-   "comment": "大家盯指數，我反而先看那26億：漲勢裡槓桿長得比價格快，回檔時最先被洗出場的通常就是這批，部位大小比猜方向重要。"
+   "username": "vita0982460726",
+   "url": "https://www.threads.com/@vita0982460726/post/DgeSN3FExJg",
+   "summary": "台達電終於漲停，但成本還要再 6 根漲停才解套的套牢心聲",
+   "traffic": 159,
+   "comments": 69,
+   "comment": "「漲停才看到回家的路」這句寫得太真實。教學生時最常講的是：先別盯成本價，問自己今天如果空手還會不會買它，會就照計畫抱，不會的話成本價只是個數字。"
   }
  ]
 }
