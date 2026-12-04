@@ -90,5 +90,23 @@
   "vocal": true,
   "fit": "主題曲副歌前半 15 秒（結尾唱到「駒澤屋 就是我的唯一」），-short 7～15 秒短片",
   "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/和風Trap.m4a",
+  "name": "和風Trap",
+  "bpm": 140,
+  "style": "trap",
+  "seconds": 71.6,
+  "fit": "太鼓＋三味線＋重低音，前奏短馬上進重拍；快剪、卡點、開鍋冒煙、淋醬油瞬間（老闆 12/04 指定保留）",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權）；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/開店日常.m4a",
+  "name": "開店日常",
+  "bpm": 95,
+  "style": "acoustic",
+  "seconds": 62.0,
+  "fit": "明亮木吉他、清爽日式咖啡廳感；開店前備料、切菜切肉、菜吧、職人日常（老闆 12/04 指定保留）",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權）；可商用、所有平台可用。保留 Suno 訂閱收據"
  }
 ]
