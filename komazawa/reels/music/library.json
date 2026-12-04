@@ -46,5 +46,45 @@
   "vocal": true,
   "fit": "主題曲副歌後段「Dip it！Love it！Suki Suki Sukiyaki」，沾蛋、夾起、快節奏 10～16 秒短片",
   "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/肉一下 開場.m4a",
+  "name": "肉一下 開場",
+  "bpm": 132,
+  "style": "edm",
+  "seconds": 16.6,
+  "vocal": true,
+  "fit": "一問一答「今天累不累？累！肚子餓不餓？餓！那就——肉一下！」，影片第 1 秒就有聲音；10～16 秒短片開場",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/肉一下 副歌.m4a",
+  "name": "肉一下 副歌",
+  "bpm": 132,
+  "style": "edm",
+  "seconds": 18.6,
+  "vocal": true,
+  "fit": "「3！2！1！」倒數後進重拍「肉一下 肉一下 駒澤屋來肉一下」，翻肉／沾蛋快剪卡點",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/剛剛好 副歌.m4a",
+  "name": "剛剛好 副歌",
+  "bpm": 170,
+  "style": "anisong",
+  "seconds": 15.2,
+  "vocal": true,
+  "fit": "「日子太鹹就來點甜，甜甜鹹鹹剛剛好」，關西風煎肉、沾蛋；動畫歌風明亮快節奏",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
+ },
+ {
+  "file": "komazawa/reels/music/今晚駒澤屋 副歌.m4a",
+  "name": "今晚駒澤屋 副歌",
+  "bpm": 148,
+  "style": "anisong",
+  "seconds": 26.0,
+  "vocal": true,
+  "fit": "「駒澤屋！駒澤屋！幸福正在咕嚕咕嚕」，20～26 秒主片、晚餐邀約",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據"
  }
 ]
