@@ -1,32 +1,48 @@
 {
-  "id": "2026-12-04-晚上",
-  "date": "2026-12-04",
-  "slot": "晚上",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "junraffe",
-      "url": "https://www.threads.com/@junraffe/post/Dgec3VkErTz",
-      "summary": "梗文：買股票馬上套牢，就會開始省吃儉用等解套，等於強迫存錢",
-      "traffic": "讚 1,428・留言 41",
-      "comments": 41,
-      "comment": "套牢存錢法最大的bug是解套那天手會癢，馬上又全部買回去😂 教學生時最常講的是：進場前先寫好哪裡認錯，比省便當錢實在多了。"
-    },
-    {
-      "username": "omg_910923",
-      "url": "https://www.threads.com/@omg_910923/post/Dgd_zxaGnyK",
-      "summary": "看盤畫線軟體開始收費，求免費能做技術分析的工具（3.9萬瀏覽）",
-      "traffic": "讚 256・留言 44",
-      "comments": 44,
-      "comment": "其實免費的日K就很夠用，真正讓人看不懂的通常是指標疊太多。我做指標時發現，一張圖只留均線加成交量，判斷反而清楚很多。"
-    },
-    {
-      "username": "kenteliang",
-      "url": "https://www.threads.com/@kenteliang/post/Dghe9Rtkeyg",
-      "summary": "今天黑K收在五日線上、月線走平，他認為是橫盤消化套牢的健康洗盤",
-      "traffic": "讚 33・留言 6",
-      "comments": 6,
-      "comment": "月線走平這點我也認同，但我更在意這根黑K的量。量縮守住叫洗盤，量增還守得住才代表有人在接，兩種後續走法差很多。"
-    }
-  ]
+ "id": "2026-12-04-美股盤",
+ "date": "2026-12-04",
+ "slot": "美股盤",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "shusandesu6294",
+   "url": "https://www.threads.com/@shusandesu6294/post/Dgfcixxklq7",
+   "summary": "老黃聽證會上主席一打斷，費半就應聲下彎的盤中梗圖",
+   "traffic": 1620,
+   "comments": 51,
+   "comment": "主席一開口費半就低頭，這比任何指標都靈敏😂 說真的，這種被新聞牽著走的分K，我的做法是先看收盤站不站得住，盤中那幾根真的不用跟著心跳。"
+  },
+  {
+   "username": "tetsu_chang_",
+   "url": "https://www.threads.com/@tetsu_chang_/post/Dgflzzrk2rK",
+   "summary": "看完黃仁勳聽證會，上漲的不只股票還有血壓",
+   "traffic": 1147,
+   "comments": 49,
+   "comment": "血壓比K線還陡這點完全認同🤣 教學生時最常講的是：看聽證會可以，但別邊看邊下單，消息一句話就能把5分K甩兩次，部位小一點血壓自然就降了。"
+  },
+  {
+   "username": "huangdazo",
+   "url": "https://www.threads.com/@huangdazo/post/Dgh2AYcETQr",
+   "summary": "美國非農遠不如預期、前兩月下修7.8萬，下週利率怎麼走",
+   "traffic": 176,
+   "comments": 6,
+   "comment": "前兩個月合計下修7.8萬人，這個比新增數字本身更值得注意。我看這類數據會等公布後第一根小時K收完再判斷，第一波反應常常只是情緒。"
+  },
+  {
+   "username": "xianghui.xuhair",
+   "url": "https://www.threads.com/@xianghui.xuhair/post/Dgg73ygkkWn",
+   "summary": "新手問高股息配息該買哪支，目前只有一檔",
+   "traffic": 150,
+   "comments": 44,
+   "comment": "先問自己要的是現金流還是總報酬，答案不同選法就不同。我會看除息後多久填息、配息裡有多少來自收益平準金，這兩個比殖利率數字誠實。"
+  },
+  {
+   "username": "stock_welson",
+   "url": "https://www.threads.com/@stock_welson/post/Dgh4OJ3EzwF",
+   "summary": "傳輝達可能延後繳交10Q，盤前先跌7%（尚未證實）",
+   "traffic": 77,
+   "comments": 1,
+   "comment": "傳聞還沒證實，盤前就先跌7%，市場永遠先開槍再問話。遇到消息面跳空，我習慣先看開盤半小時的高低點，平常那套停損距離這時候通常不夠用。"
+  }
+ ]
 }
