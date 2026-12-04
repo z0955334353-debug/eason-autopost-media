@@ -612,6 +612,8 @@ def pick_music(e):
         return next((t for t in lib if t["name"] == usage[day]), None) or lib[0]
     d0 = datetime.strptime(day, "%Y%m%d")
     recent = {v for k, v in usage.items() if k.isdigit() and 0 < (d0 - datetime.strptime(k, "%Y%m%d")).days < 7}
+    vid = sum(clip_dur(c) for c in e.get("clips", []))  # 12/04：人聲歌比影片短會重複唱，排除
+    lib = [t for t in lib if not t.get("vocal") or float(t.get("seconds", 0)) >= vid - 0.5] or lib
     pool = [t for t in lib if t["name"] not in recent] or lib
     blob = json.dumps({k: e.get(k) for k in ("format", "hook", "pin", "title", "slug")}, ensure_ascii=False)
     words = {"SUKI": "SUKI SUKI 副歌", "主題曲": "SUKI SUKI 副歌", "沾蛋": "SUKI SUKI DipIt", "Dip": "SUKI SUKI DipIt", "肉一下": "肉一下 副歌", "累": "肉一下 開場", "餓": "肉一下 開場", "剛剛好": "剛剛好 副歌", "關西": "剛剛好 副歌", "今晚": "今晚駒澤屋 副歌",  # 12/04 老闆：主題曲副歌當短影音配樂
@@ -647,6 +649,8 @@ def apply_lyrics(e):
         if q["start"] >= total - 0.2:
             break
         parts = [x for x in q["text"].split("，") if x]
+        if not parts:
+            continue
         for j, ptxt in enumerate(parts):
             caps.append({"start": q["start"], "end": min(q["end"], total), "text": ptxt, "y": cy + j * 0.05,
                          **({"color": "0xF5C518", "size": 84} if q.get("big") or "Suki" in ptxt or "駒澤屋" in ptxt else {})})
