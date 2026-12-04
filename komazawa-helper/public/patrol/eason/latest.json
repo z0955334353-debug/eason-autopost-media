@@ -1,32 +1,32 @@
 {
- "id": "2026-12-04-下班",
- "date": "2026-12-04",
- "slot": "下班",
- "account": "@eason55058",
- "items": [
-  {
-   "username": "ven50353",
-   "url": "https://www.threads.com/@ven50353/post/DghBRYeksJe",
-   "summary": "股市大帳號說自己現股降到剩2成，留言區一堆人問要不要停損",
-   "traffic": 274,
-   "comments": 15,
-   "comment": "現股降到兩成不是看空，是先把睡眠品質買回來。教學生時最常講：倉位大小決定你週末睡不睡得著，不是行情決定的。"
-  },
-  {
-   "username": "speechless0730",
-   "url": "https://www.threads.com/@speechless0730/post/DgfhGKeE2BS",
-   "summary": "費半前一晚被消息面拉一大段，發文調侃費半忍不住",
-   "traffic": 261,
-   "comments": 15,
-   "comment": "費半前一晚+3.9%，隔天亞洲盤卻一路收黑，消息拉出來的漲最怕隔天沒量接。追消息的單，進場前先想好錯了在哪出，比猜下一則新聞重要。"
-  },
-  {
-   "username": "chenlihua7881",
-   "url": "https://www.threads.com/@chenlihua7881/post/DghSK6AhMD3",
-   "summary": "今天賣超412億、指數跌落41000，問是不是又要回測",
-   "traffic": 74,
-   "comments": 48,
-   "comment": "今天是量增價跌、收在最低的長黑，代表尾盤沒人願意接。我做指標時發現，這種K棒隔天先看能不能收回實體一半，比猜回測到哪裡實際多了。"
-  }
- ]
+  "id": "2026-12-04-晚上",
+  "date": "2026-12-04",
+  "slot": "晚上",
+  "account": "@eason55058",
+  "items": [
+    {
+      "username": "junraffe",
+      "url": "https://www.threads.com/@junraffe/post/Dgec3VkErTz",
+      "summary": "梗文：買股票馬上套牢，就會開始省吃儉用等解套，等於強迫存錢",
+      "traffic": "讚 1,428・留言 41",
+      "comments": 41,
+      "comment": "套牢存錢法最大的bug是解套那天手會癢，馬上又全部買回去😂 教學生時最常講的是：進場前先寫好哪裡認錯，比省便當錢實在多了。"
+    },
+    {
+      "username": "omg_910923",
+      "url": "https://www.threads.com/@omg_910923/post/Dgd_zxaGnyK",
+      "summary": "看盤畫線軟體開始收費，求免費能做技術分析的工具（3.9萬瀏覽）",
+      "traffic": "讚 256・留言 44",
+      "comments": 44,
+      "comment": "其實免費的日K就很夠用，真正讓人看不懂的通常是指標疊太多。我做指標時發現，一張圖只留均線加成交量，判斷反而清楚很多。"
+    },
+    {
+      "username": "kenteliang",
+      "url": "https://www.threads.com/@kenteliang/post/Dghe9Rtkeyg",
+      "summary": "今天黑K收在五日線上、月線走平，他認為是橫盤消化套牢的健康洗盤",
+      "traffic": "讚 33・留言 6",
+      "comments": 6,
+      "comment": "月線走平這點我也認同，但我更在意這根黑K的量。量縮守住叫洗盤，量增還守得住才代表有人在接，兩種後續走法差很多。"
+    }
+  ]
 }
