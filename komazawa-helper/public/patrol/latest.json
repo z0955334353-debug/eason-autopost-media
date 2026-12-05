@@ -1,15 +1,23 @@
 {
- "id": "2026-12-04-night",
- "date": "2026-12-04",
- "slot": "晚上",
- "items": [
-  {
-   "username": "nauioy_",
-   "url": "https://www.threads.com/@nauioy_/post/DgeM-B7kt6A",
-   "summary": "問台中有沒有推薦的宵夜",
-   "traffic": 14,
-   "comments": 31,
-   "comment": "半夜嘴饞舉手🙋 北區健行路駒澤屋最後入座00:30，一鍋壽喜燒暖到睡前"
-  }
- ]
+  "id": "2026-12-05-noon",
+  "date": "2026-12-05",
+  "slot": "中午",
+  "items": [
+    {
+      "username": "carront_",
+      "url": "https://www.threads.com/@carront_/post/DgcI_W_kjUw",
+      "summary": "台中回訪最多次的早午餐／咖啡廳／下午茶清單",
+      "traffic": 4351,
+      "comments": 100,
+      "comment": "能讓人回訪最多次，根本是早午餐界的老夫老妻☕ 壽喜燒小編白天閒，照這份清單跑剛好"
+    },
+    {
+      "username": "iris.ines_foodie11",
+      "url": "https://www.threads.com/@iris.ines_foodie11/post/Dgh_Su4knSp",
+      "summary": "整理 8 家台中素食吃到飽（自助餐＋火鍋）",
+      "traffic": 254,
+      "comments": 22,
+      "comment": "「迴轉火車蔬食火鍋」光店名小編就想跟著繞一圈🚂 分類整理得超清楚，先收藏"
+    }
+  ]
 }
