@@ -43,7 +43,7 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
 警告（12/03 加）：相鄰「下糖／下肉／加肉／貼糖煎…」（生肉還沒變色）合計 > 3 秒（warn_raw）；「加肉」「一片接一片」也算生肉貼糖。
 警告（12/04 加）：「雞肉下鍋／下雞肉」算生食下鍋；全片下糖＋生肉＋生雞合計 > 3.5 秒（不論相不相鄰）也印⚠️（warn_raw）。
 警告（11/27 加）：二選一型在最後一句問句之後，沒有 tag 含「原味」與「沾蛋」各 ≥ 0.8 秒的刀（warn_choice）。
-警告（11/15 加）：第一刀標了 nofood 會印⚠️（第一格一定要是食物）；slug 含 "-short"（單品快版，額外加做、不取代 IG／抖音主片）片段合計不在 7～15 秒會印⚠️。
+警告（11/15 加）：第一刀標了 nofood 會印⚠️（第一格一定要是食物）；slug 含 "-short"（單品快版，額外加做、不取代 IG／抖音主片）片段合計不在 5～15 秒會印⚠️（12/05 從 7 放寬到 5：5.7 秒迷因片分享 1.4 萬）；-short 最後一刀是靜態盤／滿桌／沒食物也印⚠️（12/05 加）。
 警告（11/16 加）：同一支原片、原片時間相隔不到 4 秒的兩刀（不論相不相鄰）印⚠️「可能同一動作切兩次」；兩刀標了不同 tag 就不算。
 警告（11/18 加）：同義動作算同一個 tag（冒煙／起霧／倒醬油→淋醬油、化糖／撒糖→下糖，見 ACTION_ALIAS）；
   tag 是 抹油／下糖／空鍋／加水／木桶／招牌／店門（NOFOOD_TAGS）就算沒標 nofood 也算「沒有食物」。
@@ -272,9 +272,16 @@ def warn_food(e):
     if clips and is_nofood(clips[0]):
         msgs.append("第一刀沒有食物（nofood）：11/15 研究 5 支高流量片有 4 支第 0.2 秒就是食物（和牛盤、夾起拉高、整隻雞吊起）")
     slug = str(e.get("slug", ""))
-    rng = (30, 35) if "-ig" in slug else (27, 32) if "-tiktok" in slug else (7, 15) if "-short" in slug else None
+    rng = (30, 35) if "-ig" in slug else (27, 32) if "-tiktok" in slug else (5, 15) if "-short" in slug else None
     if rng and not (rng[0] - 0.05 <= t <= rng[1] + 0.05):
         msgs.append(f"片段合計 {t:.1f} 秒，不在 {rng[0]}～{rng[1]} 秒（不含片尾延長）：補一刀食物或剪短")
+    if "-short" in slug and clips:
+        # 12/05 研究：同一招「傳給○○的朋友」，5.7 秒停在肉從蛋碗拉起 → 分享 1.4 萬（讚 3.8 倍）；
+        # 23 秒停在靜止滿桌 → 分享 720。-short 最後一刀要是夾起／沾蛋／拉起的動作，不要靜態盤或滿桌。
+        last = clips[-1]
+        lt = str(last.get("tag", ""))
+        if is_nofood(last) or lt in STATIC_TAGS or (lt.endswith("盤") and "端" not in lt) or "滿桌" in lt:
+            msgs.append(f"-short 最後一刀是「{lt or '無 tag'}」（靜態／沒食物）：改停在夾起、沾蛋拉起的動作上（12/05 研究）")
     for m in msgs:
         print("⚠️ " + m)
     return msgs
