@@ -1,64 +1,40 @@
 {
- "id": "2026-12-06-盤中",
+ "id": "2026-12-06-盤後",
  "date": "2026-12-06",
- "slot": "盤中",
+ "slot": "盤後",
  "account": "@eason55058",
  "items": [
   {
-   "username": "unclestocknotes",
-   "url": "https://www.threads.com/@unclestocknotes/post/DgibSzjFZ9D",
-   "summary": "輝達要求伺服器廠暫停出貨重審，把供應鏈依衝擊程度分四層整理（27萬瀏覽）",
-   "traffic": 2230,
-   "comments": 98,
-   "comment": "分層比新聞標題有用多了。重點在8週是每張單重審、不是停工，營收是延後不是消失；我做指標時會看價跌時量有沒有放大，沒放量多半是在等數字，不是在逃命。"
+   "username": "rj.lin.509",
+   "url": "https://www.threads.com/@rj.lin.509/post/DgkKd8PkQMX",
+   "summary": "魏哲家在聽證會說晶圓不夠是因為設備商供不上，請美方去找 ASML、應材",
+   "traffic": 7124,
+   "comments": 59,
+   "comment": "這段最值得記的不是甩鍋，是瓶頸位置換了：卡住的從晶圓變成設備。我做指標時發現，產業瓶頸一移動，資金的眼睛通常也跟著移。"
   },
   {
-   "username": "uncle_jack1987",
-   "url": "https://www.threads.com/@uncle_jack1987/post/DghHk01mCwD",
-   "summary": "程式交易者分享今年的純多方波段策略：滑點壓力測試、獲利因子1.51，準備讓策略畢業",
-   "traffic": 405,
-   "comments": 28,
-   "comment": "滑點直接拉到10點做壓力測試，這個習慣比勝率還值錢。教學生時最常講的是：策略要畢業不一定是因為虧，而是行情結構變了，先定好退場條件的人才走得久。"
+   "username": "mrwaterdrop",
+   "url": "https://www.threads.com/@mrwaterdrop/post/DgkzxYsE73K",
+   "summary": "澄清自己不是只喊 ALL IN，也主張全球分散到歐股、日股（VT、VWRA）",
+   "traffic": 525,
+   "comments": 46,
+   "comment": "「他奶奶ALL IN、蛋蛋捏緊」可以當交易室標語了😂 分散不是怕輸，是讓自己在最難熬那段還睡得著，抱得住比選得準難多了。"
   },
   {
-   "username": "chouhsun0924",
-   "url": "https://www.threads.com/@chouhsun0924/post/DgiC1bVk5tV",
-   "summary": "那斯達克、費半大跌、台積電ADR跌近5%，擔心週一開盤一片綠",
-   "traffic": 296,
-   "comments": 12,
-   "comment": "ADR跌深的週末最難熬，大家腦中都已經先跌完一輪了。這種時候我只做一件事：開盤前先寫好能接受的最大虧損，盤中不臨時改，情緒就沒地方插手。"
+   "username": "ben1991future",
+   "url": "https://www.threads.com/@ben1991future/post/DgjsYOBG91Q",
+   "summary": "週末接龍「一句話證明你做過期貨」，大家分享移停損、半夜看盤的血淚",
+   "traffic": 125,
+   "comments": 75,
+   "comment": "停損單設好了，結果是設給自己看的。後來我改成進場同時掛好條件單，手指再癢也碰不到，人性只能用流程關起來。"
   },
   {
-   "username": "owo.daily_",
-   "url": "https://www.threads.com/@owo.daily_/post/DghV7gRE53y",
-   "summary": "存股新手問老手：上個月市值型基金跌到12塊多覺得好恐怖，怎麼訓練自己不怕跌？",
-   "traffic": 159,
-   "comments": 100,
-   "comment": "會怕很正常，跌的時候還敢打開帳戶的人本來就是少數。真正讓人抱得住的不是意志力，是部位大小——跌兩成還睡得著的金額，才是你的長期金額。"
-  },
-  {
-   "username": "yue86917",
-   "url": "https://www.threads.com/@yue86917/post/DgiI0DiHedh",
-   "summary": "黃金漲、費半和那斯達克跌、台幣還貶值，問為什麼台灣這邊還扛得住",
-   "traffic": 141,
-   "comments": 93,
-   "comment": "黃金漲是避險、費半跌是風險偏好降、匯率貶代表資金往外走，三個一起看才有意思。這邊撐得住的時候我反而盯量能，硬撐跟真強差在成交量。"
-  },
-  {
-   "username": "_yihei",
-   "url": "https://www.threads.com/@_yihei/post/Dghj1pcI9lx",
-   "summary": "新手玩美股一年把存款虧掉50%的心路歷程，從+10%一路抱到-50%",
-   "traffic": 116,
-   "comments": 43,
-   "comment": "每一格都太真實了。數學很殘酷：虧50%要漲100%才回本，所以新手第一課不是選股，是在-10%那格就先決定好走不走。"
-  },
-  {
-   "username": "k0985455567",
-   "url": "https://www.threads.com/@k0985455567/post/DgjkzbkE-Wt",
-   "summary": "用「油箱滿、司機換人」比喻輝達換執行長，對標普、那斯達克和AI敘事的影響",
-   "traffic": 103,
-   "comments": 16,
-   "comment": "比喻很傳神。我更在意的是集中度：一檔權重大到能牽動整個指數時，買指數其實也在押單一公司，這點很多定期定額的人沒意識到。"
+   "username": "pw._.s",
+   "url": "https://www.threads.com/@pw._.s/post/Dgj2s9XE1Ej",
+   "summary": "22 歲想養成閱讀習慣，請大家推薦理財和自我提升的工具書",
+   "traffic": 47,
+   "comments": 35,
+   "comment": "22歲開始讀就贏很多人了。教學生時最常講的是：先讀一本講風險的，再讀講報酬的，順序反過來，學費通常比書錢貴很多。"
   }
  ]
 }
