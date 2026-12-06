@@ -603,7 +603,7 @@ def warn_zoom(c, src):
 
 
 MUSIC_DIR = ROOT / "music"
-MUSIC_VOL = 0.3  # 配樂 -20 LUFS × 0.3 ≈ -30.5 LUFS，比現場聲（-30、鍋裡 +4～+8）小，聽得到但不搶
+MUSIC_VOL = 0.5  # 老闆 12/06「音樂加大」：配樂 -20 LUFS × 0.5 ≈ -26 LUFS，比現場聲（-30）大約 4 dB（原 0.3 ≈ -30.5，和現場聲一樣大、聽不太到）
 
 
 def _day(e):
@@ -642,7 +642,7 @@ def pick_music(e):
     return pool[int(day) % len(pool)]
 
 
-VOCAL_VOL = 0.75  # 12/04 老闆：有人聲的主題曲要聽得到歌詞、畫面配合歌詞
+VOCAL_VOL = 0.95  # 12/04 老闆：有人聲的主題曲要聽得到歌詞；12/06 老闆「音樂加大」0.75→0.95（約 +2 dB）
 
 
 def apply_lyrics(e):
