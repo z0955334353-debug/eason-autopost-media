@@ -645,6 +645,19 @@ def pick_music(e):
 VOCAL_VOL = 0.95  # 12/04 老闆：有人聲的主題曲要聽得到歌詞；12/06 老闆「音樂加大」0.75→0.95（約 +2 dB）
 
 
+def music_dyn(e, mv, total, music):
+    """12/06 老闆「音樂變化」：純音樂不要從頭到尾一樣大。
+    開場鉤子（第一句字幕前）和片尾店資訊卡音樂放大 ×1.6，中段剪煎肉、滋滋聲時收到 ×0.8 讓現場聲出來。
+    有人聲的主題曲要聽得到歌詞，維持原音量。剪輯單 "music_dyn": false 可關。"""
+    if music.get("vocal") or e.get("music_dyn") is False:
+        return f"volume={mv}"
+    caps = [float(c["start"]) for c in e.get("captions", []) if "start" in c]
+    hook_end = min(caps) - 0.15 if caps else min(4.0, total / 4)
+    end_start = total - float(e.get("end_secs", 0)) - 0.1 if e.get("end_secs") else total
+    hi, lo = mv * 1.6, mv * 0.8
+    return f"volume='if(lt(t,{hook_end:.2f}),{hi:.3f},if(gt(t,{end_start:.2f}),{hi:.3f},{lo:.3f}))':eval=frame"
+
+
 def apply_lyrics(e):
     """配到有人聲的歌（library 標 vocal）時：字幕改成 music/lyrics.json 的歌詞（逗號斷兩行），配樂音量拉高。
     剪輯單 "lyrics": false 可關掉，維持自己的字幕。"""
@@ -827,10 +840,10 @@ def main(edl_path):
             mi = base_idx + len(sfx)
             mv = float(e.get("music_vol", MUSIC_VOL))
             mix.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-                       f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5,volume={mv}[mus]")
+                       f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5,{music_dyn(e, mv, total, music)}[mus]")
             names.append("[mus]")
         mix.append("".join(names) + f"amix=inputs={len(names)}:duration=first:normalize=0,"
-                   + ("alimiter=limit=0.89[amx]" if live_lufs is not None else "loudnorm=I=-14:TP=-1.5:LRA=11[amx]"))
+                   + "loudnorm=I=-13:TP=-2.5:LRA=11,alimiter=limit=0.75:level=false[amx]")  # 12/06（單次 loudnorm 實測會少約 1.5 dB，設 -13 成片約 -14.5）：有 live_lufs 時以前只過 alimiter → 成片只有 -22～-25 LUFS（太小聲），一律拉到 IG／抖音的 -14
         filters += mix
         alabel = "[amx]"
     cmd = ["ffmpeg", "-v", "error", "-y", *inputs]
