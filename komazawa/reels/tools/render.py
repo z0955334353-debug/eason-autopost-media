@@ -662,7 +662,10 @@ def apply_lyrics(e):
     """配到有人聲的歌（library 標 vocal）時：字幕改成 music/lyrics.json 的歌詞（逗號斷兩行），配樂音量拉高。
     剪輯單 "lyrics": false 可關掉，維持自己的字幕。"""
     m = pick_music(e)
-    if not m or not m.get("vocal") or e.get("lyrics") is False:
+    # 老闆 12/06：短影音一律不放歌詞，用原本剪輯字幕；只有「新歌主題曲宣傳片」剪輯單寫 "lyrics": true 才放歌詞
+    if not m or not m.get("vocal") or e.get("lyrics") is not True:
+        if m and m.get("vocal"):
+            e.setdefault("music_vol", VOCAL_VOL)
         return
     p = MUSIC_DIR / "lyrics.json"
     cues = json.loads(p.read_text(encoding="utf-8")).get(m["name"], []) if p.exists() else []
