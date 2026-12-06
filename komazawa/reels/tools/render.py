@@ -843,7 +843,7 @@ def main(edl_path):
             mi = base_idx + len(sfx)
             mv = float(e.get("music_vol", MUSIC_VOL))
             mix.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-                       f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5,{music_dyn(e, mv, total, music)}[mus]")
+                       f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, min(total, float(music.get('seconds') or total)) - 1.5):.2f}:d=1.5,{music_dyn(e, mv, total, music)}[mus]")
             names.append("[mus]")
         mix.append("".join(names) + f"amix=inputs={len(names)}:duration=first:normalize=0,"
                    + "loudnorm=I=-13:TP=-2.5:LRA=11,alimiter=limit=0.75:level=false[amx]")  # 12/06（單次 loudnorm 實測會少約 1.5 dB，設 -13 成片約 -14.5）：有 live_lufs 時以前只過 alimiter → 成片只有 -22～-25 LUFS（太小聲），一律拉到 IG／抖音的 -14
