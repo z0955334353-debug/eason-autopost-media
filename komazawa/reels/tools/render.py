@@ -617,14 +617,18 @@ def pick_music(e):
     if e.get("music") is False or not (MUSIC_DIR / "library.json").exists():
         return None
     lib = json.loads((MUSIC_DIR / "library.json").read_text(encoding="utf-8"))
-    if isinstance(e.get("music"), str):
-        return next((t for t in lib if t["name"] == e["music"]), None)
     usage = json.loads((MUSIC_DIR / "usage.json").read_text(encoding="utf-8")) if (MUSIC_DIR / "usage.json").exists() else {}
     day = _day(e)
-    if usage.get(day):
-        return next((t for t in lib if t["name"] == usage[day]), None) or lib[0]
     d0 = datetime.strptime(day, "%Y%m%d")
     recent = {v for k, v in usage.items() if k.isdigit() and 0 < (d0 - datetime.strptime(k, "%Y%m%d")).days < 7}
+    if isinstance(e.get("music"), str):
+        # 12/06 成效追蹤：剪輯單指定曲名會繞過「7 天內不重複」→ 12/04、12/06 連用 SUKI SUKI 副歌（帳號同期 2 支 SUKI MV 平均觀看 5.3～5.7 秒，全帳號最低）。
+        # 指定的歌 7 天內用過就改自動輪播；真的要重複（例如新歌宣傳）剪輯單加 "music_lock": true。
+        if e["music"] not in recent or e.get("music_lock") or usage.get(day) == e["music"]:
+            return next((t for t in lib if t["name"] == e["music"]), None)
+        print(f"⚠️ 指定配樂「{e['music']}」7 天內用過 → 改自動輪播（要硬用請加 \"music_lock\": true）")
+    if usage.get(day):
+        return next((t for t in lib if t["name"] == usage[day]), None) or lib[0]
     vid = sum(clip_dur(c) for c in e.get("clips", []))  # 12/04：人聲歌比影片短會重複唱，排除
     lib = [t for t in lib if not t.get("vocal") or float(t.get("seconds", 0)) >= vid - 0.5] or lib
     pool = [t for t in lib if t["name"] not in recent] or lib
