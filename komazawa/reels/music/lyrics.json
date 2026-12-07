@@ -2,60 +2,60 @@
  "SUKI SUKI 副歌": [
   {
    "start": 0.0,
-   "end": 1.9,
+   "end": 2.4,
    "text": "Suki Suki Sukiyaki",
    "shot": "夾起／沾蛋 主角鏡頭"
   },
   {
-   "start": 1.9,
-   "end": 3.9,
+   "start": 2.4,
+   "end": 4.2,
    "text": "每一口，都讓我著迷",
    "shot": "醬汁肉特寫"
   },
   {
-   "start": 3.9,
-   "end": 5.8,
+   "start": 4.2,
+   "end": 6.0,
    "text": "Suki Suki Sukiyaki",
    "shot": "淋醬油"
   },
   {
-   "start": 5.8,
-   "end": 7.8,
+   "start": 6.0,
+   "end": 7.9,
    "text": "今天快樂，不必客氣",
    "shot": "生啤／整桌"
   },
   {
-   "start": 7.8,
-   "end": 9.5,
+   "start": 7.9,
+   "end": 9.7,
    "text": "Oh my my！Oh my my！",
    "shot": "翻肉快剪 2 刀"
   },
   {
-   "start": 9.5,
-   "end": 11.2,
+   "start": 9.7,
+   "end": 11.6,
    "text": "好吃到，忘了時間",
    "shot": "蛋汁肉慢動作"
   },
   {
-   "start": 11.2,
-   "end": 13.2,
+   "start": 11.6,
+   "end": 13.5,
    "text": "Suki Suki Sukiyaki",
    "shot": "夾起"
   },
   {
-   "start": 13.2,
-   "end": 15.5,
+   "start": 13.5,
+   "end": 15.4,
    "text": "駒澤屋，就是我的唯一",
    "shot": "店招／店門口"
   },
   {
-   "start": 15.5,
+   "start": 15.4,
    "end": 17.3,
    "text": "Dip it！Love it！",
    "shot": "沾蛋"
   },
   {
-   "start": 17.4,
+   "start": 17.3,
    "end": 19.2,
    "text": "Suki Suki Sukiyaki",
    "shot": "夾起"
@@ -67,20 +67,20 @@
    "shot": "沾蛋"
   },
   {
-   "start": 21.3,
+   "start": 21.1,
    "end": 23.0,
    "text": "Suki Suki Sukiyaki",
    "shot": "備料或菜吧"
   },
   {
-   "start": 24.6,
-   "end": 28.8,
+   "start": 26.2,
+   "end": 29.0,
    "text": "Dip it！Love it！",
    "shot": "沾蛋 2 刀"
   },
   {
-   "start": 28.8,
-   "end": 30.3,
+   "start": 29.0,
+   "end": 31.0,
    "text": "Suki Suki Sukiyaki",
    "shot": "收在夾起或店名"
   }
@@ -88,48 +88,48 @@
  "SUKI SUKI 15秒": [
   {
    "start": 0.0,
-   "end": 1.9,
+   "end": 2.4,
    "text": "Suki Suki Sukiyaki",
    "shot": "夾起／沾蛋 主角鏡頭"
   },
   {
-   "start": 1.9,
-   "end": 3.9,
+   "start": 2.4,
+   "end": 4.2,
    "text": "每一口，都讓我著迷",
    "shot": "醬汁肉特寫"
   },
   {
-   "start": 3.9,
-   "end": 5.8,
+   "start": 4.2,
+   "end": 6.0,
    "text": "Suki Suki Sukiyaki",
    "shot": "淋醬油"
   },
   {
-   "start": 5.8,
-   "end": 7.8,
+   "start": 6.0,
+   "end": 7.9,
    "text": "今天快樂，不必客氣",
    "shot": "生啤／整桌"
   },
   {
-   "start": 7.8,
-   "end": 9.5,
+   "start": 7.9,
+   "end": 9.7,
    "text": "Oh my my！Oh my my！",
    "shot": "翻肉快剪 2 刀"
   },
   {
-   "start": 9.5,
-   "end": 11.2,
+   "start": 9.7,
+   "end": 11.6,
    "text": "好吃到，忘了時間",
    "shot": "蛋汁肉慢動作"
   },
   {
-   "start": 11.2,
-   "end": 13.2,
+   "start": 11.6,
+   "end": 13.5,
    "text": "Suki Suki Sukiyaki",
    "shot": "夾起"
   },
   {
-   "start": 13.2,
+   "start": 13.5,
    "end": 15.6,
    "text": "駒澤屋，就是我的唯一",
    "shot": "店招／店門口"
@@ -245,80 +245,80 @@
  ],
  "肉一下 副歌": [
   {
-   "start": 1.0,
-   "end": 2.8,
+   "start": 0.9,
+   "end": 4.4,
    "text": "3！2！1！",
    "shot": "下糖→淋醬油"
   },
   {
-   "start": 2.8,
-   "end": 5.1,
+   "start": 4.4,
+   "end": 6.3,
    "text": "肉一下 肉一下",
    "shot": "翻肉 2 刀",
    "big": true
   },
   {
-   "start": 5.1,
-   "end": 6.9,
+   "start": 6.3,
+   "end": 8.1,
    "text": "駒澤屋來 肉一下",
    "shot": "夾起",
    "big": true
   },
   {
-   "start": 6.9,
-   "end": 8.7,
+   "start": 8.1,
+   "end": 9.9,
    "text": "煎一下，沾一下",
    "shot": "煎肉→沾蛋"
   },
   {
-   "start": 8.7,
-   "end": 10.3,
+   "start": 9.9,
+   "end": 11.7,
    "text": "幸福就是這一下",
    "shot": "蛋汁肉"
   },
   {
-   "start": 10.3,
-   "end": 12.4,
+   "start": 11.7,
+   "end": 13.5,
    "text": "肉一下 肉一下",
    "shot": "翻肉 2 刀",
    "big": true
   },
   {
-   "start": 12.4,
-   "end": 14.2,
+   "start": 13.5,
+   "end": 15.2,
    "text": "煩惱通通放一下",
    "shot": "生啤"
   },
   {
-   "start": 14.2,
-   "end": 15.9,
+   "start": 15.2,
+   "end": 17.1,
    "text": "笑一下，吃一下",
    "shot": "夾起"
   },
   {
-   "start": 15.9,
-   "end": 17.6,
+   "start": 17.1,
+   "end": 18.9,
    "text": "今天快樂最大",
    "shot": "整桌／店招",
    "big": true
   },
   {
-   "start": 17.6,
-   "end": 19.8,
+   "start": 18.9,
+   "end": 26.1,
    "text": "Hey！Hey！Sukiyaki！",
    "shot": "淋醬油冒煙",
    "big": true
   },
   {
-   "start": 19.8,
-   "end": 22.5,
+   "start": 26.1,
+   "end": 34.4,
    "text": "Hey！Hey！駒澤屋！",
    "shot": "店招",
    "big": true
   },
   {
-   "start": 22.5,
-   "end": 30.5,
+   "start": 34.4,
+   "end": 35.2,
    "text": "",
    "shot": "翻肉、沾蛋、夾起快剪（間奏）"
   }
@@ -326,76 +326,76 @@
  "剛剛好 副歌": [
   {
    "start": 0.2,
-   "end": 3.2,
+   "end": 3.6,
    "text": "鍋還沒熱，就聞到一陣香",
    "shot": "店門口／入座"
   },
   {
-   "start": 3.2,
-   "end": 7.2,
+   "start": 3.6,
+   "end": 7.1,
    "text": "牛脂抹過鍋，肉片先下場",
    "shot": "下肉"
   },
   {
-   "start": 7.2,
-   "end": 10.2,
+   "start": 7.1,
+   "end": 10.4,
    "text": "撒一匙糖，醬油沿著鍋邊淌",
    "shot": "下糖→淋醬油"
   },
   {
-   "start": 10.2,
-   "end": 16.2,
+   "start": 10.4,
+   "end": 16.4,
    "text": "滋的一聲響",
    "shot": "淋醬油冒煙",
    "big": true
   },
   {
-   "start": 16.8,
+   "start": 16.4,
    "end": 18.5,
    "text": "日子太鹹，就來點甜",
    "shot": "下糖／淋醬油"
   },
   {
    "start": 18.5,
-   "end": 20.5,
+   "end": 19.8,
    "text": "甜甜鹹鹹 剛剛好",
    "shot": "醬汁肉",
    "big": true
   },
   {
-   "start": 20.5,
-   "end": 22.6,
+   "start": 19.8,
+   "end": 21.5,
    "text": "和牛先煎，香氣在繞",
    "shot": "煎肉"
   },
   {
-   "start": 22.6,
-   "end": 23.9,
+   "start": 21.5,
+   "end": 23.4,
    "text": "沾上生蛋 你就笑",
    "shot": "沾蛋"
   },
   {
-   "start": 23.9,
-   "end": 25.9,
+   "start": 23.4,
+   "end": 25.0,
    "text": "駒澤屋 駒澤屋",
    "shot": "店招／店門口",
    "big": true
   },
   {
-   "start": 25.9,
-   "end": 27.8,
+   "start": 25.0,
+   "end": 27.1,
    "text": "關西的味道，在這裡找",
    "shot": "淋醬油冒煙"
   },
   {
-   "start": 27.8,
-   "end": 29.8,
+   "start": 27.1,
+   "end": 29.0,
    "text": "今天辛苦，先吃飽",
    "shot": "整桌"
   },
   {
-   "start": 29.8,
-   "end": 31.8,
+   "start": 29.0,
+   "end": 32.1,
    "text": "剛剛好 剛剛好",
    "shot": "夾起",
    "big": true
@@ -404,57 +404,57 @@
  "今晚駒澤屋 副歌": [
   {
    "start": 0.0,
-   "end": 5.8,
+   "end": 6.8,
    "text": "所有煩惱，全部拋在身後",
    "shot": "翻肉／醬汁滾"
   },
   {
-   "start": 6.3,
-   "end": 8.3,
+   "start": 6.8,
+   "end": 8.6,
    "text": "駒澤屋！駒澤屋！",
    "shot": "店招",
    "big": true
   },
   {
-   "start": 8.3,
-   "end": 11.3,
+   "start": 8.6,
+   "end": 11.5,
    "text": "幸福正在，咕嚕咕嚕",
    "shot": "醬汁滾"
   },
   {
-   "start": 11.3,
-   "end": 14.4,
+   "start": 11.5,
+   "end": 14.5,
    "text": "一口肉，一口滿足",
    "shot": "夾起沾蛋"
   },
   {
-   "start": 14.4,
-   "end": 19.2,
+   "start": 14.5,
+   "end": 19.5,
    "text": "今天的快樂，由我做主",
    "shot": "生啤／菜吧"
   },
   {
-   "start": 19.2,
-   "end": 21.2,
+   "start": 19.5,
+   "end": 21.4,
    "text": "駒澤屋！駒澤屋！",
    "shot": "店門口",
    "big": true
   },
   {
-   "start": 21.2,
-   "end": 23.8,
+   "start": 21.4,
+   "end": 24.0,
    "text": "把美好的時光留住",
    "shot": "整桌"
   },
   {
-   "start": 23.8,
-   "end": 26.8,
+   "start": 24.0,
+   "end": 27.5,
    "text": "不管明天，有多忙碌",
    "shot": "備料（切菜切肉）"
   },
   {
-   "start": 26.8,
-   "end": 32.0,
+   "start": 27.5,
+   "end": 32.6,
    "text": "今晚就讓自己幸福",
    "shot": "夾起沾蛋"
   }
