@@ -1,32 +1,64 @@
 {
- "id": "2026-12-07-晚上",
+ "id": "2026-12-07-美股盤",
  "date": "2026-12-07",
- "slot": "晚上",
+ "slot": "美股盤",
  "account": "@eason55058",
  "items": [
   {
-   "username": "god23aaa",
-   "url": "https://www.threads.com/@god23aaa/post/DgpGqyQmnCL",
-   "summary": "加權指數重挫2,077點，問三大法人才賣兩百多億是怎麼跌的",
-   "traffic": 235,
-   "comments": 83,
-   "comment": "跌兩千點、法人只賣兩百億，答案其實很殘酷：不是賣的人多，是接的人不見了。我做指標時發現，買盤自己抽走的急殺，比爆量殺更難判斷哪裡是底。"
+   "username": "xuyumiqing",
+   "url": "https://www.threads.com/@xuyumiqing/post/Dgm3yxME0aB",
+   "summary": "自嘲今年最失敗的投資不是買輝達，而是買一大批冬裝（爆紅梗文）",
+   "traffic": "7.6萬",
+   "comments": "753",
+   "comment": "冬裝至少穿得到，套住的部位只能看。說真的，買錯東西大家都會認，買錯股票卻常常死不認，差別就在有沒有事先寫好出場條件。"
   },
   {
-   "username": "aalpha_kids",
-   "url": "https://www.threads.com/@aalpha_kids/post/DgpaNb3E4G5",
-   "summary": "輝達大跌，自嘲本來以為特斯拉是這波美股避風港",
-   "traffic": 93,
-   "comments": 1,
-   "comment": "把高波動股當避風港，有點像颱風天躲進帆船裡😂 系統性大跌時，各標的相關性會一起往上衝，平常的分散這時候常常只剩心理安慰。"
+   "username": "pts.news",
+   "url": "https://www.threads.com/@pts.news/post/DgoVTBukb2N",
+   "summary": "公視新聞：外媒報導輝達要台灣夥伴暫停伺服器出貨，華碩、仁寶發重訊說一切正常",
+   "traffic": "3,803",
+   "comments": "40",
+   "comment": "重訊說一切正常，價格卻常常先跌給你看，這就是消息面的時間差。我做指標時發現，這種時候看量能有沒有放大，比追每一則新聞實在多了。"
   },
   {
-   "username": "good_star333",
-   "url": "https://www.threads.com/@good_star333/post/Dgo5aiJGOsb",
-   "summary": "大跌日梗文：韭韭們不會互踩了，留言區一起取暖",
-   "traffic": 57,
-   "comments": 39,
-   "comment": "跌到這種程度，大家終於從互踩變成互相取暖了😂 說真的，這時候最該踩一下的是自己的部位大小，睡得著的倉位才是對的倉位。"
+   "username": "edn0420",
+   "url": "https://www.threads.com/@edn0420/post/DgoO0MOI1xr",
+   "summary": "今天早盤暴跌逾 2,000 點、跌破 4 萬點和年線，「又要公園集合了」",
+   "traffic": "1,296",
+   "comments": "84",
+   "comment": "公園集合前先做一件事：把手上每檔的停損價重新寫一次。跌破年線不代表明天會怎樣，但代表你當初買進的理由該重新檢查了。"
+  },
+  {
+   "username": "t8506091",
+   "url": "https://www.threads.com/@t8506091/post/DgnO1GUkbJx",
+   "summary": "美股從今天起一天 23 小時都能交易",
+   "traffic": "853",
+   "comments": "39",
+   "comment": "23小時能交易，不代表要盯23小時。教學生時最常講的是：交易時間越長，越要先規定自己幾點以後不看盤，睡眠也是風控的一部分。"
+  },
+  {
+   "username": "stock_glee",
+   "url": "https://www.threads.com/@stock_glee/post/Dgpimm1ksVV",
+   "summary": "美股盤前速報：特斯拉和SpaceX終止合併、期指偏弱，留言區喊「一點好消息都沒有」",
+   "traffic": "353",
+   "comments": "7",
+   "comment": "11條消息幾乎全偏空的晚上，最該做的反而是把部位縮到睡得著的大小。壞消息擠在一起的時候，波動通常比方向更傷人。"
+  },
+  {
+   "username": "_yu.0050.uu_",
+   "url": "https://www.threads.com/@_yu.0050.uu_/post/Dgpe7Vvkysl",
+   "summary": "提醒高檔套牢的人：空頭趨勢裡每次反彈都可能只是逃命波",
+   "traffic": "237",
+   "comments": "21",
+   "comment": "高點一次比一次低還在等解套，最痛的往往不是虧損本身，而是那段被綁住的時間。反彈到前高附近量縮過不去，就是很誠實的訊號。"
+  },
+  {
+   "username": "1month2percent",
+   "url": "https://www.threads.com/@1month2percent/post/DgmujEwERLT",
+   "summary": "推薦 7 本非交易類的書，說能改變交易思維，問大家書架上有幾本",
+   "traffic": "155",
+   "comments": "14",
+   "comment": "七本裡我最常重看的是《一如既往》，因為工具一直在換，人在虧損時的反應幾乎沒變過。書看完，最後還是得靠一張交易紀錄表落地。"
   }
  ]
 }
