@@ -1,40 +1,32 @@
 {
-  "id": "2026-12-06-美股盤",
-  "date": "2026-12-06",
-  "slot": "美股盤",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "aoyamaa._",
-      "url": "https://www.threads.com/@aoyamaa._/post/DgmzG0bEZIp",
-      "summary": "美股研究帳號談週一盤勢：月線暫守、季線反壓，要看量能與輝達調查後續，不排除二次探底",
-      "traffic": 357,
-      "comments": 4,
-      "comment": "月線守住、季線壓著，這種夾心位置最考驗耐心。我做指標時發現，反彈量能如果比下跌那幾天還小，通常只是換手喘口氣，等量出來再表態都不遲。"
-    },
-    {
-      "username": "dana__bchen",
-      "url": "https://www.threads.com/@dana__bchen/post/Dgm4AyvH2iK",
-      "summary": "下週聯準會、博通財報、CPI 連發，加上美股延長到 23 小時交易，提醒保守、活下來才是贏家",
-      "traffic": 275,
-      "comments": 0,
-      "comment": "已知的升息一碼反而最不可怕，真正會甩人下車的是同一週連發的數據。事件密集的週，我習慣先把部位砍到睡得著的大小，看錯也只是小傷。"
-    },
-    {
-      "username": "howjc.yaung.5",
-      "url": "https://www.threads.com/@howjc.yaung.5/post/Dgm5ahZnyQG",
-      "summary": "週五夜盤美股殺、台指硬撐；從周線看甲骨文、費半、輝達三顆炸彈，提醒多空留意",
-      "traffic": 248,
-      "comments": 2,
-      "comment": "一邊重殺一邊硬撐，這種背離我會先當成警訊而不是底氣。拉到周線看是對的，日線上的強撐常常只是在買時間，周K收的那根才算數。"
-    },
-    {
-      "username": "fariflavia",
-      "url": "https://www.threads.com/@fariflavia/post/DgltylZACh9",
-      "summary": "那斯達克等交易所 12/7 起每天 23 小時交易，問大家會多盯一個盤還是眼不見為淨",
-      "traffic": 147,
-      "comments": 0,
-      "comment": "我選眼不見為淨，盯盤時間變長不會讓判斷變準，只會讓手變癢。教學生時最常講的是：先定好幾點看、看完就關，紀律比資訊量值錢。"
-    }
-  ]
+ "id": "2026-12-07-盤中",
+ "date": "2026-12-07",
+ "slot": "盤中",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "jivan.emochat",
+   "url": "https://www.threads.com/@jivan.emochat/post/Dgln8-mjh0u",
+   "summary": "問大家2026最感謝自己的決定，很多人聊存錢、定期定額",
+   "traffic": 355,
+   "comments": 516,
+   "comment": "猜很多人的答案會是「開始定期定額」或「學會停損」，剛好都是跟當下情緒唱反調的決定。今天這種開盤，就是在考這兩題。"
+  },
+  {
+   "username": "mio05244",
+   "url": "https://www.threads.com/@mio05244/post/Dgl84yiGFf_",
+   "summary": "週末就在問禮拜一台股會跌多少，今天開盤直接揭曉",
+   "traffic": 115,
+   "comments": 131,
+   "comment": "答案揭曉得很快😅 教學生時最常講的是：比起猜跌多少，先看這個跌幅有沒有超過你進場前設的最大虧損。超過就減碼，沒超過就照計畫，別被開盤那根長黑帶著走。"
+  },
+  {
+   "username": "tinacook432",
+   "url": "https://www.threads.com/@tinacook432/post/DgoQiR3k_TR",
+   "summary": "開盤暴跌1800點，日韓都開高，怎麼只有台股在跳樓",
+   "traffic": 31,
+   "comments": 19,
+   "comment": "日韓開高、我們獨跌，差在權重結構：半導體占太重，費半上週五-6.4%的帳一定先算到這裡。跳空開低最忌一早急著接，至少等前30分鐘的低點守住再說。"
+  }
+ ]
 }
