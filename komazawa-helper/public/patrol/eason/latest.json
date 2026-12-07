@@ -1,32 +1,24 @@
 {
- "id": "2026-12-07-盤中",
+ "id": "2026-12-07-盤後",
  "date": "2026-12-07",
- "slot": "盤中",
+ "slot": "盤後",
  "account": "@eason55058",
  "items": [
   {
-   "username": "jivan.emochat",
-   "url": "https://www.threads.com/@jivan.emochat/post/Dgln8-mjh0u",
-   "summary": "問大家2026最感謝自己的決定，很多人聊存錢、定期定額",
-   "traffic": 355,
-   "comments": 516,
-   "comment": "猜很多人的答案會是「開始定期定額」或「學會停損」，剛好都是跟當下情緒唱反調的決定。今天這種開盤，就是在考這兩題。"
+   "username": "adora19971203",
+   "url": "https://www.threads.com/@adora19971203/post/DgoTZrOn9dn",
+   "summary": "問「台股為什麼今天大跌」，串裡整理了美國半導體上週五重摔、權值股帶頭跌的原因",
+   "traffic": 124,
+   "comments": 35,
+   "comment": "原因大家都整理好了，我更在意的是今天這根K的長相：恐慌日爆量收在最低，跟爆量後收出長下影，是兩種完全不同的劇本。先看清楚再動，不差這一天。"
   },
   {
-   "username": "mio05244",
-   "url": "https://www.threads.com/@mio05244/post/Dgl84yiGFf_",
-   "summary": "週末就在問禮拜一台股會跌多少，今天開盤直接揭曉",
-   "traffic": 115,
-   "comments": 131,
-   "comment": "答案揭曉得很快😅 教學生時最常講的是：比起猜跌多少，先看這個跌幅有沒有超過你進場前設的最大虧損。超過就減碼，沒超過就照計畫，別被開盤那根長黑帶著走。"
-  },
-  {
-   "username": "tinacook432",
-   "url": "https://www.threads.com/@tinacook432/post/DgoQiR3k_TR",
-   "summary": "開盤暴跌1800點，日韓都開高，怎麼只有台股在跳樓",
-   "traffic": 31,
-   "comments": 19,
-   "comment": "日韓開高、我們獨跌，差在權重結構：半導體占太重，費半上週五-6.4%的帳一定先算到這裡。跳空開低最忌一早急著接，至少等前30分鐘的低點守住再說。"
+   "username": "migo520520520",
+   "url": "https://www.threads.com/@migo520520520/post/DgomMSeEWUh",
+   "summary": "新手發問：今天跌了將近 2000 點到底怎麼回事",
+   "traffic": 5,
+   "comments": 26,
+   "comment": "簡單說是上週五美國半導體重摔，今天開盤一次補跌。教學生時我最常講的是：比起搞懂原因，先問自己這筆錢再少一成晚上睡不睡得著，睡不著就是部位太大了。"
   }
  ]
 }
