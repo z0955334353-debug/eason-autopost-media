@@ -42,6 +42,8 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
 警告（12/02 加）：第一刀 tag 是打蛋／菜盤／蔬菜吧／飲料這類（WEAK_OPEN）、同一支原片連續刀合計 > 12 秒、字幕用擬聲字（咕嘟、滋滋…）（warn_open）。
 警告（12/03 加）：相鄰「下糖／下肉／加肉／貼糖煎…」（生肉還沒變色）合計 > 3 秒（warn_raw）；「加肉」「一片接一片」也算生肉貼糖。
 警告（12/04 加）：「雞肉下鍋／下雞肉」算生食下鍋；全片下糖＋生肉＋生雞合計 > 3.5 秒（不論相不相鄰）也印⚠️（warn_raw）。
+（clips 最後一刀可加 "loop": true：循環收尾，接回第一刀同一支原片、原片時間差 ≤ 2 秒、≤ 1.5 秒；不算同原片分開／同 tag 重複，12/07 加 warn_loop）
+警告（12/07 加）：字幕提到「沾蛋／醬油／切」，字幕期間卻沒有對應 tag 的刀（warn_capmatch）。
 警告（11/27 加）：二選一型在最後一句問句之後，沒有 tag 含「原味」與「沾蛋」各 ≥ 0.8 秒的刀（warn_choice）。
 警告（11/15 加）：第一刀標了 nofood 會印⚠️（第一格一定要是食物）；slug 含 "-short"（單品快版，額外加做、不取代 IG／抖音主片）片段合計不在 5～15 秒會印⚠️（12/05 從 7 放寬到 5：5.7 秒迷因片分享 1.4 萬）；-short 最後一刀是靜態盤／滿桌／沒食物也印⚠️（12/05 加）。
 警告（11/16 加）：同一支原片、原片時間相隔不到 4 秒的兩刀（不論相不相鄰）印⚠️「可能同一動作切兩次」；兩刀標了不同 tag 就不算。
@@ -258,7 +260,7 @@ def warn_food(e):
             nf_all += d
             nf_early += max(0.0, min(t + d, 10.0) - min(t, 10.0))
         tag = canon(c.get("tag"))
-        if tag and tag != last_tag:
+        if tag and tag != last_tag and not c.get("loop"):
             if tag in used:
                 msgs.append(f"動作「{tag}」在片中出現不只一次（老闆 11/14：同一動作只留最好的一段）")
             used.add(tag)
@@ -293,7 +295,7 @@ def warn_near(e, gap=4.0):
     多半是同一個動作被切兩次 → 印⚠️ 提醒（兩刀標了不同 tag 就不算）。只印不擋，回傳警告清單（測試用）。"""
     msgs, seen = [], []
     for i, c in enumerate(e.get("clips", [])):
-        if not c.get("id"):
+        if not c.get("id") or c.get("loop"):
             continue
         s, en = float(c["start"]), float(c["end"])
         for j, (fid, s2, e2, tag2) in seen:
@@ -481,7 +483,7 @@ def warn_source(e):
     msgs, pos = [], {}
     clips = e.get("clips", [])
     for i, c in enumerate(clips):
-        if c.get("id"):
+        if c.get("id") and not c.get("loop"):
             pos.setdefault(c["id"], []).append(i)
     for sid, idx in pos.items():
         n = [k + 1 for k in idx]
@@ -582,6 +584,62 @@ def warn_raw(e, limit=3.0, total_limit=3.5):
     if total > total_limit:
         msgs.append(f"全片下糖／生肉／生雞下鍋合計 {total:.1f} 秒（清水裡的生肉、白雞肉不會讓人想吃）：合計砍到 {total_limit:.1f} 秒內，"
                     f"雞壽喜燒改放醬色熟雞或夾起的那一刀")
+    for m in msgs:
+        print("⚠️ " + m)
+    return msgs
+
+
+# 12/07 檢討：IG 18.9～23.3 秒字幕「收乾了 夾起來沾蛋」底下是鍋裡收汁、翻肉，真正沾蛋那刀在 26.2 秒才出現（字跟畫面對不上）。
+# → 字幕提到的動作，字幕掛著的時間裡要有對應 tag 的刀（重疊 ≥ 一半或 ≥ 1 秒）。
+CAPTION_NEEDS = {"沾蛋": {"沾蛋"}, "醬油": {"淋醬油"}, "切": {"切肉", "切菜", "切南瓜"}}
+
+
+def _cap_hit(kw, tag, tags):
+    # 沾蛋：沾蛋牽絲、蛋汁裹肉、夾進蛋碗、夾起（夾起就沾蛋）都算；打蛋、端蛋不算
+    if kw == "沾蛋":
+        return tag in tags or tag.startswith("夾") or ("蛋" in tag and tag not in ("打蛋", "端蛋"))
+    return tag in tags or any(t in tag for t in tags)
+
+
+def warn_capmatch(e):
+    """字幕寫「沾蛋／醬油／切」，但字幕期間沒有對應 tag 的刀（ACTION_ALIAS 正規化後比對），印⚠️。只印不擋，回傳警告清單（測試用）。"""
+    msgs, spans, t = [], [], 0.0
+    for c in e.get("clips", []):
+        d = clip_dur(c)
+        spans.append((t, t + d, canon(c.get("tag"))))
+        t += d
+    for cap in e.get("captions", []):
+        text, s0, s1 = str(cap.get("text", "")), float(cap.get("start", 0)), float(cap.get("end", 0))
+        for kw, tags in CAPTION_NEEDS.items():
+            if kw not in text:
+                continue
+            ov = sum(max(0.0, min(s1, b) - max(s0, a)) for a, b, tg in spans if tg and _cap_hit(kw, tg, tags))
+            if ov < min(1.0, (s1 - s0) / 2):
+                msgs.append(f"字幕「{text}」（{s0:.1f}～{s1:.1f} 秒）提到「{kw}」，但這段時間沒有 tag 是{'／'.join(sorted(tags))}的刀："
+                            f"字要掛在那個動作上（字寫的東西整句期間都要在畫面上）")
+    for m in msgs:
+        print("⚠️ " + m)
+    return msgs
+
+
+def warn_loop(e, max_dur=1.5):
+    """12/07 研究：@achifood 聖誕小屋（分享 3.3 萬）、@love.eat_mandy 茶館（分享 5,922）最後 1 秒都接回第一格同一句（循環），
+    12/01 橋山 10 秒片也是。clip 可加 "loop": true＝循環收尾刀：只能是最後一刀、跟第一刀同一支原片、≤ max_dur 秒，
+    原片時間要在第一刀前後 2 秒內（看起來像回到開頭）。有 loop 的刀不算 warn_source／warn_near／同 tag 重複。只印不擋，回傳警告清單。"""
+    msgs, clips = [], e.get("clips", [])
+    for i, c in enumerate(clips):
+        if not c.get("loop"):
+            continue
+        if i != len(clips) - 1:
+            msgs.append(f"第 {i + 1} 刀標了 loop，但循環收尾刀只能是最後一刀")
+            continue
+        first = clips[0]
+        if not c.get("id") or c.get("id") != first.get("id"):
+            msgs.append("loop 刀跟第一刀不是同一支原片：循環要接回第一格的同一個畫面")
+        elif abs(float(c["start"]) - float(first["start"])) > 2.0:
+            msgs.append(f"loop 刀原片 {float(c['start']):g} 秒離第一刀 {float(first['start']):g} 秒太遠（> 2 秒），接回去看起來不像同一格")
+        if clip_dur(c) > max_dur:
+            msgs.append(f"loop 刀 {clip_dur(c):.1f} 秒太長（≤ {max_dur:g} 秒），只要讓人感覺回到開頭")
     for m in msgs:
         print("⚠️ " + m)
     return msgs
@@ -723,6 +781,8 @@ def main(edl_path):
     warn_choice(e)
     warn_open(e)
     warn_raw(e)
+    warn_capmatch(e)
+    warn_loop(e)
     apply_lyrics(e)
     tmp = Path("/tmp/kzr")
     tmp.mkdir(exist_ok=True)
