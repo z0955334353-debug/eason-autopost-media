@@ -1,0 +1,57 @@
+[
+ {
+  "file": "komazawa/reels/music/SUKI SUKI 副歌.m4a",
+  "name": "SUKI SUKI 副歌",
+  "bpm": 123,
+  "style": "kpop",
+  "seconds": 30.3,
+  "vocal": true,
+  "fit": "駒澤屋主題曲副歌（有人聲：Suki Suki Sukiyaki），品項連發、沾蛋、快節奏卡點；剪輯單寫 \"music\": \"SUKI SUKI 副歌\" 或 hook／format 含 SUKI、主題曲",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據",
+  "paused_reason": "2026-12-07 老闆反映店名「駒澤屋」被 AI 唱成「黑澤屋」等錯音 → 暫停，待用「居澤屋」同音字 Cover 重唱、老闆確認後再放回 library.json"
+ },
+ {
+  "file": "komazawa/reels/music/SUKI SUKI 15秒.m4a",
+  "name": "SUKI SUKI 15秒",
+  "bpm": 123,
+  "style": "kpop",
+  "seconds": 15.6,
+  "vocal": true,
+  "fit": "主題曲副歌前半 15 秒（結尾唱到「駒澤屋 就是我的唯一」），-short 7～15 秒短片；只給 16 秒以內的短片",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據",
+  "paused_reason": "2026-12-07 老闆反映店名「駒澤屋」被 AI 唱成「黑澤屋」等錯音 → 暫停，待用「居澤屋」同音字 Cover 重唱、老闆確認後再放回 library.json"
+ },
+ {
+  "file": "komazawa/reels/music/肉一下 副歌.m4a",
+  "name": "肉一下 副歌",
+  "bpm": 132,
+  "style": "edm",
+  "seconds": 30.5,
+  "vocal": true,
+  "fit": "「3！2！1！」倒數後進重拍「肉一下 肉一下 駒澤屋來肉一下」，翻肉／沾蛋快剪卡點",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據",
+  "paused_reason": "2026-12-07 老闆反映店名「駒澤屋」被 AI 唱成「黑澤屋」等錯音 → 暫停，待用「居澤屋」同音字 Cover 重唱、老闆確認後再放回 library.json"
+ },
+ {
+  "file": "komazawa/reels/music/剛剛好 副歌.m4a",
+  "name": "剛剛好 副歌",
+  "bpm": 170,
+  "style": "anisong",
+  "seconds": 31.6,
+  "vocal": true,
+  "fit": "「日子太鹹就來點甜，甜甜鹹鹹剛剛好」，關西風煎肉、沾蛋；動畫歌風明亮快節奏",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據",
+  "paused_reason": "2026-12-07 老闆反映店名「駒澤屋」被 AI 唱成「黑澤屋」等錯音 → 暫停，待用「居澤屋」同音字 Cover 重唱、老闆確認後再放回 library.json"
+ },
+ {
+  "file": "komazawa/reels/music/今晚駒澤屋 副歌.m4a",
+  "name": "今晚駒澤屋 副歌",
+  "bpm": 148,
+  "style": "anisong",
+  "seconds": 32.1,
+  "vocal": true,
+  "fit": "「駒澤屋！駒澤屋！幸福正在咕嚕咕嚕」，20～26 秒主片、晚餐邀約",
+  "license": "Suno Pro 付費方案生成並於 2026-12-04 由 Pro 帳號官方下載（Suno 商用授權），歌詞為駒澤屋原創；可商用、所有平台可用。保留 Suno 訂閱收據",
+  "paused_reason": "2026-12-07 老闆反映店名「駒澤屋」被 AI 唱成「黑澤屋」等錯音 → 暫停，待用「居澤屋」同音字 Cover 重唱、老闆確認後再放回 library.json"
+ }
+]
