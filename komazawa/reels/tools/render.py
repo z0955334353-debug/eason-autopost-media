@@ -44,6 +44,7 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
 警告（12/03 加）：相鄰「下糖／下肉／加肉／貼糖煎…」（生肉還沒變色）合計 > 3 秒（warn_raw）；「加肉」「一片接一片」也算生肉貼糖。
 警告（12/04 加）：「雞肉下鍋／下雞肉」算生食下鍋；全片下糖＋生肉＋生雞合計 > 3.5 秒（不論相不相鄰）也印⚠️（warn_raw）。
 （clips 最後一刀可加 "loop": true：循環收尾，接回第一刀同一支原片、原片時間差 ≤ 2 秒、≤ 1.5 秒；不算同原片分開／同 tag 重複，12/07 加 warn_loop）
+警告（12/08 加）：沒有食物（nofood／店門／招牌）的刀落在 10～20 秒印⚠️（warn_food）。
 警告（12/07 加）：字幕提到「沾蛋／醬油／切」，字幕期間卻沒有對應 tag 的刀（warn_capmatch）。
 警告（11/27 加）：二選一型在最後一句問句之後，沒有 tag 含「原味」與「沾蛋」各 ≥ 0.8 秒的刀（warn_choice）。
 警告（11/15 加）：第一刀標了 nofood 會印⚠️（第一格一定要是食物）；slug 含 "-short"（單品快版，額外加做、不取代 IG／抖音主片）片段合計不在 5～15 秒會印⚠️（12/05 從 7 放寬到 5：5.7 秒迷因片分享 1.4 萬）；-short 最後一刀是靜態盤／滿桌／沒食物也印⚠️（12/05 加）。
@@ -255,11 +256,14 @@ def warn_food(e):
     """11/14 檢討：v3 第 2～12 秒是空湯鍋、木桶、招牌，10 秒沒有食物；倒醬油出現 3 次（老闆 11/14：同一動作只留一次）。
     clip 可選填 "nofood": true（畫面沒有能吃的東西）與 "tag": "倒醬油"（動作名稱）。只印不擋，回傳警告清單（測試用）。"""
     msgs, t, nf_all, nf_early, last_tag, used = [], 0.0, 0.0, 0.0, None, set()
+    nf_mid = []
     for c in e.get("clips", []):
         d = clip_dur(c)
         if is_nofood(c):
             nf_all += d
             nf_early += max(0.0, min(t + d, 10.0) - min(t, 10.0))
+            if t < 20.0 and t + d > 10.0:
+                nf_mid.append((t, d, c.get("tag") or "nofood"))
         tag = canon(c.get("tag"))
         if tag and tag != last_tag and not c.get("loop"):
             if tag in used:
@@ -269,6 +273,10 @@ def warn_food(e):
         t += d
     if nf_early > 1.55:
         msgs.append(f"前 10 秒有 {nf_early:.1f} 秒沒有食物（nofood），最多 1.5 秒：老闆「越看越想吃」")
+    for st, d, tg in nf_mid:
+        # 12/08 檢討：IG 平均觀看卡在 5.5 秒（帳號中位數 9 秒），12/08 v2 在 10.4～12.4 秒放了 2 秒夜晚店門，
+        # 正好是想留住人的那段。研究 12/08：@hua__1010 店門只在第 0.3 秒（人物走進去）與最後一格出現，中段全是食物。
+        msgs.append(f"{st:.1f} 秒「{tg}」{d:.1f} 秒沒有食物，落在 10～20 秒（留存關鍵段）：店門／招牌只能放開場 POV 或最後 3 秒，不然刪掉（12/08 加）")
     if nf_all > 3.05:
         msgs.append(f"沒有食物的畫面合計 {nf_all:.1f} 秒，最多 1 刀（3 秒內）")
     clips = e.get("clips", [])
