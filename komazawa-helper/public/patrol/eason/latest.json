@@ -1,32 +1,24 @@
 {
- "id": "2026-12-08-晚上",
+ "id": "2026-12-08-美股盤",
  "date": "2026-12-08",
- "slot": "晚上",
+ "slot": "美股盤",
  "account": "@eason55058",
  "items": [
   {
-   "username": "lillian.mylife",
-   "url": "https://www.threads.com/@lillian.mylife/post/DgrYvGDkxdu",
-   "summary": "今天盤勢壞掉，大家轉貼哲哲直播「整組壞掉」的片段自嘲（57 萬次瀏覽）",
-   "traffic": 11000,
-   "comments": 331,
-   "comment": "市場最殘酷也最公平的地方：不管名氣多大、分析多完整，看錯一樣要付學費。真正的差別只在停損是事先寫好的，還是事後才想起來。"
+   "username": "panther.balance",
+   "url": "https://www.threads.com/@panther.balance/post/DgokR7sI5AA",
+   "summary": "那斯達克開始 23 小時交易，作者擔心資金又被吸走。",
+   "traffic": 65,
+   "comments": 2,
+   "comment": "美股交易時間拉長到23小時，最先被考驗的不是資金，是睡眠。夜深流動性薄、價差容易拉開，這種時段我只用限價單，不想讓一根長影線決定隔天心情。"
   },
   {
-   "username": "shusandesu6294",
-   "url": "https://www.threads.com/@shusandesu6294/post/DgrSRRpkpp7",
-   "summary": "未來 48 小時三件大事：輝達 10-Q 季報、Fed 年內最後一次利率決議、美國 11 月 CPI",
-   "traffic": 2788,
-   "comments": 181,
-   "comment": "重大數據公布前夜，最實際的準備不是猜方向，而是先算好：如果跳空跟你想的相反，帳戶最多能承受多少。算不出來，就代表部位太大了。"
-  },
-  {
-   "username": "nowhere_law",
-   "url": "https://www.threads.com/@nowhere_law/post/Dgrfy5yES_7",
-   "summary": "「週四會暴跌」的恐慌文，留言區一片失眠、提前砍倉",
-   "traffic": 264,
-   "comments": 36,
-   "comment": "恐慌貼文最大的殺傷力不是準不準，而是讓人整晚睡不著、隔天開盤用情緒下單。教學生時我都說：前一晚就把劇本寫好，跌了做什麼、不跌做什麼，盤中只照表執行。"
+   "username": "tvbslivenews",
+   "url": "https://www.threads.com/@tvbslivenews/post/DgsBsROAGND",
+   "summary": "新聞：金管會要證交所年底前交報告，「一張千股」的交易單位可能改變。",
+   "traffic": 37,
+   "comments": 7,
+   "comment": "股票交易單位要是從一張千股改小，進場門檻低了，衝動下單也跟著變容易。教學生時最常講：單位再小，每筆先想好最多願意虧多少，部位才不會越買越亂。"
   }
  ]
 }
