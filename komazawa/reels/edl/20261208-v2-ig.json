@@ -1,0 +1,249 @@
+{
+ "slug": "20261208-v2-ig",
+ "format": "情境型",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.64,
+ "caption_y": 0.12,
+ "caption_size": 72,
+ "hook": {
+  "stack": [
+   "今晚不想出門？",
+   "傳給那個怕冷的人"
+  ],
+  "sub": "台中北區健行路"
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 3.0,
+   "end": 5.33,
+   "text": "這種天 就想吃熱的"
+  },
+  {
+   "start": 5.4,
+   "end": 7.94,
+   "text": "關西風 醬油最後淋"
+  },
+  {
+   "start": 8.01,
+   "end": 11.44,
+   "text": "第一鍋 店員桌邊開"
+  },
+  {
+   "start": 12.51,
+   "end": 14.34,
+   "text": "這麼晚 燈還亮著"
+  },
+  {
+   "start": 17.21,
+   "end": 19.14,
+   "text": "今天的和牛"
+  },
+  {
+   "start": 19.21,
+   "end": 20.83,
+   "text": "醬色 上來了"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/thud.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 12.19,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/click.wav",
+   "at": 26.94,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1gLCCba_ueUi219gfH69JZOA70IKtMn9O",
+   "start": 9.0,
+   "end": 11.2,
+   "speed": 0.75,
+   "tag": "翻肉",
+   "punch": true,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.58,
+    "w": 0.62
+   },
+   "gain_db": 4
+  },
+  {
+   "id": "1QwkHoHJwBSKVrC9A3VqmuIgIYXL9rxgQ",
+   "start": 11.0,
+   "end": 13.4,
+   "speed": 1.0,
+   "tag": "醬汁肉",
+   "zoom": {
+    "x": 0.42,
+    "y": 0.6,
+    "w": 0.62
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1QwkHoHJwBSKVrC9A3VqmuIgIYXL9rxgQ",
+   "start": 29.2,
+   "end": 31.6,
+   "speed": 0.92,
+   "tag": "淋醬油",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.62,
+    "w": 0.62
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1LTnSOT2grI1UIQjdu8VBDLtX5s02lqVG",
+   "start": 28.6,
+   "end": 31.4,
+   "speed": 0.8,
+   "tag": "撈肉",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.58,
+    "w": 0.65
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1LTnSOT2grI1UIQjdu8VBDLtX5s02lqVG",
+   "start": 33.0,
+   "end": 34.0,
+   "speed": 1.0,
+   "tag": "醬汁滾",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.52,
+    "w": 0.65
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1WqKfl8QjbozOytSQoV2VUdwxXigtTPl2",
+   "start": 2.8,
+   "end": 4.7,
+   "speed": 1.0,
+   "tag": "店門",
+   "nofood": true,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.5,
+    "w": 0.75
+   },
+   "gain_db": -6
+  },
+  {
+   "id": "1ns09iU2ifNjG6uAMQDpxjtKd-Veh7pl4",
+   "start": 98.6,
+   "end": 100.7,
+   "speed": 0.75,
+   "tag": "夾翻",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.6,
+    "w": 0.75
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1vUqxsiEZx0GwFFGhoWNb2MhBADfKCc5Z",
+   "start": 1.6,
+   "end": 3.6,
+   "speed": 1.0,
+   "tag": "和牛盤",
+   "push": true,
+   "zoom": {
+    "x": 0.62,
+    "y": 0.62,
+    "w": 0.62
+   },
+   "gain_db": -4
+  },
+  {
+   "id": "1ns09iU2ifNjG6uAMQDpxjtKd-Veh7pl4",
+   "start": 102.2,
+   "end": 103.3,
+   "speed": 0.65,
+   "tag": "起鍋",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.6,
+    "w": 0.75
+   },
+   "gain_db": 2
+  },
+  {
+   "id": "1GV0Z2tQ30q5ziRwWDp06sx-DvoGAjiLG",
+   "start": 37.8,
+   "end": 39.4,
+   "speed": 0.8,
+   "tag": "夾起",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.52,
+    "w": 0.8
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1kMucL9-NYFF9dX8stnXqbaykPPP9P9rD",
+   "start": 28.0,
+   "end": 29.2,
+   "speed": 1.0,
+   "tag": "夾肉",
+   "zoom": {
+    "x": 0.4,
+    "y": 0.68,
+    "w": 0.62
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "1GV0Z2tQ30q5ziRwWDp06sx-DvoGAjiLG",
+   "start": 40.4,
+   "end": 42.2,
+   "speed": 0.7,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.52,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1kMucL9-NYFF9dX8stnXqbaykPPP9P9rD",
+   "start": 30.5,
+   "end": 33.4,
+   "speed": 0.82,
+   "tag": "蛋汁肉",
+   "zoom": {
+    "x": 0.4,
+    "y": 0.68,
+    "w": 0.62
+   }
+  }
+ ],
+ "copy": {
+  "ig": "說好天冷不出門，結果外套已經穿上了。\n走出門之後就簡單了：醬汁在鍋裡滾，豆腐慢慢吸飽，夾起來沾蛋。\n關西風的順序是醬油最後才淋；第一鍋店員桌邊幫你開，之後換你自己煮。\n你身邊最怕冷、最難約出門的那個人，叫什麼名字？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "傳給那個怕冷的人：醬汁都滾了，台中北區健行路，最後入座 00:30 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
