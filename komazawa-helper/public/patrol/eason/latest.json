@@ -1,32 +1,56 @@
 {
-  "id": "2026-12-09-晚上",
-  "date": "2026-12-09",
-  "slot": "晚上",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "wjl_183",
-      "url": "https://www.threads.com/@wjl_183/post/DgpF_YWozFF",
-      "summary": "基金大跌那天照樣定期定額扣款，留言區一片「什麼時候回本」",
-      "traffic": 169,
-      "comments": 11,
-      "comment": "定期定額剛好扣在大跌日，心裡難受很正常，但這正是這個方法的設計：跌的時候，同樣金額買到更多單位數。真正會傷到自己的，是這時候手癢停扣。"
-    },
-    {
-      "username": "itou__kaiji",
-      "url": "https://www.threads.com/@itou__kaiji/post/DgucAsJFpyX",
-      "summary": "交易影片帳號說今天素材太少不做影片，留言都在虧他",
-      "traffic": 87,
-      "comments": 10,
-      "comment": "沒素材的交易日，反而最值得寫進日記。教學生時最常講的是：只記大起大落的日子，看不出自己有沒有紀律；那些「什麼都沒做」的日子，才是守規則的證明。"
-    },
-    {
-      "username": "georytyy",
-      "url": "https://www.threads.com/@georytyy/post/DgunbS0khYK",
-      "summary": "美股期指跟台指期今晚突然一根沖天炮，大家猜是輝達財報文件過關",
-      "traffic": 34,
-      "comments": 3,
-      "comment": "盤後突然拉出一根長紅K，最難的不是猜是什麼消息，是忍住不追。消息面拉出來的K棒，我習慣等收盤確認站不站得住，再決定要不要動。"
-    }
-  ]
+ "id": "2026-12-09-美股盤",
+ "date": "2026-12-09",
+ "slot": "美股盤",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "aimi7847",
+   "url": "https://www.threads.com/@aimi7847/post/DgoWJJ4iI_k",
+   "summary": "問美股不是改成 23 小時交易了嗎，怎麼深夜都不太動",
+   "traffic": 782,
+   "comments": 87,
+   "comment": "美股改成快一整天都能交易，不代表一整天都有人在交易。深夜那幾個小時量很薄，價格不太動很正常，真的突然動起來，反而要留意是不是少數大單推的。"
+  },
+  {
+   "username": "m191314",
+   "url": "https://www.threads.com/@m191314/post/DgunaCpFD0T",
+   "summary": "期貨晚上突然拉一根，猜是輝達交 10-Q 的好消息",
+   "traffic": 326,
+   "comments": 32,
+   "comment": "消息還沒證實、價格先衝一根，這種時候最常見的錯是急著追。教學生時最常講的是：消息面拉出來的長紅，先等它收完，看隔天開盤站不站得住，再決定要不要動。"
+  },
+  {
+   "username": "cupmistock",
+   "url": "https://www.threads.com/@cupmistock/post/Dgum13AkozE",
+   "summary": "台指期旱地拔蔥，不知道發生啥事",
+   "traffic": 219,
+   "comments": 35,
+   "comment": "盤面突然拔一根又說不出原因時，該先問的不是要不要追，而是手上的部位能不能承受它原路掉回去。看不懂的K棒，最好的回應常常是先不動。"
+  },
+  {
+   "username": "all_eup",
+   "url": "https://www.threads.com/@all_eup/post/DguxYfFGorj",
+   "summary": "梗文：大家都很急，但美股甚至還沒開盤",
+   "traffic": 130,
+   "comments": 5,
+   "comment": "還沒開盤就先急，通常是部位已經大到讓自己坐不住。我做指標時發現，最容易後悔的單，很多都是在開盤前那段焦慮裡下的。"
+  },
+  {
+   "username": "kimliangg",
+   "url": "https://www.threads.com/@kimliangg/post/DgrID10EyzU",
+   "summary": "交易策略如果有用，世界上就不會有這麼多賠錢的人",
+   "traffic": 83,
+   "comments": 78,
+   "comment": "策略有用跟你做不做得到是兩回事。同一套進出規則，差別常在部位大小：倉位小到睡得著才執行得下去，倉位一重，再好的策略都會被自己改掉。"
+  },
+  {
+   "username": "bella_vs_888",
+   "url": "https://www.threads.com/@bella_vs_888/post/DgtPon_E8Cu",
+   "summary": "早上提醒美股開低、別亂進場別追漲",
+   "traffic": 47,
+   "comments": 18,
+   "comment": "早上看美股開低就想躲，晚上一根長紅又想衝，一天被同一個市場甩兩次最累。把進場理由寫在下單前，比盯著海外報價猜方向實在多了。"
+  }
+ ]
 }
