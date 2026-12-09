@@ -1,24 +1,48 @@
 {
- "id": "2026-12-08-美股盤",
- "date": "2026-12-08",
- "slot": "美股盤",
+ "id": "2026-12-09-盤中",
+ "date": "2026-12-09",
+ "slot": "盤中",
  "account": "@eason55058",
  "items": [
   {
-   "username": "panther.balance",
-   "url": "https://www.threads.com/@panther.balance/post/DgokR7sI5AA",
-   "summary": "那斯達克開始 23 小時交易，作者擔心資金又被吸走。",
-   "traffic": 65,
-   "comments": 2,
-   "comment": "美股交易時間拉長到23小時，最先被考驗的不是資金，是睡眠。夜深流動性薄、價差容易拉開，這種時段我只用限價單，不想讓一根長影線決定隔天心情。"
+   "username": "s178178",
+   "url": "https://www.threads.com/@s178178/post/DgoXlzUIGtd",
+   "summary": "大跌後有人說被他害慘，他回「沒有融資，等久就有機會大贏」",
+   "traffic": 1564,
+   "comments": 20,
+   "comment": "沒開槓桿的人最大的本錢是時間；用借來的錢就沒有「等」這個選項，追繳通知會替你決定什麼時候出場。"
   },
   {
-   "username": "tvbslivenews",
-   "url": "https://www.threads.com/@tvbslivenews/post/DgsBsROAGND",
-   "summary": "新聞：金管會要證交所年底前交報告，「一張千股」的交易單位可能改變。",
-   "traffic": 37,
+   "username": "stockoldbull",
+   "url": "https://www.threads.com/@stockoldbull/post/DgpAPD_kWC0",
+   "summary": "史上第四大跌點，法人只賣一百多億、期貨空單還回補，到底是誰在賣",
+   "traffic": 402,
+   "comments": 77,
+   "comment": "大跌那天法人賣得不多，壓垮價格的常是散戶自己的恐慌單和斷頭單。教學生時最常講：進場前先寫好認錯的條件，才不會在最低點被情緒按下賣出鍵。"
+  },
+  {
+   "username": "winnie419419",
+   "url": "https://www.threads.com/@winnie419419/post/DgsRRShEjiX",
+   "summary": "睡前美股整理：市場在等 Fed 利率決議和輝達 10-Q 補件期限",
+   "traffic": 156,
+   "comments": 5,
+   "comment": "大事件前一晚最容易犯的錯，是用重倉去賭結果。我做指標時發現，消息公布後的第一根K棒很常騙人，等第二、三根把方向走出來再動，代價小很多。"
+  },
+  {
+   "username": "_rosa6872_",
+   "url": "https://www.threads.com/@_rosa6872_/post/DgpfhPsE0k_",
+   "summary": "特斯拉和 SpaceX 終止合併談判，盤前大跌",
+   "traffic": 85,
    "comments": 7,
-   "comment": "股票交易單位要是從一張千股改小，進場門檻低了，衝動下單也跟著變容易。教學生時最常講：單位再小，每筆先想好最多願意虧多少，部位才不會越買越亂。"
+   "comment": "靠併購傳聞撐起來的漲幅，談判一破常常一天就吐回去。題材還沒落地前，部位要小到消息破局也不會心痛。"
+  },
+  {
+   "username": "witch_hana",
+   "url": "https://www.threads.com/@witch_hana/post/DgtKfWWE8vD",
+   "summary": "輝達快腰斬，擔心台股個股回不到之前高點，想聽樂觀看法",
+   "traffic": 42,
+   "comments": 18,
+   "comment": "龍頭腰斬的時候，該問的不是會不會漲回去，而是這筆錢等得起幾年。等不起就把部位縮到睡得著，腦袋才有空間看清楚趨勢。"
   }
  ]
 }
