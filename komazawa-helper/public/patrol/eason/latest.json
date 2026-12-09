@@ -1,24 +1,40 @@
 {
- "id": "2026-12-09-盤後",
+ "id": "2026-12-09-下班",
  "date": "2026-12-09",
- "slot": "盤後",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "happy0215.tw",
-   "url": "https://www.threads.com/@happy0215.tw/post/DgrvLHXErzl",
-   "summary": "套牢族自創梗歌《錢沒有不見》，自嘲「錢沒有不見，只是現在看不見」。",
-   "traffic": 607,
-   "comments": 63,
-   "comment": "「錢沒有不見，只是看不見」大概是套牢時最溫柔的自我安慰😂 有個問題可以每天收盤問自己一次：如果現在空手，我還會買它嗎？答案是不會，那就不是在等解套，是在等奇蹟。"
+   "username": "nba7101212",
+   "url": "https://www.threads.com/@nba7101212/post/DgtV6E6ks8I",
+   "summary": "利率決議前夕，市場在討論川普又喊話要聯準會降息",
+   "traffic": 1035,
+   "comments": 75,
+   "comment": "利率決議前夕，最不需要的就是猜答案。我自己的習慣是事件前把部位縮到「結果怎樣都睡得著」，場外喊話再大聲，最後還是會後記者會和點陣圖說了算。"
   },
   {
-   "username": "jackieyutw",
-   "url": "https://www.threads.com/@jackieyutw/post/DgsHIcNlK_2",
-   "summary": "美銀預估全球央行這輪升息週期 2027 年第二季見頂，之後才轉向降息。",
-   "traffic": 280,
-   "comments": 8,
-   "comment": "升息週期什麼時候見頂，機構預估常常不準；比較確定的是，撐不過一個週期的人，多半不是看錯方向，而是部位太大、用了借來的錢。先讓自己等得起，預估準不準就沒那麼重要。"
+   "username": "bingxzh",
+   "url": "https://www.threads.com/@bingxzh/post/Dgt0t2KE_eF",
+   "summary": "今晚 3 點聯準會決議，93 位經濟學家全押升一碼，問大家睡不睡得著",
+   "traffic": 251,
+   "comments": 33,
+   "comment": "93 位經濟學家押同一個答案時，答案本身幾乎已經反映在價格裡了。真正會讓市場晃的是預期差：明年還要升幾次、措辭有多鷹。看結果，不如看市場怎麼反應。"
+  },
+  {
+   "username": "mike_weng11",
+   "url": "https://www.threads.com/@mike_weng11/post/DguE3HomHie",
+   "summary": "自己寫了一整套「連升三次→明年再降息」的長劇本，問大家覺得可不可能",
+   "traffic": 141,
+   "comments": 46,
+   "comment": "劇本寫得越細，人就越容易愛上自己的劇本😂 教學生時最常講的是：別押單一劇本，先寫好每種走法下自己在哪裡認錯、部位多大，劇本錯了也不傷筋骨。"
+  },
+  {
+   "username": "stock_tycoon_",
+   "url": "https://www.threads.com/@stock_tycoon_/post/DguCxfOGAoa",
+   "summary": "吐槽外資連日賣超「一直提款」的市場梗文",
+   "traffic": 51,
+   "comments": 15,
+   "comment": "被連續提款最折磨人的不是跌多少，是每天開盤都在等它停手。我做指標時發現，賣超金額只是熱鬧，連續天數變短、成交量跟著縮，才代表賣壓真的在變輕。"
   }
  ]
 }
