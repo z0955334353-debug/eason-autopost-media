@@ -1,40 +1,32 @@
 {
- "id": "2026-12-09-下班",
- "date": "2026-12-09",
- "slot": "下班",
- "account": "@eason55058",
- "items": [
-  {
-   "username": "nba7101212",
-   "url": "https://www.threads.com/@nba7101212/post/DgtV6E6ks8I",
-   "summary": "利率決議前夕，市場在討論川普又喊話要聯準會降息",
-   "traffic": 1035,
-   "comments": 75,
-   "comment": "利率決議前夕，最不需要的就是猜答案。我自己的習慣是事件前把部位縮到「結果怎樣都睡得著」，場外喊話再大聲，最後還是會後記者會和點陣圖說了算。"
-  },
-  {
-   "username": "bingxzh",
-   "url": "https://www.threads.com/@bingxzh/post/Dgt0t2KE_eF",
-   "summary": "今晚 3 點聯準會決議，93 位經濟學家全押升一碼，問大家睡不睡得著",
-   "traffic": 251,
-   "comments": 33,
-   "comment": "93 位經濟學家押同一個答案時，答案本身幾乎已經反映在價格裡了。真正會讓市場晃的是預期差：明年還要升幾次、措辭有多鷹。看結果，不如看市場怎麼反應。"
-  },
-  {
-   "username": "mike_weng11",
-   "url": "https://www.threads.com/@mike_weng11/post/DguE3HomHie",
-   "summary": "自己寫了一整套「連升三次→明年再降息」的長劇本，問大家覺得可不可能",
-   "traffic": 141,
-   "comments": 46,
-   "comment": "劇本寫得越細，人就越容易愛上自己的劇本😂 教學生時最常講的是：別押單一劇本，先寫好每種走法下自己在哪裡認錯、部位多大，劇本錯了也不傷筋骨。"
-  },
-  {
-   "username": "stock_tycoon_",
-   "url": "https://www.threads.com/@stock_tycoon_/post/DguCxfOGAoa",
-   "summary": "吐槽外資連日賣超「一直提款」的市場梗文",
-   "traffic": 51,
-   "comments": 15,
-   "comment": "被連續提款最折磨人的不是跌多少，是每天開盤都在等它停手。我做指標時發現，賣超金額只是熱鬧，連續天數變短、成交量跟著縮，才代表賣壓真的在變輕。"
-  }
- ]
+  "id": "2026-12-09-晚上",
+  "date": "2026-12-09",
+  "slot": "晚上",
+  "account": "@eason55058",
+  "items": [
+    {
+      "username": "wjl_183",
+      "url": "https://www.threads.com/@wjl_183/post/DgpF_YWozFF",
+      "summary": "基金大跌那天照樣定期定額扣款，留言區一片「什麼時候回本」",
+      "traffic": 169,
+      "comments": 11,
+      "comment": "定期定額剛好扣在大跌日，心裡難受很正常，但這正是這個方法的設計：跌的時候，同樣金額買到更多單位數。真正會傷到自己的，是這時候手癢停扣。"
+    },
+    {
+      "username": "itou__kaiji",
+      "url": "https://www.threads.com/@itou__kaiji/post/DgucAsJFpyX",
+      "summary": "交易影片帳號說今天素材太少不做影片，留言都在虧他",
+      "traffic": 87,
+      "comments": 10,
+      "comment": "沒素材的交易日，反而最值得寫進日記。教學生時最常講的是：只記大起大落的日子，看不出自己有沒有紀律；那些「什麼都沒做」的日子，才是守規則的證明。"
+    },
+    {
+      "username": "georytyy",
+      "url": "https://www.threads.com/@georytyy/post/DgunbS0khYK",
+      "summary": "美股期指跟台指期今晚突然一根沖天炮，大家猜是輝達財報文件過關",
+      "traffic": 34,
+      "comments": 3,
+      "comment": "盤後突然拉出一根長紅K，最難的不是猜是什麼消息，是忍住不追。消息面拉出來的K棒，我習慣等收盤確認站不站得住，再決定要不要動。"
+    }
+  ]
 }
