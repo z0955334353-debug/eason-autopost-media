@@ -1,115 +1,38 @@
 {
- "date": "20261211",
+ "date": "20261212",
  "new": [
   {
-   "id": "1CuNIZs_xQSI2LCnxgHUTfYRrTlggqNB7",
-   "name": "IMG_2631.MOV",
+   "id": "1X19nTX7VxfkBeP4rYI-iExM0Cvxy7A7p",
+   "name": "IMG_2650.MOV",
    "type": "video",
-   "duration": 5.9,
+   "duration": 11.34,
    "width": 3840,
    "height": 2160,
    "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2631_1CuNIZ.jpg",
-   "raw": "raw/1CuNIZs_xQSI2LCnxgHUTfYRrTlggqNB7.mp4"
+   "sheet": "inbox/20261212/IMG_2650_1X19nT.jpg",
+   "raw": "raw/1X19nTX7VxfkBeP4rYI-iExM0Cvxy7A7p.mp4"
   },
   {
-   "id": "1_87bhuoSAYO7efTofw-YWRnJDqd5xVI4",
-   "name": "IMG_2632.MOV",
+   "id": "1avONWiZW6WDf0tGPuMeW0dazdq9WEt9f",
+   "name": "IMG_2651.MOV",
    "type": "video",
-   "duration": 4.04,
+   "duration": 38.33,
    "width": 3840,
    "height": 2160,
    "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2632_1_87bh.jpg",
-   "raw": "raw/1_87bhuoSAYO7efTofw-YWRnJDqd5xVI4.mp4"
+   "sheet": "inbox/20261212/IMG_2651_1avONW.jpg",
+   "raw": "raw/1avONWiZW6WDf0tGPuMeW0dazdq9WEt9f.mp4"
   },
   {
-   "id": "1Xbrj_sneBR81X6iV_Rd7EN5pVmrfwPuu",
-   "name": "IMG_2633.MOV",
+   "id": "1X6QEnaDK3XMXSG8CjlJfKfe7QKKRt9Fl",
+   "name": "IMG_2653.MOV",
    "type": "video",
-   "duration": 30.0,
+   "duration": 22.76,
    "width": 3840,
    "height": 2160,
    "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2633_1Xbrj_.jpg",
-   "raw": "raw/1Xbrj_sneBR81X6iV_Rd7EN5pVmrfwPuu.mp4"
-  },
-  {
-   "id": "1xI4ugdNzP-4w1LguIlGA30KPenmcg_D4",
-   "name": "IMG_2635.MOV",
-   "type": "video",
-   "duration": 2.83,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2635_1xI4ug.jpg",
-   "raw": "raw/1xI4ugdNzP-4w1LguIlGA30KPenmcg_D4.mp4"
-  },
-  {
-   "id": "1PCD0ip7brsLbWNqrQTYUPtJkfpZOc5I8",
-   "name": "IMG_2636.MOV",
-   "type": "video",
-   "duration": 21.44,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2636_1PCD0i.jpg",
-   "raw": "raw/1PCD0ip7brsLbWNqrQTYUPtJkfpZOc5I8.mp4"
-  },
-  {
-   "id": "1NCmYg-dYuPnBntYAlPKVfNTNbwcUjk27",
-   "name": "IMG_2637.MOV",
-   "type": "video",
-   "duration": 20.86,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2637_1NCmYg.jpg",
-   "raw": "raw/1NCmYg-dYuPnBntYAlPKVfNTNbwcUjk27.mp4"
-  },
-  {
-   "id": "19tXqRmLtfM9QBPYGhtnC1BynrvNeZk1Q",
-   "name": "IMG_2644.MOV",
-   "type": "video",
-   "duration": 5.14,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2644_19tXqR.jpg",
-   "raw": "raw/19tXqRmLtfM9QBPYGhtnC1BynrvNeZk1Q.mp4"
-  },
-  {
-   "id": "1ZI2cH-nBpv6wT-VJOeOCARGawRzp_m2s",
-   "name": "IMG_2646.MOV",
-   "type": "video",
-   "duration": 36.72,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2646_1ZI2cH.jpg",
-   "raw": "raw/1ZI2cH-nBpv6wT-VJOeOCARGawRzp_m2s.mp4"
-  },
-  {
-   "id": "1Y2G0q-gLSic0-j7s63oInEiumUNtGDQl",
-   "name": "IMG_2647.MOV",
-   "type": "video",
-   "duration": 4.83,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2647_1Y2G0q.jpg",
-   "raw": "raw/1Y2G0q-gLSic0-j7s63oInEiumUNtGDQl.mp4"
-  },
-  {
-   "id": "14fpxsAYs8CjEKXd2tZux6ZQQRQqv5SBd",
-   "name": "IMG_2648.MOV",
-   "type": "video",
-   "duration": 23.49,
-   "width": 3840,
-   "height": 2160,
-   "has_audio": true,
-   "sheet": "inbox/20261211/IMG_2648_14fpxs.jpg",
-   "raw": "raw/14fpxsAYs8CjEKXd2tZux6ZQQRQqv5SBd.mp4"
+   "sheet": "inbox/20261212/IMG_2653_1X6QEn.jpg",
+   "raw": "raw/1X6QEnaDK3XMXSG8CjlJfKfe7QKKRt9Fl.mp4"
   }
  ]
 }
