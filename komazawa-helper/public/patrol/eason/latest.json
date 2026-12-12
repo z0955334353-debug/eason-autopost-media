@@ -1,24 +1,72 @@
 {
- "id": "2026-12-10-盤中",
- "date": "2026-12-10",
- "slot": "盤中",
+ "id": "2026-12-12-美股盤",
+ "date": "2026-12-12",
+ "slot": "美股盤",
  "account": "@eason55058",
  "items": [
   {
-   "username": "banini31",
-   "url": "https://www.threads.com/@banini31/post/Dgv6fMRE8wC",
-   "summary": "巴逆逆今早只貼「mdfk」一張圖，留言區都在猜她今天進出了什麼、拿她當反指標。",
-   "traffic": 1228,
-   "comments": 290,
-   "comment": "把別人的進出場當反向訊號很好笑，但真的照做會發現：對方十次只要對兩次，你前面的小勝就全吐回去。訊號應該來自圖表跟自己的停損線，不是任何一個人。"
+   "username": "jeff.wu.581",
+   "url": "https://www.threads.com/@jeff.wu.581/post/Dg1Rg4xo5oC",
+   "summary": "油價跌、Fed 可能轉鴿，分享降息前後資金怎麼在傳產／資安／科技巨頭與 AI 硬體之間輪動",
+   "traffic": 1115,
+   "comments": 21,
+   "comment": "照利率周期輪動資金，最難的不是判斷方向，而是移動的時機。我的做法是每次只先動三分之一，讓走勢來證明你，而不是把全部押在一個猜測上。"
   },
   {
-   "username": "safiya_ojodale",
-   "url": "https://www.threads.com/@safiya_ojodale/post/Dgt-YuOls4Q",
-   "summary": "整理「早上大跌就買、早上大漲就賣、橫盤不交易」這類短線口訣的串文。",
-   "traffic": 46,
-   "comments": 15,
-   "comment": "「早上大跌就買」這類口訣最危險的地方，是它沒告訴你錯了要在哪裡出場。教學生時我一定先問：這筆單的停損放哪？答不出來，就先別進場。"
+   "username": "barrohsu",
+   "url": "https://www.threads.com/@barrohsu/post/Dg09TT2k7VV",
+   "summary": "輝達改出租解除國安疑慮、市場預期明年升息，認為不確定性減輕",
+   "traffic": 749,
+   "comments": 186,
+   "comment": "利空落地後的第一個反彈，常常不是進場訊號，而是檢查點。教學生時我最常講：先看反彈有沒有帶量站回季線，沒有就寧可慢一步，錯過一段也比再被套一次便宜。"
+  },
+  {
+   "username": "aoyamaa._",
+   "url": "https://www.threads.com/@aoyamaa._/post/Dg2Gaatkc7i",
+   "summary": "AI 股要再走一波，得靠殺手級應用和 Physical AI 接棒，光靠基建不夠",
+   "traffic": 680,
+   "comments": 23,
+   "comment": "AI 行情從「蓋基礎建設」換手到「看應用落地」時，K線通常不會直接噴，而是先走一段很長的箱型整理。這段最磨人，也最考驗你的部位大小撐不撐得住。"
+  },
+  {
+   "username": "financecatcher",
+   "url": "https://www.threads.com/@financecatcher/post/Dg1c57KmWEp",
+   "summary": "Fed 嘴上鷹派，紐約聯儲卻要買 100 億美元國庫券（RMP）擴表",
+   "traffic": 363,
+   "comments": 20,
+   "comment": "央行一手升息、一手買短債，看似矛盾，其實一個管通膨、一個管市場水位。別只盯利率決議，資金面的小動作，常常比口頭鷹派更早反映在走勢上。"
+  },
+  {
+   "username": "28kylef_",
+   "url": "https://www.threads.com/@28kylef_/post/Dg125FAk3uU",
+   "summary": "股癌 EP722 重點：上游零組件開始砍單、NeoCloud 爆雷，好財報也開高走低",
+   "traffic": 330,
+   "comments": 26,
+   "comment": "好財報卻開高走低，是最該警覺的K線語言：好消息已經被價格提前用完了。這種時候我只做一件事，先把部位降到睡得著的大小，再來談判斷對錯。"
+  },
+  {
+   "username": "__metabear__",
+   "url": "https://www.threads.com/@__metabear__/post/Dgz42fJn4yN",
+   "summary": "信貸 1000 萬 All in 輝達第 30 天，帳面 -301 萬還想再抄底",
+   "traffic": 146,
+   "comments": 23,
+   "comment": "借來的錢最可怕的不是帳面虧損，是每個月的利息會逼你在最差的時間點做決定。我對槓桿部位的底線一直是：就算歸零，生活也不能被影響。"
+  },
+  {
+   "username": "wangbaoqingwang",
+   "url": "https://www.threads.com/@wangbaoqingwang/post/Dgz9_RiH30L",
+   "summary": "6 月才第一次買股，歷史前 15 大跌日就遇到 12 次",
+   "traffic": 124,
+   "comments": 31,
+   "comment": "進場第一年就遇上這麼多次歷史級大跌，是很貴但很扎實的一課：你已經摸清自己的心臟能承受多少波動。把那種感覺寫下來，以後決定部位大小就有依據。"
+  },
+  {
+   "username": "chenlihua7881",
+   "url": "https://www.threads.com/@chenlihua7881/post/Dg1yl1mhjmY",
+   "summary": "輝達設備只租不賣，對千金股是利空出盡還是再一波殺？",
+   "traffic": 16,
+   "comments": 27,
+   "comment": "供應商的客戶從幾百家雲端廠變成一個大房東，議價權就會跟著集中。我做指標時發現，這種結構轉變往往先出現在高價股量能慢慢萎縮，而不是一根長黑。"
   }
  ]
 }
