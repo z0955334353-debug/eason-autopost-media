@@ -1,15 +1,15 @@
 {
- "id": "2026-12-13-afternoon",
- "date": "2026-12-13",
- "slot": "下午",
- "items": [
-  {
-   "username": "youusean",
-   "url": "https://www.threads.com/@youusean/post/DgxNFZhE5Ls",
-   "summary": "聖誕前約會餐廳先找好，求台中推薦居酒屋",
-   "traffic": 232,
-   "comments": 34,
-   "comment": "先把約會餐廳找好這步超有遠見💪居酒屋之外，北區健行路也有鍋關西壽喜燒當候補"
-  }
- ]
+  "id": "2026-12-13-evening",
+  "date": "2026-12-13",
+  "slot": "傍晚",
+  "items": [
+    {
+      "username": "mercury_foodie",
+      "url": "https://www.threads.com/@mercury_foodie/post/Dg1pl3fD_mW",
+      "summary": "南屯漁市場旁新開的海鮮自選火鍋，最低 39 元開鍋、按盤計價",
+      "traffic": 321,
+      "comments": 15,
+      "comment": "39元就能開鍋⋯壽喜燒店小編默默算了一下，這個月薪水夠我撈好幾輪🦐"
+    }
+  ]
 }
