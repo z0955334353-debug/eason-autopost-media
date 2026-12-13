@@ -1,72 +1,64 @@
 {
- "id": "2026-12-13-盤中",
- "date": "2026-12-13",
- "slot": "盤中",
- "account": "@eason55058",
- "items": [
-  {
-   "username": "this_is_a_nice_book",
-   "url": "https://www.threads.com/@this_is_a_nice_book/post/Dgyz4tUE2Bs",
-   "summary": "散戶寫給主力的公開信：早就套牢、沒錢再進場了，拜託別再誘空誘多。",
-   "traffic": 4240,
-   "comments": 161,
-   "comment": "連跌兩週最常見的心態，是把希望寄託在別人收手。教學生時最常講：能控制的只有自己的部位大小，留得住現金的人，才有資格等下一段行情。"
-  },
-  {
-   "username": "lindongyou.1114",
-   "url": "https://www.threads.com/@lindongyou.1114/post/DgzRb5MI8aP",
-   "summary": "迷因文：讓股癌孟恭當自己的 Agent 來拯救台股，10 萬瀏覽。",
-   "traffic": 2008,
-   "comments": 61,
-   "comment": "跌深的時候大家都想找一個人來救，但真正能救帳戶的，是下單前就寫好的那條出場線。聽誰的都可以，停損鍵還是要自己按 😂"
-  },
-  {
-   "username": "homaxyz",
-   "url": "https://www.threads.com/@homaxyz/post/Dgz_GEtE9dk",
-   "summary": "傳黃仁勳在國會說輝達晶片未來只租不賣，他直呼天才。",
-   "traffic": 1046,
-   "comments": 56,
-   "comment": "輝達晶片如果真的改成只租不賣，等於把一次性賣硬體，變成長期收租金的現金流。對承租的雲端業者來說，成本怎麼攤，才是接下來該追的重點。"
-  },
-  {
-   "username": "j_ecvb",
-   "url": "https://www.threads.com/@j_ecvb/post/Dg1GGzvgAnh",
-   "summary": "正2 跌到 21.6 元，約 7 成股東虧損、平均虧 35%。",
-   "traffic": 960,
-   "comments": 74,
-   "comment": "槓桿型商品最容易被忽略的是每日重新平衡：盤整來回震，就算指數回到原點，淨值也回不去。拿來長抱之前，一定要先懂這個耗損。"
-  },
-  {
-   "username": "stockoldbull",
-   "url": "https://www.threads.com/@stockoldbull/post/DgzmW2wkfAp",
-   "summary": "史上前 6 大收盤跌點有 5 個在今年，他每次都在車上，生活費另外放。",
-   "traffic": 768,
-   "comments": 118,
-   "comment": "跌點創紀錄不等於跌幅創紀錄，指數基期墊高之後，兩千點的意義跟十年前完全不同。看百分比、看部位佔資產幾成，心才不會被點數嚇跑。"
-  },
-  {
-   "username": "therapisttochart",
-   "url": "https://www.threads.com/@therapisttochart/post/Dgz7JJJGJeo",
-   "summary": "香港網友每晚美股開盤前用 13 個 AI 幫他篩新聞、對板塊再決定出不出手。",
-   "traffic": 702,
-   "comments": 48,
-   "comment": "開盤前資訊越多，越容易被雜訊推著下單。我自己的習慣是只看會改變部位的那幾則新聞，其他一律當背景音，篩選永遠比收集難。"
-  },
-  {
-   "username": "iversonyatw",
-   "url": "https://www.threads.com/@iversonyatw/post/DgxJTvVkq2t",
-   "summary": "散戶 11 月前都歐印、現在不是套牢就是等解套，那到底是誰在買？",
-   "traffic": 307,
-   "comments": 99,
-   "comment": "每一筆成交都有買有賣，跌的時候不是沒人買，是買方願意出的價一路往下。我做指標時最看重量：跌到量縮，賣壓才算真的變輕。"
-  },
-  {
-   "username": "tylaxminnie",
-   "url": "https://www.threads.com/@tylaxminnie/post/Dg2bIAqksPY",
-   "summary": "35 歲前的感觸：學游泳可以等，投資理財等不了，最好的時間是今天。",
-   "traffic": 273,
-   "comments": 3,
-   "comment": "理財最常見的拖延理由是「等我錢多一點再開始」，但複利最吃的是時間，不是本金。先從固定比例的小額開始，習慣比金額更值錢。"
-  }
- ]
+  "id": "2026-12-13-盤後",
+  "date": "2026-12-13",
+  "slot": "盤後",
+  "account": "@eason55058",
+  "items": [
+    {
+      "username": "charlie871214",
+      "url": "https://www.threads.com/@charlie871214/post/Dg3_1dvBr4T",
+      "summary": "情侶做香水取名「台股」，梗是「台股噴了嗎？噴了」",
+      "traffic": "2.6 萬",
+      "comments": "264",
+      "comment": "把香水取名叫股市是神來一筆，因為它是全世界唯一一個「按下去就一定會噴」的部位😂 真正的帳戶噴不噴從來由不得我們，我們能決定的只有部位大小。"
+    },
+    {
+      "username": "stanleyisotope",
+      "url": "https://www.threads.com/@stanleyisotope/post/Dg1lca6Enqo",
+      "summary": "黃仁勳作證後輝達對區域雲端改「只租不賣」，作者因此大幅修正看法（29 萬次瀏覽）",
+      "traffic": "1,227",
+      "comments": "170",
+      "comment": "大消息出來就大幅修正看法很正常，但我自己的習慣是：看法可以一天改完，部位最好分三次改。新商業模式要真正反映在財報上，通常得等一兩季，中間雜訊會很多。"
+    },
+    {
+      "username": "chan_hong_yu",
+      "url": "https://www.threads.com/@chan_hong_yu/post/DgzKWdtEUhh",
+      "summary": "週五大跌 2065 點但量只有 5761 億，分析無量下跌的三個原因",
+      "traffic": "1,012",
+      "comments": "78",
+      "comment": "跌兩千點卻只有五千多億的量，代表想賣的人還沒賣完，想接的人也還沒出現。我看K線會特別留意：第一根爆量長下影線出現之前，所謂的底都只是用猜的。"
+    },
+    {
+      "username": "cezombie",
+      "url": "https://www.threads.com/@cezombie/post/DgzClInDBwL",
+      "summary": "推薦外匯動畫《FX戰士久留美》，整理劇中四個交易心理錯誤",
+      "traffic": "1,011",
+      "comments": "55",
+      "comment": "最可怕的是那四個錯誤會連鎖：不停損→攤平→加槓桿→報復性交易，每一步當下都覺得自己很理性。教學生時我最常講：只要第一步就砍斷，後面三步根本沒機會發生。"
+    },
+    {
+      "username": "felixfan0428",
+      "url": "https://www.threads.com/@felixfan0428/post/Dgy5j4rgJWu",
+      "summary": "「跌爛了，說真的會有人在這個時候停損嗎？」留言區很熱",
+      "traffic": "354",
+      "comments": "183",
+      "comment": "大跌之後才在問要不要停損，其實題目已經變了：不是「該不該砍」，而是「如果我現在空手，還會買回這些股票嗎？」答案是不會的那幾檔，就是該處理的。"
+    },
+    {
+      "username": "sky1987a",
+      "url": "https://www.threads.com/@sky1987a/post/DgzrmtGptMm",
+      "summary": "讓 AI 模擬微台指 5 分 K 日內交易，4 筆 2 勝 2 敗淨虧 1,140 元",
+      "traffic": "235",
+      "comments": "92",
+      "comment": "2勝2敗卻淨虧，問題通常不在勝率，而是第一筆就開2口、停損又最大。我做指標時發現，同一套進場邏輯，只要把第一筆部位砍半，整天的資金曲線就完全不一樣。期待下一集！"
+    },
+    {
+      "username": "kyrostsai",
+      "url": "https://www.threads.com/@kyrostsai/post/Dg0hFkoI_AA",
+      "summary": "美股跌深大反彈、台指期大漲 900 多點，問昨天停損出清的人懊不懊惱",
+      "traffic": "232",
+      "comments": "90",
+      "comment": "停損完隔天就大反彈，是每個交易者都會遇到的考題。判斷那次停損對不對，看的是砍的當下有沒有照計畫，不是隔天的價格；照計畫砍的，就算錯過反彈也是一筆好交易。"
+    }
+  ]
 }
