@@ -25,8 +25,8 @@ UA = {"User-Agent": "Mozilla/5.0"}
 VIDEO_EXT = (".mp4", ".mov", ".m4v", ".3gp", ".avi", ".mkv")
 RAW = ROOT / "raw"
 BACKFILL = 12
-TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,"
-           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
+TONEMAP = ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=reinhard:param=0.6:desat=0,"
+           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")  # 12/13：跟 render.py 一致（暗部不死黑、亮部不爆白）
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp")
 
 
@@ -62,9 +62,9 @@ def download(fid, dest):
 def backup(src, fid):
     """轉成短邊 1080、H.264 輕量版；iPhone HDR 先轉一般色彩（標成 bt709，render 就不會再轉一次）。"""
     RAW.mkdir(exist_ok=True)
-    dest = RAW / f"{fid}.mp4"
+    dest = RAW / f"{fid}.v2.mp4"  # 12/13：v2＝HDR 有正確轉色的新版備份
     trc = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=color_transfer",
-                          "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip()
+                          "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().strip(",")  # 12/13：iPhone 檔結尾多逗號，以前認不出 HDR
     scale = "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'"
     tail = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-colorspace", "bt709",
             "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dest)]
@@ -75,7 +75,7 @@ def backup(src, fid):
     if not ok:
         subprocess.run(base + ["-vf", scale] + tail, check=True)
     print(f"  備份 {dest.name}：{dest.stat().st_size / 1e6:.1f} MB")
-    return f"raw/{fid}.mp4"
+    return f"raw/{fid}.v2.mp4"
 
 
 def backfill(manifest, tmp):
@@ -84,7 +84,7 @@ def backfill(manifest, tmp):
     for fid, m in manifest.items():
         if done >= BACKFILL:
             break
-        if m.get("type") != "video" or m.get("raw") or m.get("raw_gone") or (RAW / f"{fid}.mp4").exists():
+        if m.get("type") != "video" or m.get("raw") or m.get("raw_gone") or (RAW / f"{fid}.v2.mp4").exists():
             continue
         src = tmp / f"bf_{fid}"
         try:

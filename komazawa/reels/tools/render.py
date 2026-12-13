@@ -75,8 +75,8 @@ if not Path(FONT).exists():
 LOGO = ROOT.parent.parent / "komazawa-helper" / "public" / "icon.png"
 W, H = 1080, 1920
 TITLE_Y = 400  # 封面標題的固定高度：IG 主頁 3:4 格子只顯示 y 240～1680，標題放 400 起才不會被切
-TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,"
-           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
+TONEMAP = ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=reinhard:param=0.6:desat=0,"
+           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")  # 12/13 老闆：「很黑、過度曝光」→ 改 reinhard＋203 nit（暗部不死黑、亮部不爆白）
 # 老闆 2026-11-13：食物看起來死白 → 一律加暖色、提飽和與對比（剪輯單可用 "grade": false 關掉）
 # 老闆 2026-11-23：舊版調色太弱，肉還是死白／偏冷 → 先把冷白燈校成暖色溫，再加飽和、對比、暖色（店內白光燈拍的素材都要）
 # 老闆 2026-11-23 17:30：重調色把和牛油花紋路吃掉 → 改輕微校正：只把冷白燈拉回一點點暖、對比飽和幾乎不動，紋路優先
@@ -92,9 +92,11 @@ def run(cmd, check=True):
 
 def fetch(fid, tmp):
     """先用 repo 裡的備份（raw/<ID>.mp4），沒有才去雲端抓；雲端被刪就清楚說明。"""
-    raw = ROOT / "raw" / f"{fid}.mp4"
-    if raw.exists():
-        return raw
+    # 12/13：舊備份（<id>.mp4）因 HDR 沒認出來從沒轉色（灰、暗、肉偏紫）→ 只信新版備份 <id>.v2.mp4；沒有就抓雲端原片自己轉；雲端也沒了才用舊備份
+    raw2 = ROOT / "raw" / f"{fid}.v2.mp4"
+    if raw2.exists():
+        return raw2
+    old_raw = ROOT / "raw" / f"{fid}.mp4"
     src = tmp / f"src_{fid}"
     if not src.exists():
         run(["curl", "-sSL", "-A", "Mozilla/5.0", "-o", str(src),
@@ -102,13 +104,16 @@ def fetch(fid, tmp):
         kind = subprocess.run(["file", "-b", "--mime-type", str(src)], capture_output=True, text=True).stdout.strip() if src.exists() else ""
         if not kind.startswith("video/"):
             src.unlink(missing_ok=True)
+            if old_raw.exists():
+                print(f"⚠️ {fid} 雲端原片已刪，只能用舊備份（顏色可能偏灰）")
+                return old_raw
             sys.exit(f"素材 {fid} 沒有備份，雲端也抓不到（可能已被刪除）→ 這支剪輯單請換片段")
     return src
 
 
 def probe(src, entries):
     return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", entries, "-of", "csv=p=0", str(src)],
-                          capture_output=True, text=True).stdout.strip()
+                          capture_output=True, text=True).stdout.strip().strip(",")  # 12/13：iPhone 檔會多一個逗號（"arib-std-b67,"），以前因此從沒認出 HDR、從沒轉色
 
 
 def esc(t):
