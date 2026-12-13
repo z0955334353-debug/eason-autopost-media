@@ -75,8 +75,8 @@ if not Path(FONT).exists():
 LOGO = ROOT.parent.parent / "komazawa-helper" / "public" / "icon.png"
 W, H = 1080, 1920
 TITLE_Y = 400  # 封面標題的固定高度：IG 主頁 3:4 格子只顯示 y 240～1680，標題放 400 起才不會被切
-TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,"
-           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
+TONEMAP = ("zscale=tin=arib-std-b67:pin=bt2020:min=bt2020nc:rin=tv:t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
+           "tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p")  # 12/13：明寫 HLG 輸入
 # 老闆 2026-11-13：食物看起來死白 → 一律加暖色、提飽和與對比（剪輯單可用 "grade": false 關掉）
 # 老闆 2026-11-23：舊版調色太弱，肉還是死白／偏冷 → 先把冷白燈校成暖色溫，再加飽和、對比、暖色（店內白光燈拍的素材都要）
 # 老闆 2026-11-23 17:30：重調色把和牛油花紋路吃掉 → 改輕微校正：只把冷白燈拉回一點點暖、對比飽和幾乎不動，紋路優先
@@ -845,7 +845,10 @@ def main(edl_path):
             base = f"{base},{GRADE}"
         ok = False
         if hdr:  # iPhone 的 HDR（HLG）影片要轉成一般色彩，不然上傳後會變灰變淡
-            ok = run(cmd + ["-vf", f"{TONEMAP},{base}"] + tail, check=False).returncode == 0
+            r = subprocess.run(cmd + ["-vf", f"{TONEMAP},{base}"] + tail, capture_output=True, text=True)
+            ok = r.returncode == 0
+            if not ok:  # 12/13：不再默默改用不轉色（會灰、肉發紫），直接停下來
+                sys.exit(f"HDR 轉一般色彩失敗（{c['id']}）：{r.stderr.strip()[-300:]}")
         if not ok:
             run(cmd + ["-vf", base] + tail)
         parts.append(out)

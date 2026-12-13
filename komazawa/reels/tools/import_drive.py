@@ -25,8 +25,10 @@ UA = {"User-Agent": "Mozilla/5.0"}
 VIDEO_EXT = (".mp4", ".mov", ".m4v", ".3gp", ".avi", ".mkv")
 RAW = ROOT / "raw"
 BACKFILL = 12
-TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,"
-           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
+# 12/13 老闆：「肉品調色奇怪、色澤很難看」→ 查到 12 月備份多半沒轉成功（落到備用路線，HDR 被當一般影片＝灰、淡、肉發紫）。
+# 改成明寫輸入是 iPhone HLG（tin/pin/min），不再靠檔案標記猜；失敗要印出原因，備用路線保留 HLG 標記，讓 render.py 再轉一次。
+TONEMAP = ("zscale=tin=arib-std-b67:pin=bt2020:min=bt2020nc:rin=tv:t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
+           "tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".heic", ".heif", ".webp")
 
 
@@ -70,10 +72,18 @@ def backup(src, fid):
             "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dest)]
     base = ["ffmpeg", "-v", "error", "-y", "-i", str(src), "-map", "0:v:0", "-map", "0:a:0?"]
     ok = False
-    if trc in ("arib-std-b67", "smpte2084"):
-        ok = subprocess.run(base + ["-vf", f"{TONEMAP},{scale}"] + tail).returncode == 0
+    hdr = trc in ("arib-std-b67", "smpte2084")
+    if hdr:
+        r = subprocess.run(base + ["-vf", f"{TONEMAP},{scale}"] + tail, capture_output=True, text=True)
+        ok = r.returncode == 0
+        if not ok:
+            print(f"  ⚠️ {fid} HDR 轉一般色彩失敗：{r.stderr.strip()[-300:]}")
     if not ok:
-        subprocess.run(base + ["-vf", scale] + tail, check=True)
+        keep = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+                *(["-colorspace", "bt2020nc", "-color_primaries", "bt2020", "-color_trc", trc] if hdr else
+                  ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]),
+                "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dest)]
+        subprocess.run(base + ["-vf", scale] + keep, check=True)
     print(f"  備份 {dest.name}：{dest.stat().st_size / 1e6:.1f} MB")
     return f"raw/{fid}.mp4"
 
