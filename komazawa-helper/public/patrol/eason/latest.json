@@ -1,64 +1,48 @@
 {
-  "id": "2026-12-13-盤後",
-  "date": "2026-12-13",
-  "slot": "盤後",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "charlie871214",
-      "url": "https://www.threads.com/@charlie871214/post/Dg3_1dvBr4T",
-      "summary": "情侶做香水取名「台股」，梗是「台股噴了嗎？噴了」",
-      "traffic": "2.6 萬",
-      "comments": "264",
-      "comment": "把香水取名叫股市是神來一筆，因為它是全世界唯一一個「按下去就一定會噴」的部位😂 真正的帳戶噴不噴從來由不得我們，我們能決定的只有部位大小。"
-    },
-    {
-      "username": "stanleyisotope",
-      "url": "https://www.threads.com/@stanleyisotope/post/Dg1lca6Enqo",
-      "summary": "黃仁勳作證後輝達對區域雲端改「只租不賣」，作者因此大幅修正看法（29 萬次瀏覽）",
-      "traffic": "1,227",
-      "comments": "170",
-      "comment": "大消息出來就大幅修正看法很正常，但我自己的習慣是：看法可以一天改完，部位最好分三次改。新商業模式要真正反映在財報上，通常得等一兩季，中間雜訊會很多。"
-    },
-    {
-      "username": "chan_hong_yu",
-      "url": "https://www.threads.com/@chan_hong_yu/post/DgzKWdtEUhh",
-      "summary": "週五大跌 2065 點但量只有 5761 億，分析無量下跌的三個原因",
-      "traffic": "1,012",
-      "comments": "78",
-      "comment": "跌兩千點卻只有五千多億的量，代表想賣的人還沒賣完，想接的人也還沒出現。我看K線會特別留意：第一根爆量長下影線出現之前，所謂的底都只是用猜的。"
-    },
-    {
-      "username": "cezombie",
-      "url": "https://www.threads.com/@cezombie/post/DgzClInDBwL",
-      "summary": "推薦外匯動畫《FX戰士久留美》，整理劇中四個交易心理錯誤",
-      "traffic": "1,011",
-      "comments": "55",
-      "comment": "最可怕的是那四個錯誤會連鎖：不停損→攤平→加槓桿→報復性交易，每一步當下都覺得自己很理性。教學生時我最常講：只要第一步就砍斷，後面三步根本沒機會發生。"
-    },
-    {
-      "username": "felixfan0428",
-      "url": "https://www.threads.com/@felixfan0428/post/Dgy5j4rgJWu",
-      "summary": "「跌爛了，說真的會有人在這個時候停損嗎？」留言區很熱",
-      "traffic": "354",
-      "comments": "183",
-      "comment": "大跌之後才在問要不要停損，其實題目已經變了：不是「該不該砍」，而是「如果我現在空手，還會買回這些股票嗎？」答案是不會的那幾檔，就是該處理的。"
-    },
-    {
-      "username": "sky1987a",
-      "url": "https://www.threads.com/@sky1987a/post/DgzrmtGptMm",
-      "summary": "讓 AI 模擬微台指 5 分 K 日內交易，4 筆 2 勝 2 敗淨虧 1,140 元",
-      "traffic": "235",
-      "comments": "92",
-      "comment": "2勝2敗卻淨虧，問題通常不在勝率，而是第一筆就開2口、停損又最大。我做指標時發現，同一套進場邏輯，只要把第一筆部位砍半，整天的資金曲線就完全不一樣。期待下一集！"
-    },
-    {
-      "username": "kyrostsai",
-      "url": "https://www.threads.com/@kyrostsai/post/Dg0hFkoI_AA",
-      "summary": "美股跌深大反彈、台指期大漲 900 多點，問昨天停損出清的人懊不懊惱",
-      "traffic": "232",
-      "comments": "90",
-      "comment": "停損完隔天就大反彈，是每個交易者都會遇到的考題。判斷那次停損對不對，看的是砍的當下有沒有照計畫，不是隔天的價格；照計畫砍的，就算錯過反彈也是一筆好交易。"
-    }
-  ]
+ "id": "2026-12-13-下班",
+ "date": "2026-12-13",
+ "slot": "下班",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "gmsohandsome",
+   "url": "https://www.threads.com/@gmsohandsome/post/DgzvyzpExha",
+   "summary": "大跌當天的自嘲梗：壞消息今天大跌，好消息明天一定不會跌",
+   "traffic": 773,
+   "comments": 6,
+   "comment": "大跌隔天最危險的念頭是「總不會再跌了吧」。我自己的規矩是：跌完第一天不加碼，先看隔天收盤守不守得住前低再說。"
+  },
+  {
+   "username": "lawyeret88",
+   "url": "https://www.threads.com/@lawyeret88/post/DgwVfwUk7Ur",
+   "summary": "律師自嘲：長期投資其實是套牢，改口叫「價值實現」",
+   "traffic": 672,
+   "comments": 83,
+   "comment": "套牢跟長期投資只差一張紙：買之前有沒有寫下「什麼情況我認錯」。有寫的叫策略，沒寫的叫信仰，這學費我也繳過。"
+  },
+  {
+   "username": "all_eup",
+   "url": "https://www.threads.com/@all_eup/post/DgyPxyMEkEk",
+   "summary": "期貨當沖原本只想吃300點早餐，結果被套1000點",
+   "traffic": 334,
+   "comments": 22,
+   "comment": "想吃300點早餐卻被套1000點，問題通常不在方向，而在進場前沒先決定「錯了在哪出場」。停損要下單前寫好，盤中才定的都會一路往後挪。"
+  },
+  {
+   "username": "ruining_06",
+   "url": "https://www.threads.com/@ruining_06/post/Dgv-2ZEEsf_",
+   "summary": "理財新手發問：講到投資理財，大家會怎麼教我",
+   "traffic": 123,
+   "comments": 147,
+   "comment": "教學生時我最常講的第一課不是買什麼，而是先算出「這筆錢跌三成我睡不睡得著」。睡得著的金額才是本金，其他都是生活費。"
+  },
+  {
+   "username": "xxmmindom_l",
+   "url": "https://www.threads.com/@xxmmindom_l/post/DgwBUj6k50z",
+   "summary": "分享定期定額 00891 半導體四年的存股成績單",
+   "traffic": 52,
+   "comments": 8,
+   "comment": "定期定額最難的不是選標的，是像這幾週連跌時還繼續扣。我做指標回測時發現，長期報酬的差距，多半是在跌最兇那段有沒有停扣拉開的。"
+  }
+ ]
 }
