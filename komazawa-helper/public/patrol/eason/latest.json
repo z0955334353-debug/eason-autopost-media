@@ -1,40 +1,56 @@
 {
- "id": "2026-12-13-晚上",
- "date": "2026-12-13",
- "slot": "晚上",
- "account": "@eason55058",
- "items": [
-  {
-   "username": "robert75640206",
-   "url": "https://www.threads.com/@robert75640206/post/Dg4JTk2Eq-C",
-   "summary": "上週五重挫 2,065 點後，週末夜盤大彈，問週一會不會讓大家失望（20 萬次瀏覽）",
-   "traffic": "1,020",
-   "comments": "229",
-   "comment": "大跌後第一根反彈，我先看量不看漲幅：量縮的紅K只能算喘口氣，還不算轉強。週一開盤前半小時的成交量，比週末任何新聞都誠實。"
-  },
-  {
-   "username": "jklopopqwe",
-   "url": "https://www.threads.com/@jklopopqwe/post/Dg4giRqDSIX",
-   "summary": "「現在還在持續買進0050的舉手！」大家留言越跌越買、買到沒錢",
-   "traffic": "733",
-   "comments": "143",
-   "comment": "越跌越買之前，先算一件事：如果再跌兩成，手上的現金還夠撐幾次？教學生時最常講的是，分批不是比膽量，是先把子彈數量寫在紙上。"
-  },
-  {
-   "username": "mjbbcats",
-   "url": "https://www.threads.com/@mjbbcats/post/DgzqXxMGOPF",
-   "summary": "大跌那天把定存拿去買 0050、00878、00919、0056，正式變存股族（2 天前，作者還在回留言）",
-   "traffic": "436",
-   "comments": "69",
-   "comment": "把定存搬進股市，最常被忽略的一點：定存不會一週少一成，股票會。我自己的標準很簡單，帳面縮水三成還睡得著，那筆錢才算放對地方。"
-  },
-  {
-   "username": "chalkp65",
-   "url": "https://www.threads.com/@chalkp65/post/Dg2uz6FEVnc",
-   "summary": "估計很多人已退場或蓋牌，自己 60% 資金在股市但只拿 20% 買賣，另留 40% 備用金當生活費",
-   "traffic": "122",
-   "comments": "15",
-   "comment": "空頭裡還睡得著的人，通常不是看對方向，而是早就把錢切成「交易、放著、生活費」三格。我做指標時也發現，同一個訊號，部位比例不同，結局天差地遠。"
-  }
- ]
+  "id": "2026-12-13-美股盤",
+  "date": "2026-12-13",
+  "slot": "美股盤",
+  "account": "@eason55058",
+  "items": [
+    {
+      "username": "l70114",
+      "url": "https://www.threads.com/@l70114/post/Dgy9WcpDoVB",
+      "summary": "自嘲 0050 又跌回 86 的迷因文，爆量共鳴。",
+      "traffic": 8026,
+      "comments": 135,
+      "comment": "下跌還能笑著自嘲的人，通常是因為這筆錢放對了位置。真正該檢查的不是價格，而是這筆錢三年內會不會被拿去用。"
+    },
+    {
+      "username": "banini31",
+      "url": "https://www.threads.com/@banini31/post/Dgy72idE0lf",
+      "summary": "巴逆逆提醒：滿手現金也會虧，因為拿的是台幣。",
+      "traffic": 4548,
+      "comments": 254,
+      "comment": "空手不代表沒有風險，只是把風險從持股換成了匯率和通膨。我自己會把現金也當成一個部位，先問它要扛什麼，再決定放哪裡。"
+    },
+    {
+      "username": "amera_ahmed_tahoon",
+      "url": "https://www.threads.com/@amera_ahmed_tahoon/post/Dg4ta5nE9rS",
+      "summary": "問 0050 會不會跌到七字頭，說到了就 all in。",
+      "traffic": 710,
+      "comments": 120,
+      "comment": "說「跌到某個價就 all in」的人，真跌到那天手通常是抖的。教學生時最常講的是：先把資金切成三到五份、寫好每份的觸發條件，跌下來才按得下去。"
+    },
+    {
+      "username": "retiredbyjensen",
+      "url": "https://www.threads.com/@retiredbyjensen/post/Dgz345UElb7",
+      "summary": "輝達套牢第 322 天的自嘲，留言區一起訴苦。",
+      "traffic": 304,
+      "comments": 54,
+      "comment": "抱一檔股票三百多天，最難的從來不是跌幅，是每天被留言區提醒套多深。我做指標時發現，長抱的人該看的是週線結構有沒有變，不是日K的心情。"
+    },
+    {
+      "username": "wuchunk",
+      "url": "https://www.threads.com/@wuchunk/post/Dg44iWKGs8V",
+      "summary": "0050 進退兩難：該攤平還是等年前回本？",
+      "traffic": 47,
+      "comments": 24,
+      "comment": "攤平還是等回本，其實是同一個問題：這筆錢是不是閒錢。閒錢就照原本紀律慢慢買；不是閒錢，「等回本」這三個字本身就是最大的風險。"
+    },
+    {
+      "username": "elizabethwu_19",
+      "url": "https://www.threads.com/@elizabethwu_19/post/Dg47HjLki0y",
+      "summary": "輝達、博通都走弱，崩潰求神的盤勢梗文。",
+      "traffic": 35,
+      "comments": 5,
+      "comment": "龍頭一起走弱的時候，求神不如先看部位：單一題材佔資產超過三成，任何消息都會變成睡不著的理由。先讓比重回到睡得著，再談信仰。"
+    }
+  ]
 }
