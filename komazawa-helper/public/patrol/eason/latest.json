@@ -1,48 +1,40 @@
 {
- "id": "2026-12-13-下班",
+ "id": "2026-12-13-晚上",
  "date": "2026-12-13",
- "slot": "下班",
+ "slot": "晚上",
  "account": "@eason55058",
  "items": [
   {
-   "username": "gmsohandsome",
-   "url": "https://www.threads.com/@gmsohandsome/post/DgzvyzpExha",
-   "summary": "大跌當天的自嘲梗：壞消息今天大跌，好消息明天一定不會跌",
-   "traffic": 773,
-   "comments": 6,
-   "comment": "大跌隔天最危險的念頭是「總不會再跌了吧」。我自己的規矩是：跌完第一天不加碼，先看隔天收盤守不守得住前低再說。"
+   "username": "robert75640206",
+   "url": "https://www.threads.com/@robert75640206/post/Dg4JTk2Eq-C",
+   "summary": "上週五重挫 2,065 點後，週末夜盤大彈，問週一會不會讓大家失望（20 萬次瀏覽）",
+   "traffic": "1,020",
+   "comments": "229",
+   "comment": "大跌後第一根反彈，我先看量不看漲幅：量縮的紅K只能算喘口氣，還不算轉強。週一開盤前半小時的成交量，比週末任何新聞都誠實。"
   },
   {
-   "username": "lawyeret88",
-   "url": "https://www.threads.com/@lawyeret88/post/DgwVfwUk7Ur",
-   "summary": "律師自嘲：長期投資其實是套牢，改口叫「價值實現」",
-   "traffic": 672,
-   "comments": 83,
-   "comment": "套牢跟長期投資只差一張紙：買之前有沒有寫下「什麼情況我認錯」。有寫的叫策略，沒寫的叫信仰，這學費我也繳過。"
+   "username": "jklopopqwe",
+   "url": "https://www.threads.com/@jklopopqwe/post/Dg4giRqDSIX",
+   "summary": "「現在還在持續買進0050的舉手！」大家留言越跌越買、買到沒錢",
+   "traffic": "733",
+   "comments": "143",
+   "comment": "越跌越買之前，先算一件事：如果再跌兩成，手上的現金還夠撐幾次？教學生時最常講的是，分批不是比膽量，是先把子彈數量寫在紙上。"
   },
   {
-   "username": "all_eup",
-   "url": "https://www.threads.com/@all_eup/post/DgyPxyMEkEk",
-   "summary": "期貨當沖原本只想吃300點早餐，結果被套1000點",
-   "traffic": 334,
-   "comments": 22,
-   "comment": "想吃300點早餐卻被套1000點，問題通常不在方向，而在進場前沒先決定「錯了在哪出場」。停損要下單前寫好，盤中才定的都會一路往後挪。"
+   "username": "mjbbcats",
+   "url": "https://www.threads.com/@mjbbcats/post/DgzqXxMGOPF",
+   "summary": "大跌那天把定存拿去買 0050、00878、00919、0056，正式變存股族（2 天前，作者還在回留言）",
+   "traffic": "436",
+   "comments": "69",
+   "comment": "把定存搬進股市，最常被忽略的一點：定存不會一週少一成，股票會。我自己的標準很簡單，帳面縮水三成還睡得著，那筆錢才算放對地方。"
   },
   {
-   "username": "ruining_06",
-   "url": "https://www.threads.com/@ruining_06/post/Dgv-2ZEEsf_",
-   "summary": "理財新手發問：講到投資理財，大家會怎麼教我",
-   "traffic": 123,
-   "comments": 147,
-   "comment": "教學生時我最常講的第一課不是買什麼，而是先算出「這筆錢跌三成我睡不睡得著」。睡得著的金額才是本金，其他都是生活費。"
-  },
-  {
-   "username": "xxmmindom_l",
-   "url": "https://www.threads.com/@xxmmindom_l/post/DgwBUj6k50z",
-   "summary": "分享定期定額 00891 半導體四年的存股成績單",
-   "traffic": 52,
-   "comments": 8,
-   "comment": "定期定額最難的不是選標的，是像這幾週連跌時還繼續扣。我做指標回測時發現，長期報酬的差距，多半是在跌最兇那段有沒有停扣拉開的。"
+   "username": "chalkp65",
+   "url": "https://www.threads.com/@chalkp65/post/Dg2uz6FEVnc",
+   "summary": "估計很多人已退場或蓋牌，自己 60% 資金在股市但只拿 20% 買賣，另留 40% 備用金當生活費",
+   "traffic": "122",
+   "comments": "15",
+   "comment": "空頭裡還睡得著的人，通常不是看對方向，而是早就把錢切成「交易、放著、生活費」三格。我做指標時也發現，同一個訊號，部位比例不同，結局天差地遠。"
   }
  ]
 }
