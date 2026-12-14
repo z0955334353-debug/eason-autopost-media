@@ -1,16 +1,56 @@
 {
- "id": "2026-12-14-盤後",
+ "id": "2026-12-14-下班",
  "date": "2026-12-14",
- "slot": "盤後",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "winnie419419",
-   "url": "https://www.threads.com/@winnie419419/post/Dg6IqiRElXo",
-   "summary": "上週五費半大漲 4.24%，但 Fed 官員集體放鷹、市場在猜明年 1 月會不會再升息的盤前重點整理",
-   "traffic": 98,
-   "comments": 9,
-   "comment": "費半單日彈 4%、官員卻同時放鷹，這種盤最容易被第一根長紅騙進場。我自己的習慣是先看隔天量能有沒有跟上、能不能守住長紅的一半，守不住就先當成反彈看待。"
+   "username": "yuan.si",
+   "url": "https://www.threads.com/@yuan.si/post/Dg40Oa4k7az",
+   "summary": "29 歲存到頭期款去議價，被屋主當面教訓「買自己買得起的房子」，氣到哭",
+   "traffic": "讚 8.1萬・留言 5,101",
+   "comments": "5,101",
+   "comment": "存到頭期款本身就是本事，被一句話否定最難受。我常用的檢查是：房貸月付不超過收入三分之一、另留半年生活預備金，兩個都過就不是買不起，只是這間不是你的。"
+  },
+  {
+   "username": "h_h1100101",
+   "url": "https://www.threads.com/@h_h1100101/post/Dg4tXOhI-hX",
+   "summary": "爆紅梗文：「內耗就是沒有停損點的自我反省」",
+   "traffic": "讚 5,469・留言 53",
+   "comments": "53",
+   "comment": "交易裡最貴的一課是：停損點要在進場前就寫好，等虧了才想，腦袋只會幫自己找理由凹單。生活的內耗也一樣，界線先畫，情緒來了才不會一直加碼。"
+  },
+  {
+   "username": "ven50353",
+   "url": "https://www.threads.com/@ven50353/post/Dg2BMFBEgQa",
+   "summary": "期貨老手分享盤勢看法：上方套牢量大、判斷為震盪盤，強調單進去停損要立刻掛",
+   "traffic": "讚 464・留言 14",
+   "comments": "14",
+   "comment": "震盪盤最傷的往往不是方向看錯，而是單子進去後才在想停損放哪。進場同時掛好停損，等於先把最壞的情況買單，接下來心才定得下來看盤。"
+  },
+  {
+   "username": "nanalunnana",
+   "url": "https://www.threads.com/@nanalunnana/post/Dg49xSIIH9F",
+   "summary": "撐不住賣掉曾引以為傲的南電，結果週末美股齊漲、小利多出來，怕賣完就噴",
+   "traffic": "讚 74・留言 12",
+   "comments": "12",
+   "comment": "出場後最怕它隔天大噴，這種心情做交易的人都經歷過。我做指標時發現，該檢討的不是出在哪，而是出場前有沒有條件；照規則出的場，之後漲了也不算錯。"
+  },
+  {
+   "username": "whalestock.invest",
+   "url": "https://www.threads.com/@whalestock.invest/post/Dg4WJ1dkxOy",
+   "summary": "香港投資人說美股走勢愈來愈差，有反彈也別貪，選擇觀望",
+   "traffic": "讚 48・留言 4",
+   "comments": "4",
+   "comment": "行情轉弱時最難的功課其實是空手。很多人把沒在場上當成錯過，但少做幾筆、保住本金跟心態，等趨勢重新站穩再回來，通常比硬搶反彈更划算。"
+  },
+  {
+   "username": "chicken.hh",
+   "url": "https://www.threads.com/@chicken.hh/post/Dg5HAkrkTH3",
+   "summary": "美股 AAOI 宣布最高 5.5 億美元 ATM 增資，提醒股權稀釋、營收成長不等於每股成長",
+   "traffic": "讚 19・留言 15",
+   "comments": "15",
+   "comment": "公司宣布 ATM 增資，最該看的是股數會膨脹多少。營收再漲，股數變多一樣會把每股數字稀釋掉；教學生看財報時我最常講：先看每股，再看總數。"
   }
  ]
 }
