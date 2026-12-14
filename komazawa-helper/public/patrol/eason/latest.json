@@ -1,56 +1,32 @@
 {
- "id": "2026-12-14-下班",
- "date": "2026-12-14",
- "slot": "下班",
- "account": "@eason55058",
- "items": [
-  {
-   "username": "yuan.si",
-   "url": "https://www.threads.com/@yuan.si/post/Dg40Oa4k7az",
-   "summary": "29 歲存到頭期款去議價，被屋主當面教訓「買自己買得起的房子」，氣到哭",
-   "traffic": "讚 8.1萬・留言 5,101",
-   "comments": "5,101",
-   "comment": "存到頭期款本身就是本事，被一句話否定最難受。我常用的檢查是：房貸月付不超過收入三分之一、另留半年生活預備金，兩個都過就不是買不起，只是這間不是你的。"
-  },
-  {
-   "username": "h_h1100101",
-   "url": "https://www.threads.com/@h_h1100101/post/Dg4tXOhI-hX",
-   "summary": "爆紅梗文：「內耗就是沒有停損點的自我反省」",
-   "traffic": "讚 5,469・留言 53",
-   "comments": "53",
-   "comment": "交易裡最貴的一課是：停損點要在進場前就寫好，等虧了才想，腦袋只會幫自己找理由凹單。生活的內耗也一樣，界線先畫，情緒來了才不會一直加碼。"
-  },
-  {
-   "username": "ven50353",
-   "url": "https://www.threads.com/@ven50353/post/Dg2BMFBEgQa",
-   "summary": "期貨老手分享盤勢看法：上方套牢量大、判斷為震盪盤，強調單進去停損要立刻掛",
-   "traffic": "讚 464・留言 14",
-   "comments": "14",
-   "comment": "震盪盤最傷的往往不是方向看錯，而是單子進去後才在想停損放哪。進場同時掛好停損，等於先把最壞的情況買單，接下來心才定得下來看盤。"
-  },
-  {
-   "username": "nanalunnana",
-   "url": "https://www.threads.com/@nanalunnana/post/Dg49xSIIH9F",
-   "summary": "撐不住賣掉曾引以為傲的南電，結果週末美股齊漲、小利多出來，怕賣完就噴",
-   "traffic": "讚 74・留言 12",
-   "comments": "12",
-   "comment": "出場後最怕它隔天大噴，這種心情做交易的人都經歷過。我做指標時發現，該檢討的不是出在哪，而是出場前有沒有條件；照規則出的場，之後漲了也不算錯。"
-  },
-  {
-   "username": "whalestock.invest",
-   "url": "https://www.threads.com/@whalestock.invest/post/Dg4WJ1dkxOy",
-   "summary": "香港投資人說美股走勢愈來愈差，有反彈也別貪，選擇觀望",
-   "traffic": "讚 48・留言 4",
-   "comments": "4",
-   "comment": "行情轉弱時最難的功課其實是空手。很多人把沒在場上當成錯過，但少做幾筆、保住本金跟心態，等趨勢重新站穩再回來，通常比硬搶反彈更划算。"
-  },
-  {
-   "username": "chicken.hh",
-   "url": "https://www.threads.com/@chicken.hh/post/Dg5HAkrkTH3",
-   "summary": "美股 AAOI 宣布最高 5.5 億美元 ATM 增資，提醒股權稀釋、營收成長不等於每股成長",
-   "traffic": "讚 19・留言 15",
-   "comments": "15",
-   "comment": "公司宣布 ATM 增資，最該看的是股數會膨脹多少。營收再漲，股數變多一樣會把每股數字稀釋掉；教學生看財報時我最常講：先看每股，再看總數。"
-  }
- ]
+  "id": "2026-12-14-晚上",
+  "date": "2026-12-14",
+  "slot": "晚上",
+  "account": "@eason55058",
+  "items": [
+    {
+      "username": "phiphph.huang",
+      "url": "https://www.threads.com/@phiphph.huang/post/Dgxlz_gk18K",
+      "summary": "存了一年的 0050 從帳面正的變虧 10 萬，崩潰問要不要停損出清",
+      "traffic": 169,
+      "comments": 28,
+      "comment": "長期存的部位要不要停損，先看錢的來源：是閒錢，就別讓帳面數字決定去留；是半年內要用的錢，該砍的不是標的，而是一開始就放太大的部位。"
+    },
+    {
+      "username": "fanfanfanfnafan",
+      "url": "https://www.threads.com/@fanfanfanfnafan/post/Dg6PIHQE7Lf",
+      "summary": "今天開盤認賠賣掉一檔虧快 -60% 的股票",
+      "traffic": 46,
+      "comments": 25,
+      "comment": "砍掉一檔 -60% 的股票，最危險的是接下來那一週：人會急著找下一檔扳回來。教學生時最常講的是，認賠後先空手三天，把當初買進的理由寫下來再出手。"
+    },
+    {
+      "username": "xlarge_100",
+      "url": "https://www.threads.com/@xlarge_100/post/Dg4ySFiGPKc",
+      "summary": "行情低迷時玄學滿天飛，作者說最重要的信仰是懂停損",
+      "traffic": 37,
+      "comments": 2,
+      "comment": "行情一冷，龜卦塔羅就出來了，其實大家要的是一個「可以不用停損的理由」。我做指標時發現，最有用的不是更準的預測，而是進場前就決定好錯了砍在哪。"
+    }
+  ]
 }
