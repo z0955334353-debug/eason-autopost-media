@@ -1,32 +1,32 @@
 {
-  "id": "2026-12-14-晚上",
+  "id": "2026-12-14-美股盤",
   "date": "2026-12-14",
-  "slot": "晚上",
+  "slot": "美股盤",
   "account": "@eason55058",
   "items": [
     {
-      "username": "phiphph.huang",
-      "url": "https://www.threads.com/@phiphph.huang/post/Dgxlz_gk18K",
-      "summary": "存了一年的 0050 從帳面正的變虧 10 萬，崩潰問要不要停損出清",
-      "traffic": 169,
-      "comments": 28,
-      "comment": "長期存的部位要不要停損，先看錢的來源：是閒錢，就別讓帳面數字決定去留；是半年內要用的錢，該砍的不是標的，而是一開始就放太大的部位。"
+      "username": "h71316scott",
+      "url": "https://www.threads.com/@h71316scott/post/Dg412D6kQD-",
+      "summary": "「台股就很玄」散戶買賣節奏梗圖，留言區一堆人說等到高點才買、下坡又捨不得賣",
+      "traffic": 1591,
+      "comments": 298,
+      "comment": "上坡一直等、下坡一直抱，是散戶最常見的節奏。教學生時我最常講：進場前先寫好「錯了在哪離開」，退路先想好，下坡就不會變成信仰。"
     },
     {
-      "username": "fanfanfanfnafan",
-      "url": "https://www.threads.com/@fanfanfanfnafan/post/Dg6PIHQE7Lf",
-      "summary": "今天開盤認賠賣掉一檔虧快 -60% 的股票",
-      "traffic": 46,
-      "comments": 25,
-      "comment": "砍掉一檔 -60% 的股票，最危險的是接下來那一週：人會急著找下一檔扳回來。教學生時最常講的是，認賠後先空手三天，把當初買進的理由寫下來再出手。"
+      "username": "uncle_stock",
+      "url": "https://www.threads.com/@uncle_stock/post/Dg49621kpVy",
+      "summary": "整理下週台股必看的重要事件，留言說「週週都要過五關」",
+      "traffic": 873,
+      "comments": 48,
+      "comment": "事件密集的一週，最實用的不是猜結果，而是先把部位縮到「全猜錯也睡得著」的大小。數據公布前後常有跳空，停損單不一定成交得到你設的價。"
     },
     {
-      "username": "xlarge_100",
-      "url": "https://www.threads.com/@xlarge_100/post/Dg4ySFiGPKc",
-      "summary": "行情低迷時玄學滿天飛，作者說最重要的信仰是懂停損",
-      "traffic": 37,
-      "comments": 2,
-      "comment": "行情一冷，龜卦塔羅就出來了，其實大家要的是一個「可以不用停損的理由」。我做指標時發現，最有用的不是更準的預測，而是進場前就決定好錯了砍在哪。"
+      "username": "sfy66.66",
+      "url": "https://www.threads.com/@sfy66.66/post/Dg6JPIfkroe",
+      "summary": "週五美股科技股反彈帶動夜盤，提醒今天開高但要小心開高走低",
+      "traffic": 73,
+      "comments": 11,
+      "comment": "開高之後會不會走低，先看前 15 分鐘：價往上、量卻縮，代表追價的人不夠多。我做指標時發現，開高後跌破開盤價的那根 K，往往比任何消息都誠實。"
     }
   ]
 }
