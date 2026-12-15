@@ -1,40 +1,48 @@
 {
- "id": "2026-12-15-盤後",
+ "id": "2026-12-15-下班",
  "date": "2026-12-15",
- "slot": "盤後",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "randy999999999999",
-   "url": "https://www.threads.com/@randy999999999999/post/Dg9N9UbmDq3",
-   "summary": "股票跌已經夠煩，還有朋友每次大跌就傳「又跌1000點，笑死」來補刀。",
-   "traffic": 402,
-   "comments": 101,
-   "comment": "重挫那天最該關掉的不是看盤軟體，是群組通知。被別人一句「笑死」激到，很容易為了爭一口氣多加一筆；這種單最難停手，因為你想贏的是人，不是行情。"
+   "username": "master.terry.chen",
+   "url": "https://www.threads.com/@master.terry.chen/post/Dg86kygiW-t",
+   "summary": "問大家人生第一次買台股，有什麼要注意的。",
+   "traffic": 4655,
+   "comments": 543,
+   "comment": "第一次買股票，下單前先寫三行字：為什麼買、跌到哪裡算我看錯、這筆錢多久用不到。第二行寫不出來就先別按，新手最貴的學費，常常是沒想過怎麼出場。"
   },
   {
-   "username": "huangdazo",
-   "url": "https://www.threads.com/@huangdazo/post/Dg9Oc5wkeA3",
-   "summary": "台股跟輝達的 90 日相關性創近一年新高，而輝達剛收破前波低點。",
-   "traffic": 210,
-   "comments": 10,
-   "comment": "買了五檔以為叫分散，結果同一天一起紅、一起綠，那其實是同一個方向押了五次。相關性升高的時候，風險要把它們當成一檔來算，部位才不會比自己想的大。"
+   "username": "tina5410",
+   "url": "https://www.threads.com/@tina5410/post/Dg7xesjE9V7",
+   "summary": "以前玩股票期待早點退休，現在只希望套牢的能回本就滿足。",
+   "traffic": 239,
+   "comments": 21,
+   "comment": "「回本我就走」之所以難熬，是因為市場根本不知道你的成本在哪。換個問法會清楚很多：今天手上如果是現金，還會買同一檔嗎？不會的話，等的就只是一個數字。"
   },
   {
-   "username": "flydayhuang",
-   "url": "https://www.threads.com/@flydayhuang/post/Dg9BbDFksWp",
-   "summary": "笑說現在還敢出來消費的，大概都是手上沒股票的人。",
-   "traffic": 79,
-   "comments": 41,
-   "comment": "帳面一跌就連晚餐都不敢點，代表放進市場的錢已經吃到生活費了。抓部位有個很土的量法：先假設它跌兩成，你還能照常吃飯睡覺，那個金額才適合你。"
+   "username": "sky.apu_lo",
+   "url": "https://www.threads.com/@sky.apu_lo/post/Dg7mpZboDkQ",
+   "summary": "薪水從 3 萬變 8 萬，存款卻沒變多，列 5 個問題檢視自己的金錢觀。",
+   "traffic": 220,
+   "comments": 25,
+   "comment": "加薪了存款卻沒變多，多半是順序反了：先花，剩下的才存。改成薪水入帳當天就先轉走固定比例，加薪那個月同步調高，之後花錢反而不用一直自責。"
   },
   {
-   "username": "hae_rineee",
-   "url": "https://www.threads.com/@hae_rineee/post/Dg7pTxlEoMs",
-   "summary": "整理景碩單季財報創新高、股價卻從高點跌掉 64% 的來龍去脈。",
-   "traffic": 22,
-   "comments": 15,
-   "comment": "財報創新高、價格卻創新低，這種組合最容易讓人越跌越買。財報講的是上一季，價格反映的是後面幾季；K線還在一底比一底低時，「便宜」只是跟以前比，不是止跌的證據。"
+   "username": "uda711",
+   "url": "https://www.threads.com/@uda711/post/Dg9C1XSjRKN",
+   "summary": "用「甲、骨、文」三個字寫藏頭哏，自嘲套牢甲骨文的煎熬。",
+   "traffic": 131,
+   "comments": 6,
+   "comment": "跌五成，要漲一倍才回得來，這是虧損最不公平的地方：跌得越深，回去的路越長。所以風控要做在虧損還小的時候，等帳面打到骨折才處理，選項已經剩很少。"
+  },
+  {
+   "username": "amber77lin",
+   "url": "https://www.threads.com/@amber77lin/post/Dg9S4oykgvU",
+   "summary": "默唸十大投資心法再刪掉股票 App，最後自嘲 0050 均價 9 字頭、沒有在哭。",
+   "traffic": 105,
+   "comments": 43,
+   "comment": "攤平最會騙人的地方，是平均成本變漂亮了，部位卻也變大了。教學生時最常講的是，加碼前先算一題：加完再跌一成，總共會少多少錢？看了會皺眉，就是部位太大。"
   }
  ]
 }
