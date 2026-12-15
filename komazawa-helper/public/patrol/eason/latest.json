@@ -1,16 +1,40 @@
 {
- "id": "2026-12-15-盤中",
+ "id": "2026-12-15-盤後",
  "date": "2026-12-15",
- "slot": "盤中",
+ "slot": "盤後",
  "account": "@eason55058",
  "items": [
   {
-   "username": "vfann___",
-   "url": "https://www.threads.com/@vfann___/post/Dg7YL8HkhOg",
-   "summary": "存股族分享 00878 剛領完息、接著等 00919，說存股不用急、慢慢存就好。",
-   "traffic": 61,
-   "comments": 9,
-   "comment": "領息入帳最開心的那天，其實也是最該檢查的一天：除息後價格有沒有填回來，才知道這筆是真的多了錢，還是左口袋換右口袋。"
+   "username": "randy999999999999",
+   "url": "https://www.threads.com/@randy999999999999/post/Dg9N9UbmDq3",
+   "summary": "股票跌已經夠煩，還有朋友每次大跌就傳「又跌1000點，笑死」來補刀。",
+   "traffic": 402,
+   "comments": 101,
+   "comment": "重挫那天最該關掉的不是看盤軟體，是群組通知。被別人一句「笑死」激到，很容易為了爭一口氣多加一筆；這種單最難停手，因為你想贏的是人，不是行情。"
+  },
+  {
+   "username": "huangdazo",
+   "url": "https://www.threads.com/@huangdazo/post/Dg9Oc5wkeA3",
+   "summary": "台股跟輝達的 90 日相關性創近一年新高，而輝達剛收破前波低點。",
+   "traffic": 210,
+   "comments": 10,
+   "comment": "買了五檔以為叫分散，結果同一天一起紅、一起綠，那其實是同一個方向押了五次。相關性升高的時候，風險要把它們當成一檔來算，部位才不會比自己想的大。"
+  },
+  {
+   "username": "flydayhuang",
+   "url": "https://www.threads.com/@flydayhuang/post/Dg9BbDFksWp",
+   "summary": "笑說現在還敢出來消費的，大概都是手上沒股票的人。",
+   "traffic": 79,
+   "comments": 41,
+   "comment": "帳面一跌就連晚餐都不敢點，代表放進市場的錢已經吃到生活費了。抓部位有個很土的量法：先假設它跌兩成，你還能照常吃飯睡覺，那個金額才適合你。"
+  },
+  {
+   "username": "hae_rineee",
+   "url": "https://www.threads.com/@hae_rineee/post/Dg7pTxlEoMs",
+   "summary": "整理景碩單季財報創新高、股價卻從高點跌掉 64% 的來龍去脈。",
+   "traffic": 22,
+   "comments": 15,
+   "comment": "財報創新高、價格卻創新低，這種組合最容易讓人越跌越買。財報講的是上一季，價格反映的是後面幾季；K線還在一底比一底低時，「便宜」只是跟以前比，不是止跌的證據。"
   }
  ]
 }
