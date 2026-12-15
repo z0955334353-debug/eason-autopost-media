@@ -1,24 +1,64 @@
 {
- "id": "2026-12-15-晚上",
+ "id": "2026-12-15-美股盤",
  "date": "2026-12-15",
- "slot": "晚上",
+ "slot": "美股盤",
  "account": "@eason55058",
  "items": [
   {
-   "username": "_______m3221",
-   "url": "https://www.threads.com/@_______m3221/post/Dg86ndlk1d9",
-   "summary": "全部身家一次買了 20 張 0050，問這是不是今年最低價",
-   "traffic": "讚 868",
-   "comments": "154",
-   "comment": "最低價永遠是事後才看得到的，當下沒人知道。把一筆錢切成幾份、先寫好每份哪天進場，跌了手上還有子彈，漲了也已經有部位，就不用每天猜底在哪。"
+   "username": "paggy0926",
+   "url": "https://www.threads.com/@paggy0926/post/Dg8_bxUGN7u",
+   "summary": "台股全軍覆沒，自嘲持股要在加護病房住到明年",
+   "traffic": "讚 3,966",
+   "comments": "271",
+   "comment": "持股整排一起跌的時候，別想一次救全部，先分兩堆：用自己的錢買的，跟借錢放大的。借來的那堆先縮小，因為它會在最差的時間點替你做決定。"
   },
   {
-   "username": "dr.yzcheng64",
-   "url": "https://www.threads.com/@dr.yzcheng64/post/Dg9NzMylCCO",
-   "summary": "醫師帳號宣布開始買 0050，留言區在聊越跌越買",
-   "traffic": "讚 397",
-   "comments": "50",
-   "comment": "長期投資最容易的是買進第一天，最難的是第六個月。2022 年台灣股市那波修正，從高點走到低點將近十個月、回檔約三成；計畫要先想好的，是這段時間扣款的錢從哪來。"
+   "username": "steven_.8312",
+   "url": "https://www.threads.com/@steven_.8312/post/Dg813QQEXRu",
+   "summary": "聊台股整數關卡一破，程式單會不會一起大量賣出",
+   "traffic": "讚 749",
+   "comments": "119",
+   "comment": "大家都盯著同一個整數關卡時，停損單也會全擠在那一格，真的跌破就一起跑，成交價常比設定的差一截。把這段滑價先算進虧損，部位自然會縮小。"
+  },
+  {
+   "username": "nick123789521",
+   "url": "https://www.threads.com/@nick123789521/post/Dg9s3Wen5pR",
+   "summary": "00406 公布 1 月配息，留言區在聊殖利率跟填息",
+   "traffic": "讚 444",
+   "comments": "109",
+   "comment": "殖利率有個很少人提的特性：它是配息除以價格，所以價格跌越深，數字反而越漂亮。看到高得嚇人的殖利率，先查分子有沒有變大，還是只有分母變小。"
+  },
+  {
+   "username": "ching__025",
+   "url": "https://www.threads.com/@ching__025/post/Dg-EOg-EnDx",
+   "summary": "台股美股都套牢，但還是得好好吃飯",
+   "traffic": "讚 262",
+   "comments": "52",
+   "comment": "白天看一個市場、晚上再看一個市場，等於一天被考兩次試。兩邊都有部位的人，可以規定自己只在一個時段做決定，半夜兩點按下去的單，隔天通常最後悔。"
+  },
+  {
+   "username": "shopee.178",
+   "url": "https://www.threads.com/@shopee.178/post/Dg7_p7UH5K8",
+   "summary": "費半、那斯達克盤中急轉由紅翻黑，消息滿天飛",
+   "traffic": "讚 217",
+   "comments": "29",
+   "comment": "盤中由紅翻黑、來回甩的日子，我會先看振幅再看方向。平常一天走 1% 的指數突然走 3%，同樣的停損距離很容易兩邊都被掃到，單量要先跟著縮。"
+  },
+  {
+   "username": "uncle__good",
+   "url": "https://www.threads.com/@uncle__good/post/Dg-JRU6kRNO",
+   "summary": "美國 11 月 PPI 公布：年增低於預期、月增高於預期",
+   "traffic": "讚 135",
+   "comments": "37",
+   "comment": "PPI 年增低於預期、月增卻高於預期，這種數據最容易只挑自己想看的那個。年增是一整年的累積，月增才是最近的溫度，兩個打架時先看價格怎麼反應。"
+  },
+  {
+   "username": "reksachan_",
+   "url": "https://www.threads.com/@reksachan_/post/Dg7moORk31U",
+   "summary": "記憶體股獲利創高、股價卻重挫，本益比不到 2 倍算不算便宜",
+   "traffic": "讚 68",
+   "comments": "19",
+   "comment": "本益比不到兩倍看起來像撿到寶，碰上景氣循環產業卻常要反過來讀：財報最漂亮那幾季，本益比剛好最低。這類公司先看產品報價的方向，再談便不便宜。"
   }
  ]
 }
