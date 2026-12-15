@@ -1,32 +1,16 @@
 {
-  "id": "2026-12-14-美股盤",
-  "date": "2026-12-14",
-  "slot": "美股盤",
-  "account": "@eason55058",
-  "items": [
-    {
-      "username": "h71316scott",
-      "url": "https://www.threads.com/@h71316scott/post/Dg412D6kQD-",
-      "summary": "「台股就很玄」散戶買賣節奏梗圖，留言區一堆人說等到高點才買、下坡又捨不得賣",
-      "traffic": 1591,
-      "comments": 298,
-      "comment": "上坡一直等、下坡一直抱，是散戶最常見的節奏。教學生時我最常講：進場前先寫好「錯了在哪離開」，退路先想好，下坡就不會變成信仰。"
-    },
-    {
-      "username": "uncle_stock",
-      "url": "https://www.threads.com/@uncle_stock/post/Dg49621kpVy",
-      "summary": "整理下週台股必看的重要事件，留言說「週週都要過五關」",
-      "traffic": 873,
-      "comments": 48,
-      "comment": "事件密集的一週，最實用的不是猜結果，而是先把部位縮到「全猜錯也睡得著」的大小。數據公布前後常有跳空，停損單不一定成交得到你設的價。"
-    },
-    {
-      "username": "sfy66.66",
-      "url": "https://www.threads.com/@sfy66.66/post/Dg6JPIfkroe",
-      "summary": "週五美股科技股反彈帶動夜盤，提醒今天開高但要小心開高走低",
-      "traffic": 73,
-      "comments": 11,
-      "comment": "開高之後會不會走低，先看前 15 分鐘：價往上、量卻縮，代表追價的人不夠多。我做指標時發現，開高後跌破開盤價的那根 K，往往比任何消息都誠實。"
-    }
-  ]
+ "id": "2026-12-15-盤中",
+ "date": "2026-12-15",
+ "slot": "盤中",
+ "account": "@eason55058",
+ "items": [
+  {
+   "username": "vfann___",
+   "url": "https://www.threads.com/@vfann___/post/Dg7YL8HkhOg",
+   "summary": "存股族分享 00878 剛領完息、接著等 00919，說存股不用急、慢慢存就好。",
+   "traffic": 61,
+   "comments": 9,
+   "comment": "領息入帳最開心的那天，其實也是最該檢查的一天：除息後價格有沒有填回來，才知道這筆是真的多了錢，還是左口袋換右口袋。"
+  }
+ ]
 }
