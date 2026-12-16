@@ -1,64 +1,32 @@
 {
- "id": "2026-12-15-美股盤",
- "date": "2026-12-15",
- "slot": "美股盤",
+ "id": "2026-12-16-盤中",
+ "date": "2026-12-16",
+ "slot": "盤中",
  "account": "@eason55058",
  "items": [
   {
-   "username": "paggy0926",
-   "url": "https://www.threads.com/@paggy0926/post/Dg8_bxUGN7u",
-   "summary": "台股全軍覆沒，自嘲持股要在加護病房住到明年",
-   "traffic": "讚 3,966",
-   "comments": "271",
-   "comment": "持股整排一起跌的時候，別想一次救全部，先分兩堆：用自己的錢買的，跟借錢放大的。借來的那堆先縮小，因為它會在最差的時間點替你做決定。"
+   "username": "ella199001003",
+   "url": "https://www.threads.com/@ella199001003/post/Dg_TiAGEw6V",
+   "summary": "昨晚美股開高走低、夜盤撐不住，今天又碰結算日，勸大家別急著進場",
+   "traffic": 25,
+   "comments": 12,
+   "comment": "結算日遇上跳空開低，最容易出事的不是看錯方向，而是第一根就急著下單。我習慣先讓前十五分鐘的震盪走完，不動，本身就是一種部位。"
   },
   {
-   "username": "steven_.8312",
-   "url": "https://www.threads.com/@steven_.8312/post/Dg813QQEXRu",
-   "summary": "聊台股整數關卡一破，程式單會不會一起大量賣出",
-   "traffic": "讚 749",
-   "comments": "119",
-   "comment": "大家都盯著同一個整數關卡時，停損單也會全擠在那一格，真的跌破就一起跑，成交價常比設定的差一截。把這段滑價先算進虧損，部位自然會縮小。"
+   "username": "littlebuck.hq",
+   "url": "https://www.threads.com/@littlebuck.hq/post/Dg_ZNniCLyK",
+   "summary": "昨晚美股連跌、輝達創今年新低，問陰跌和急跌哪種比較難熬",
+   "traffic": 1,
+   "comments": 0,
+   "comment": "陰跌比急跌更難熬，因為它會一點一點磨掉紀律：急跌逼你當下做決定，陰跌卻讓人一天拖過一天。進場前先寫好什麼情況代表自己看錯，拖著不處理才是最貴的。"
   },
   {
-   "username": "nick123789521",
-   "url": "https://www.threads.com/@nick123789521/post/Dg9s3Wen5pR",
-   "summary": "00406 公布 1 月配息，留言區在聊殖利率跟填息",
-   "traffic": "讚 444",
-   "comments": "109",
-   "comment": "殖利率有個很少人提的特性：它是配息除以價格，所以價格跌越深，數字反而越漂亮。看到高得嚇人的殖利率，先查分子有沒有變大，還是只有分母變小。"
-  },
-  {
-   "username": "ching__025",
-   "url": "https://www.threads.com/@ching__025/post/Dg-EOg-EnDx",
-   "summary": "台股美股都套牢，但還是得好好吃飯",
-   "traffic": "讚 262",
-   "comments": "52",
-   "comment": "白天看一個市場、晚上再看一個市場，等於一天被考兩次試。兩邊都有部位的人，可以規定自己只在一個時段做決定，半夜兩點按下去的單，隔天通常最後悔。"
-  },
-  {
-   "username": "shopee.178",
-   "url": "https://www.threads.com/@shopee.178/post/Dg7_p7UH5K8",
-   "summary": "費半、那斯達克盤中急轉由紅翻黑，消息滿天飛",
-   "traffic": "讚 217",
-   "comments": "29",
-   "comment": "盤中由紅翻黑、來回甩的日子，我會先看振幅再看方向。平常一天走 1% 的指數突然走 3%，同樣的停損距離很容易兩邊都被掃到，單量要先跟著縮。"
-  },
-  {
-   "username": "uncle__good",
-   "url": "https://www.threads.com/@uncle__good/post/Dg-JRU6kRNO",
-   "summary": "美國 11 月 PPI 公布：年增低於預期、月增高於預期",
-   "traffic": "讚 135",
-   "comments": "37",
-   "comment": "PPI 年增低於預期、月增卻高於預期，這種數據最容易只挑自己想看的那個。年增是一整年的累積，月增才是最近的溫度，兩個打架時先看價格怎麼反應。"
-  },
-  {
-   "username": "reksachan_",
-   "url": "https://www.threads.com/@reksachan_/post/Dg7moORk31U",
-   "summary": "記憶體股獲利創高、股價卻重挫，本益比不到 2 倍算不算便宜",
-   "traffic": "讚 68",
-   "comments": "19",
-   "comment": "本益比不到兩倍看起來像撿到寶，碰上景氣循環產業卻常要反過來讀：財報最漂亮那幾季，本益比剛好最低。這類公司先看產品報價的方向，再談便不便宜。"
+   "username": "mochen.1228",
+   "url": "https://www.threads.com/@mochen.1228/post/Dg_N8s3EvX2",
+   "summary": "交易心態長文：很多「急」其實是急著向市場證明自己",
+   "traffic": 0,
+   "comments": 0,
+   "comment": "急著補回上一筆，通常是帳戶在催你，不是市場在給機會。我的檢查方式是：拿掉上一筆的虧損，下一筆的進場理由還成立嗎？不成立就先關掉看盤軟體。"
   }
  ]
 }
