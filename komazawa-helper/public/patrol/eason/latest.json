@@ -1,32 +1,64 @@
 {
- "id": "2026-12-16-盤中",
+ "id": "2026-12-16-下班",
  "date": "2026-12-16",
- "slot": "盤中",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "ella199001003",
-   "url": "https://www.threads.com/@ella199001003/post/Dg_TiAGEw6V",
-   "summary": "昨晚美股開高走低、夜盤撐不住，今天又碰結算日，勸大家別急著進場",
-   "traffic": 25,
-   "comments": 12,
-   "comment": "結算日遇上跳空開低，最容易出事的不是看錯方向，而是第一根就急著下單。我習慣先讓前十五分鐘的震盪走完，不動，本身就是一種部位。"
+   "username": "alan.new123123",
+   "url": "https://www.threads.com/@alan.new123123/post/Dg_ihLIn9aJ",
+   "summary": "[台股] 大跌盤中一度殺千點又拉回，網友自嘲彭于晏預言開低走高",
+   "traffic": 530,
+   "comments": 121,
+   "comment": "盤中殺到一半又拉回來的日子，事後看每個人都像神。真正的功課是殺最兇那一刻，手上的單有沒有照原本的計畫走。"
   },
   {
-   "username": "littlebuck.hq",
-   "url": "https://www.threads.com/@littlebuck.hq/post/Dg_ZNniCLyK",
-   "summary": "昨晚美股連跌、輝達創今年新低，問陰跌和急跌哪種比較難熬",
-   "traffic": 1,
-   "comments": 0,
-   "comment": "陰跌比急跌更難熬，因為它會一點一點磨掉紀律：急跌逼你當下做決定，陰跌卻讓人一天拖過一天。進場前先寫好什麼情況代表自己看錯，拖著不處理才是最貴的。"
+   "username": "jrchouhks",
+   "url": "https://www.threads.com/@jrchouhks/post/Dg_Bu7Nk9aT",
+   "summary": "[美股] 問 meta.ai 美股四大指數為什麼尾盤一起下滑",
+   "traffic": 416,
+   "comments": 36,
+   "comment": "美股尾盤一起下滑，不一定是出了什麼消息，收盤前的部位調整也常這樣。我做指標時發現，尾盤量放大但隔天沒延續的，多半只是情緒。"
   },
   {
-   "username": "mochen.1228",
-   "url": "https://www.threads.com/@mochen.1228/post/Dg_N8s3EvX2",
-   "summary": "交易心態長文：很多「急」其實是急著向市場證明自己",
-   "traffic": 0,
+   "username": "infinityoooooooooo",
+   "url": "https://www.threads.com/@infinityoooooooooo/post/Dg7h9n0mKRU",
+   "summary": "[台股] 問 meta.ai 全台灣被套牢的大概有多少人",
+   "traffic": 134,
+   "comments": 25,
+   "comment": "被套牢的人數查不到，但共通點很常見：不是買錯，而是進場時沒想過「跌到哪裡我就認輸」。先把認輸的條件寫下來，套牢就少一半。"
+  },
+  {
+   "username": "kenji.wei",
+   "url": "https://www.threads.com/@kenji.wei/post/Dg__i3bHzVt",
+   "summary": "[台股] 吐槽市場大哥跌了就說休息、大漲部位又全部補滿",
+   "traffic": 90,
+   "comments": 25,
+   "comment": "大哥不是不怕跌，是部位大小早就算好，跌到哪都睡得著。散戶常常是倉位先押滿，才開始想要不要怕。"
+  },
+  {
+   "username": "aes_16886",
+   "url": "https://www.threads.com/@aes_16886/post/Dg_8F_Voz-H",
+   "summary": "[台股] 分享買進一張 5.95 元的 00406A，目標存到十張",
+   "traffic": 75,
+   "comments": 3,
+   "comment": "分批買最大的好處不是買在最低，而是讓你不用猜最低。目標十張的話，先把每次買進的間隔和上限寫下來，情緒來了才不會亂加碼。"
+  },
+  {
+   "username": "chaichai_668",
+   "url": "https://www.threads.com/@chaichai_668/post/DhAU44dmGP-",
+   "summary": "[台股] 0050 殺破 82.05 讓人停損後一路軋回 86.5",
+   "traffic": 85,
    "comments": 0,
-   "comment": "急著補回上一筆，通常是帳戶在催你，不是市場在給機會。我的檢查方式是：拿掉上一筆的虧損，下一筆的進場理由還成立嗎？不成立就先關掉看盤軟體。"
+   "comment": "停損被掃光又噴回去，最痛的常是停損放在大家都看得到的整數關卡下面一點點。教學生時我會改用波動幅度抓距離，不只看一條線。"
+  },
+  {
+   "username": "kate945945",
+   "url": "https://www.threads.com/@kate945945/post/Dg9jFVuEqEi",
+   "summary": "[理財] 被配息吸引買進，匯款後戶頭只剩 1000 元",
+   "traffic": 35,
+   "comments": 8,
+   "comment": "買進前先留好三個月生活費，是存股最容易漏掉的一步。戶頭剩一千塊時遇到急用，只能被迫賣在最不想賣的時候。"
   }
  ]
 }
