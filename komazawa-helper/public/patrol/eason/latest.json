@@ -1,48 +1,40 @@
 {
- "id": "2026-12-17-下班",
- "date": "2026-12-17",
- "slot": "下班",
+ "id": "2026-12-20-盤中",
+ "date": "2026-12-20",
+ "slot": "盤中",
  "account": "@eason55058",
  "items": [
   {
-   "username": "banini31",
-   "url": "https://www.threads.com/@banini31/post/DhCB4s6GUwB",
-   "summary": "大停損第二天，說自己三天停損了一百多萬",
-   "traffic": 6567,
-   "comments": 557,
-   "comment": "停損完隔天，最難的往往不是心情，而是想一口氣把賠掉的拿回來。這時候我會要求自己下一筆部位砍半，先用小單把紀律找回來，帳戶活著比一次翻身重要。"
+   "username": "h71316scott",
+   "url": "https://www.threads.com/@h71316scott/post/DhHGtvsCBV-",
+   "summary": "黑色星期五賣掉股票、隔天續漲的自嘲梗文",
+   "traffic": 1018,
+   "comments": 195,
+   "comment": "賣完隔天又漲，是最容易讓人後悔的情境。我的做法是賣之前先寫下理由，理由沒被推翻就不回頭追，不然每次都被後悔牽著走。"
   },
   {
-   "username": "flame821145",
-   "url": "https://www.threads.com/@flame821145/post/Dg-C24ZEsdn",
-   "summary": "盤後突然急拉、隔天結算會不會轉折",
-   "traffic": 549,
-   "comments": 345,
-   "comment": "盤後突然急拉，常常只是部位在調整，不一定代表方向改變。我教學生的做法是：結算日前後口數先減半，等隔天量價確認了再回到正常部位，錯過一小段，換來的是睡得著。"
+   "username": "klrj5222",
+   "url": "https://www.threads.com/@klrj5222/post/DhIHH_UkhL4",
+   "summary": "社群許願五萬點、台積三千的整數關卡梗文",
+   "traffic": 964,
+   "comments": 113,
+   "comment": "整數關卡前社群許願特別多，我自己的習慣是把願望和部位分開看：願望可以天天喊，停損線要先寫好，兩件事別混在一起。"
   },
   {
-   "username": "setnews",
-   "url": "https://www.threads.com/@setnews/post/Dg76dxsCBRD",
-   "summary": "輝達市值蒸發2.8兆美元、外資喊話築底",
-   "traffic": 468,
-   "comments": 17,
-   "comment": "市值一口氣蒸發這麼多，要記得一個數學：跌 30% 得漲 43% 才能回本。所以我教學生先決定跌多少認錯，再決定買多少，順序反過來，風險就失控了。"
+   "username": "boss1999_0621",
+   "url": "https://www.threads.com/@boss1999_0621/post/DhE6CWYAmMZ",
+   "summary": "感嘆猴市來回洗盤的盤勢觀點文",
+   "traffic": 570,
+   "comments": 69,
+   "comment": "猴市最傷人的不是方向，是來回被洗。這種盤我會把單次風險縮到平常的一半，因為連吃幾次停損，傷到的是判斷力，不只是本金。"
   },
   {
-   "username": "uulakuo",
-   "url": "https://www.threads.com/@uulakuo/post/Dg_sCSZkyBJ",
-   "summary": "期貨連續轉倉、補保證金兩個月、還在堅持",
-   "traffic": 180,
-   "comments": 52,
-   "comment": "轉倉的成本很少人算進去：正價差加上補保證金，都會慢慢吃掉風險餘裕。我會先替自己訂一條風險指標上限，碰到就先減口數，帳戶有餘裕，才有力氣繼續執行原本的計畫。"
-  },
-  {
-   "username": "2bro.trading",
-   "url": "https://www.threads.com/@2bro.trading/post/Dg9AFc5EV7N",
-   "summary": "升息半碼的討論，留言一面倒在吵央行",
-   "traffic": 128,
-   "comments": 79,
-   "comment": "利率每動半碼，最先有感的其實是借錢操作的人，成本會一路墊高。看到升息消息，我反而先檢查自己的槓桿水位，比猜指數怎麼走實用得多。"
+   "username": "_77luka77_",
+   "url": "https://www.threads.com/@_77luka77_/post/DhHovEOEbE9",
+   "summary": "五個股友組研究群的套牢仔角色梗文",
+   "traffic": 0,
+   "comments": 0,
+   "comment": "套牢的人最會替自己找理由，教學生時我最常問：如果今天是空手，你還會用這個價格買嗎？答案是不會，持有就只是不想認錯。"
   }
  ]
 }
