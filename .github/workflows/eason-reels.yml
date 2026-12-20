@@ -24,6 +24,9 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none  # 素材庫太大，只下載旅途 Reels 這個資料夾（整庫要 9 分鐘以上）
+          sparse-checkout: eason/reels
       - name: 安裝 ffmpeg、中文字型、轉字幕工具
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk espeak-ng >/dev/null
