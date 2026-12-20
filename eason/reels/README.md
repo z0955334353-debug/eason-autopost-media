@@ -24,3 +24,9 @@ Google 雲端「壹神_旅途素材」（ID 1kGm7kWAHZzCWpAU2M0j6EI_VcEiLIYpV）
 自我測試：Actions 頁按「Run workflow」勾 selftest，結果在 `selftest/out/`。
 
 駒澤屋的檔案（komazawa/）一律不動。
+
+## 真人聲音實測（2026-12-20，工程師第 19 項）
+- 用老闆 6 支真人口播（共約 6 分鐘）比較：small 會把「賠」聽成「陪／培」、「微台」聽成「為台」；改用 medium，同音字少很多，GitHub 上每 1 分鐘素材大約多花 1 分鐘。要換回 small：環境變數 `ESR_MODEL=small`。
+- 提示詞不可以寫「壹神」（會把「一個、一定」全寫成「壹個、壹定」），也不要寫成一長段話（會整句漏聽）。
+- 字幕在剪掉停頓的地方換句，不會把一個詞切成兩行。
+- 還是會有少數同音字（例：全職交易→全職教育、照做→造作），發片前一定要看過 build/<slug>.captions.txt；錯的就手寫 captions 並加 `"auto": false`。
