@@ -1,0 +1,81 @@
+{
+ "slug": "20261206-v2-short",
+ "format": "單品快版",
+ "music": "開店日常",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 2.0,
+ "end_y": 0.05,
+ "caption_y": 0.12,
+ "caption_size": 72,
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號"
+ ],
+ "captions": [
+  {
+   "start": 2.69,
+   "end": 4.71,
+   "text": "辛苦了 先吃一口"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/shutter.wav",
+   "at": 6.54,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1soPlPhHWeLZeiLxGwjIcLoY8BsBQeZqv",
+   "start": 11.2,
+   "end": 13.4,
+   "speed": 0.85,
+   "tag": "淋醬油",
+   "punch": true,
+   "gain_db": 4
+  },
+  {
+   "id": "18XG8QN07ZGQRqJyhCTxCNl9h_t3Q_eo_",
+   "start": 51.2,
+   "end": 53.2,
+   "speed": 0.9,
+   "tag": "翻肉",
+   "gain_db": 4
+  },
+  {
+   "id": "1MG6g5PtLn2BcuyWj7bkhq8jyQQwNH6BZ",
+   "start": 1.0,
+   "end": 3.8,
+   "speed": 0.75,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.6,
+    "y": 0.42,
+    "w": 0.68
+   }
+  }
+ ],
+ "copy": {
+  "ig": "#傳給你那個朋友 加班到半夜，叫他下來吃一鍋。\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "#傳給你那個朋友 加班到半夜，叫他下來吃一鍋。台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ },
+ "pin": [
+  {
+   "text": "傳給那個加班的人",
+   "color": "white"
+  },
+  {
+   "text": "半夜還能開這鍋",
+   "color": "0xC9A45C"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "caption_y": 0.09,
+ "caption_size": 72,
+ "end_secs": 3.0,
+ "slug": "20261111-ig-v4",
+ "hook": {
+  "title": "壽喜燒上桌之前",
+  "sub": "台中北區健行路"
+ },
+ "captions": [
+  {
+   "start": 2.6,
+   "end": 5.0,
+   "text": "這一鍋是怎麼來的"
+  },
+  {
+   "start": 22.700000000000003,
+   "end": 26.5,
+   "text": "第一鍋 店員桌邊幫你開"
+  }
+ ],
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "clips": [
+  {
+   "id": "19cR4FxAK2b9uOiuQZO5eaWkXmv2_tQBQ",
+   "start": 0.0,
+   "end": 2.4,
+   "gain_db": 0,
+   "punch": true
+  },
+  {
+   "id": "1s81BgZD8lMDSsbdAHsZ8e52MaSJ5tRjI",
+   "start": 0.4,
+   "end": 1.9,
+   "gain_db": -4
+  },
+  {
+   "id": "1dNx-PEFe022VXFcSlNhIUv7L22Oh2OhM",
+   "start": 3.0,
+   "end": 4.3,
+   "gain_db": -4
+  },
+  {
+   "id": "1s81BgZD8lMDSsbdAHsZ8e52MaSJ5tRjI",
+   "start": 4.4,
+   "end": 5.8,
+   "gain_db": -4
+  },
+  {
+   "id": "1no54227rDmh1hpANvWDFN5cPc610pdD3",
+   "start": 0.0,
+   "end": 1.5,
+   "gain_db": -4
+  },
+  {
+   "id": "1PwIYgd0eCmf4pQ8FqvZtKeZGsCBlKQ0z",
+   "start": 2.8,
+   "end": 4.3,
+   "gain_db": -4
+  },
+  {
+   "id": "1HWQGSJGN5tMWqqT2Q6656v7aTy3_Vl5E",
+   "start": 13.0,
+   "end": 14.5,
+   "gain_db": -4
+  },
+  {
+   "id": "1IMvBUvPfrhqi6VHyIGvHFjV3MkO62PS7",
+   "start": 2.6,
+   "end": 4.0,
+   "gain_db": -4
+  },
+  {
+   "id": "1F1I315OWczxklVVjoixFlWjj6kNOL2bY",
+   "start": 0.3,
+   "end": 1.8,
+   "gain_db": -4,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.74,
+    "w": 0.55
+   }
+  },
+  {
+   "id": "1Cg-uWUprxASSTUgj3jAba_Of8pwi4qt9",
+   "start": 3.0,
+   "end": 4.5,
+   "gain_db": -4
+  },
+  {
+   "id": "1dNx-PEFe022VXFcSlNhIUv7L22Oh2OhM",
+   "start": 7.0,
+   "end": 8.3,
+   "gain_db": -4
+  },
+  {
+   "id": "1Cg-uWUprxASSTUgj3jAba_Of8pwi4qt9",
+   "start": 8.5,
+   "end": 9.8,
+   "gain_db": -4
+  },
+  {
+   "id": "1H1muRwXZaAuQfqAlCcylgTFvLmgq8C4l",
+   "start": 0.5,
+   "end": 2.0,
+   "gain_db": -4
+  },
+  {
+   "id": "1QV6-zdrBIN5A-dXSP5AyDGwUQdyWj4RH",
+   "start": 2.0,
+   "end": 3.5,
+   "gain_db": -4
+  },
+  {
+   "id": "1QV6-zdrBIN5A-dXSP5AyDGwUQdyWj4RH",
+   "start": 5.0,
+   "end": 6.5,
+   "gain_db": -4
+  },
+  {
+   "id": "1RF0I3BJAe6kuA95iln936NWxPx43LGHf",
+   "start": 0.2,
+   "end": 3.2,
+   "gain_db": -4,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.7,
+    "w": 0.55
+   }
+  },
+  {
+   "id": "1no54227rDmh1hpANvWDFN5cPc610pdD3",
+   "start": 3.0,
+   "end": 7.0,
+   "gain_db": -4
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 2.15,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 22.35,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/shutter.wav",
+   "at": 26.6,
+   "vol": 0.5
+  }
+ ],
+ "copy": {
+  "ig": "你吃到的那一鍋，開店前就開始了。\n和牛一片一片排、菜一顆一顆洗、南瓜一刀一刀切，\n上桌後第一鍋店員在桌邊幫你開，後面換你自己慢慢煮。\n你吃壽喜燒，最期待哪一樣？\n\n📍台中市北區健行路837號\n🕕每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中美食 #台中宵夜 #北區美食 #駒澤屋"
+ }
+}

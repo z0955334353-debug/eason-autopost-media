@@ -1,0 +1,252 @@
+{
+ "slug": "20261209-v3-tiktok",
+ "format": "特寫型",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.7,
+ "caption_y": 0.12,
+ "caption_size": 76,
+ "hook": {
+  "stack": [
+   "天冷 吃鍋要找誰？",
+   "傳給你的飯友"
+  ],
+  "sub": "台中北區健行路"
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "健行路837號",
+  "最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.69,
+   "end": 4.89,
+   "text": "醬色 包著每一片"
+  },
+  {
+   "start": 8.76,
+   "end": 10.01,
+   "text": "肉盤 一片片排好"
+  },
+  {
+   "start": 10.06,
+   "end": 12.01,
+   "text": "第一鍋 店員來開"
+  },
+  {
+   "start": 12.11,
+   "end": 14.31,
+   "text": "醬油 最後才下"
+  },
+  {
+   "start": 17.76,
+   "end": 19.26,
+   "text": "小菜 先上桌"
+  },
+  {
+   "start": 19.41,
+   "end": 21.61,
+   "text": "這口 趁熱夾"
+  },
+  {
+   "start": 22.03,
+   "end": 23.53,
+   "text": "時蔬冷飲 自己拿"
+  },
+  {
+   "start": 23.58,
+   "end": 25.38,
+   "text": "健行路｜每晚開到半夜"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 11.76,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/ding.wav",
+   "at": 26.98,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1PqW-d0sYKKyhj6E8jMxiu5Uxhz4dHu3m",
+   "start": 33.2,
+   "end": 34.7,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.63,
+    "w": 0.62
+   },
+   "close": true,
+   "speed": 0.7,
+   "punch": true
+  },
+  {
+   "id": "1ncUpbXmIwPLQ8BI_tYFE_MfvKD0PzAJj",
+   "start": 8.0,
+   "end": 10.4,
+   "tag": "醬汁肉",
+   "zoom": {
+    "x": 0.55,
+    "y": 0.58,
+    "w": 0.62
+   },
+   "gain_db": 4,
+   "speed": 0.7
+  },
+  {
+   "id": "1LTnSOT2grI1UIQjdu8VBDLtX5s02lqVG",
+   "start": 28.6,
+   "end": 30.8,
+   "tag": "撈肉",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.58,
+    "w": 0.65
+   },
+   "gain_db": 3,
+   "speed": 0.7
+  },
+  {
+   "id": "1VI3Ng3V3YCQlXV_JZ_amSgkk6xVIXCtq",
+   "start": 0.3,
+   "end": 1.6,
+   "tag": "和牛盤",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.58,
+    "w": 0.62
+   },
+   "push": true,
+   "gain_db": -4,
+   "speed": 1.0
+  },
+  {
+   "id": "1PqW-d0sYKKyhj6E8jMxiu5Uxhz4dHu3m",
+   "start": 9.0,
+   "end": 10.6,
+   "tag": "下肉",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.6,
+    "w": 0.62
+   },
+   "gain_db": 2,
+   "speed": 0.8
+  },
+  {
+   "id": "1SM5j5nSEFfChzfzSPddSJ5NUgvmPM4y3",
+   "start": 14.6,
+   "end": 16.6,
+   "tag": "淋醬油",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.62,
+    "w": 0.62
+   },
+   "gain_db": 3,
+   "speed": 0.8
+  },
+  {
+   "id": "1QwkHoHJwBSKVrC9A3VqmuIgIYXL9rxgQ",
+   "start": 11.0,
+   "end": 13.4,
+   "tag": "醬色",
+   "zoom": {
+    "x": 0.42,
+    "y": 0.6,
+    "w": 0.62
+   },
+   "gain_db": 3,
+   "speed": 0.75
+  },
+  {
+   "id": "15NrINc7D-xLEhsll2YhcggaPpJl5isZ2",
+   "start": 3.0,
+   "end": 4.6,
+   "tag": "小菜",
+   "push": true,
+   "gain_db": -6,
+   "speed": 1.0
+  },
+  {
+   "id": "1GV0Z2tQ30q5ziRwWDp06sx-DvoGAjiLG",
+   "start": 37.8,
+   "end": 39.8,
+   "tag": "夾起",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.52,
+    "w": 0.8
+   },
+   "gain_db": 3,
+   "speed": 0.75
+  },
+  {
+   "id": "1nwdQrS01iZhpOl22umYKnpcDGez3MTwG",
+   "start": 9.3,
+   "end": 10.9,
+   "tag": "蔬菜吧",
+   "push": true,
+   "gain_db": -6,
+   "speed": 1.0
+  },
+  {
+   "id": "14rYz9Wwbk-3xCb6Xv2XXeFYkcZEde7KT",
+   "start": 39.5,
+   "end": 40.5,
+   "tag": "夾翻",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.62,
+    "w": 0.62
+   },
+   "gain_db": 3,
+   "speed": 0.7
+  },
+  {
+   "id": "14rYz9Wwbk-3xCb6Xv2XXeFYkcZEde7KT",
+   "start": 40.6,
+   "end": 43.0,
+   "tag": "拉起",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.6,
+    "w": 0.62
+   },
+   "gain_db": 2,
+   "speed": 0.62
+  },
+  {
+   "id": "1PqW-d0sYKKyhj6E8jMxiu5Uxhz4dHu3m",
+   "start": 33.4,
+   "end": 34.7,
+   "speed": 1.0,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.63,
+    "w": 0.62
+   },
+   "loop": true
+  }
+ ],
+ "copy": {
+  "ig": "天冷的時候，群組裡最安靜的那個人，通常最想吃鍋。\n所以這支先傳給他。\n醬汁滾起來、肉煎到上醬色，夾起來往蛋碗一滾，就是這個顏色。\n第一鍋店員桌邊幫你開，之後換你自己煮；白飯、時蔬、冷飲都自己拿。\n你的飯友裡，誰最常說「隨便」但其實最會吃？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "群組裡說「隨便」的那個人，這鍋先傳給他｜台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}

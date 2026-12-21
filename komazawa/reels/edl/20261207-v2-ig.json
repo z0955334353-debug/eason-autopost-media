@@ -1,0 +1,217 @@
+{
+ "slug": "20261207-v2-ig",
+ "format": "倒帶型",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.64,
+ "caption_y": 0.12,
+ "caption_size": 72,
+ "hook": {
+  "stack": [
+   "傳給那個",
+   "說要早睡的人"
+  ],
+  "sub": "台中北區健行路"
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "captions": [
+  {
+   "start": 2.62,
+   "end": 5.88,
+   "text": "肉貼著糖煎"
+  },
+  {
+   "start": 5.95,
+   "end": 9.77,
+   "text": "醬汁 收進肉裡"
+  },
+  {
+   "start": 9.84,
+   "end": 12.07,
+   "text": "倒回去 肉一片片切"
+  },
+  {
+   "start": 12.14,
+   "end": 13.07,
+   "text": "12月 一起來開鍋"
+  },
+  {
+   "start": 13.14,
+   "end": 14.57,
+   "text": "醬油 最後才淋"
+  },
+  {
+   "start": 14.64,
+   "end": 18.81,
+   "text": "第一鍋 店員桌邊開"
+  },
+  {
+   "start": 18.88,
+   "end": 23.28,
+   "text": "收乾了 醬色上來"
+  },
+  {
+   "start": 26.3,
+   "end": 28.0,
+   "text": "夾起來 沾蛋"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 9.57,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 12.87,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/sparkle.wav",
+   "at": 26.84,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 28.04,
+   "vol": 0.5
+  }
+ ],
+ "clips": [
+  {
+   "id": "1ncUpbXmIwPLQ8BI_tYFE_MfvKD0PzAJj",
+   "start": 8.0,
+   "end": 10.6,
+   "speed": 1.0,
+   "tag": "醬汁肉",
+   "punch": true,
+   "zoom": {
+    "x": 0.55,
+    "y": 0.58,
+    "w": 0.62
+   },
+   "gain_db": 4
+  },
+  {
+   "id": "1ns09iU2ifNjG6uAMQDpxjtKd-Veh7pl4",
+   "start": 91.4,
+   "end": 94.4,
+   "speed": 0.9,
+   "tag": "夾翻",
+   "crop_top": 0.12,
+   "gain_db": 3
+  },
+  {
+   "id": "1jssvs9Xpg4JGR5G3SJil9OYixBFJIbx2",
+   "start": 124.5,
+   "end": 128.0,
+   "speed": 0.9,
+   "tag": "翻肉",
+   "gain_db": 3
+  },
+  {
+   "id": "10oiH-EweJSH6IS3LET7WaZLJvzc1Xn7-",
+   "start": 1.0,
+   "end": 2.3,
+   "speed": 1.0,
+   "tag": "切肉",
+   "zoom": {
+    "x": 0.55,
+    "y": 0.7,
+    "w": 0.6
+   },
+   "gain_db": -4
+  },
+  {
+   "id": "1L4B9qdMXNoMW3hDbY1IZ54MZXa7beFvc",
+   "start": 2.0,
+   "end": 3.0,
+   "speed": 1.0,
+   "tag": "肉盤",
+   "push": true,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.75,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "18h0OAJpLR9pUvbrd9EbxklgB0puMKeh2",
+   "start": 2.4,
+   "end": 3.4,
+   "speed": 1.0,
+   "tag": "聖誕樹",
+   "nofood": true,
+   "gain_db": -4
+  },
+  {
+   "id": "1ownkIFkaj69Zn-kKrA9SzzOODMoKSeYH",
+   "start": 44.0,
+   "end": 45.5,
+   "speed": 1.0,
+   "tag": "淋醬油",
+   "gain_db": 4
+  },
+  {
+   "id": "1WA4sKKvs9-4BRH5Y1wfq2t3cg4nH8AdD",
+   "start": 23.8,
+   "end": 27.4,
+   "speed": 0.85,
+   "tag": "醬汁滾",
+   "crop_top": 0.15,
+   "gain_db": 4
+  },
+  {
+   "id": "1325CwQxWujkk-QaM4R07phVexmJnOeK1",
+   "start": 19.0,
+   "end": 21.2,
+   "speed": 0.9,
+   "tag": "收汁",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.64,
+    "w": 0.6
+   },
+   "gain_db": 3
+  },
+  {
+   "id": "18XG8QN07ZGQRqJyhCTxCNl9h_t3Q_eo_",
+   "start": 52.8,
+   "end": 57.0,
+   "speed": 0.85,
+   "tag": "醬色",
+   "gain_db": 3
+  },
+  {
+   "id": "1SvnBFKyTtg2MCavO_WMqy6Q6VO4mRPLf",
+   "start": 0.3,
+   "end": 4.3,
+   "speed": 0.8,
+   "tag": "沾蛋",
+   "zoom": {
+    "x": 0.4,
+    "y": 0.62,
+    "w": 0.6
+   }
+  }
+ ],
+ "copy": {
+  "ig": "說好今天要早睡的人，通常是第一個問「還有位子嗎」的人。\n冬天晚上的意志力，撐不過一鍋醬汁在冒泡。\n關西風的順序：糖先下鍋、肉貼著糖煎、醬油最後才淋；第一鍋店員桌邊幫你開，之後換你自己煮。\n你身邊那個說要早睡的朋友，叫什麼名字？\n\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "醬汁都滾了，你還在想要不要出門？台中北區健行路，最後入座 00:30 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ },
+ "music": "今晚駒澤屋 副歌",
+ "music_lock": true
+}
