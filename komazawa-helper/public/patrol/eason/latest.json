@@ -1,48 +1,40 @@
 {
- "id": "2026-12-22-下班",
+ "id": "2026-12-22-晚上",
  "date": "2026-12-22",
- "slot": "下班",
+ "slot": "晚上",
  "account": "@eason55058",
  "items": [
   {
-   "username": "salesearnmoney",
-   "url": "https://www.threads.com/@salesearnmoney/post/DhO6HdCGDFc",
-   "summary": "分享自己七年交易總成績、決定從市場畢業休息，定存觀望",
-   "traffic": "1,363",
-   "comments": "93",
-   "comment": "最順的那一年，往往是最該降部位的一年：金額放大了，規則卻沒跟著升級。先把成績收進口袋再休息，本身就是很專業的風控。"
+   "username": "edshouta0914",
+   "url": "https://www.threads.com/@edshouta0914/post/DhM5sK7E6lM",
+   "summary": "外資買超472億、站回月線與下降趨勢線，能否守穩是關鍵",
+   "traffic": 481,
+   "comments": 63,
+   "comment": "突破下降趨勢線後最常見的錯，是追在第一根長紅。比較穩的看法是等回測不破再說，守得住那條線才算有效突破，守不住多半只是假動作。"
   },
   {
-   "username": "epuise6_",
-   "url": "https://www.threads.com/@epuise6_/post/DhNRVy8ki13",
-   "summary": "市場梗：買美股不如買愛馬仕",
-   "traffic": "515",
-   "comments": "32",
-   "comment": "拿不同資產比報酬時，最容易漏掉的是「急用錢能不能照行情變現」。股票的代價是要撐過帳面回撤，差距常來自持有的耐心，不是標的。"
+   "username": "masaathome",
+   "url": "https://www.threads.com/@masaathome/post/DhNRmhCk224",
+   "summary": "技術分析是主力要你看到的東西，為何事後都解釋得通",
+   "traffic": 247,
+   "comments": 8,
+   "comment": "技術分析看起來像事後論，常是因為只畫線、沒寫條件。進場前先寫好「跌破哪裡就認錯」，指標才是事前的紀律。我做指標時發現，這比線怎麼畫更重要。"
   },
   {
-   "username": "karen0820_",
-   "url": "https://www.threads.com/@karen0820_/post/DhMwUZ9ETQA",
-   "summary": "想幫小孩定期定額存股，問該選 ETF 還是單一個股",
-   "traffic": "143",
-   "comments": "37",
-   "comment": "幫小孩存股前，我會先問這筆錢十年內會不會動用。放著不動的錢，分散一點比押單一公司輕鬆，因為你不用被一次財報嚇到想砍掉。"
+   "username": "dob688",
+   "url": "https://www.threads.com/@dob688/post/DhPrXHeErvd",
+   "summary": "台股變當沖大賭場，4萬一碰就殺、套牢的人多",
+   "traffic": 224,
+   "comments": 20,
+   "comment": "高檔一碰就殺，常常是上方套牢盤在解套賣出，不一定是行情變壞。教學生時最常講：先看那一區的成交量，量縮碰頂跟量大碰頂，意義差很多。"
   },
   {
-   "username": "hodo_anita",
-   "url": "https://www.threads.com/@hodo_anita/post/DhNpwx8kggD",
-   "summary": "開始存股三年，累計領息突破七位數",
-   "traffic": "288",
-   "comments": "10",
-   "comment": "領息累積到這個規模，難的不是選標的，是這三年每次下跌都沒中斷。存股真正的門檻，是市場最難看的那幾個月還願意照表操課。"
-  },
-  {
-   "username": "candileung",
-   "url": "https://www.threads.com/@candileung/post/DhNKdSoEsOm",
-   "summary": "存股組合調整成「睡得著」配置，今年左側交易有虧損",
-   "traffic": "108",
-   "comments": "5",
-   "comment": "教學生時最常講的是：部位大小的標準不是預期報酬，而是跌下去時你會不會想動手。左側虧損，常來自第一筆買太重。"
+   "username": "capybara.slowrich",
+   "url": "https://www.threads.com/@capybara.slowrich/post/DhMeHngjgRS",
+   "summary": "投資近20年前10年一場空，靠指數型基金與資產配置達標",
+   "traffic": 204,
+   "comments": 23,
+   "comment": "先決定配置、再決定買什麼，是我看過新手最難做到的順序。多數人反過來，先被新聞帶著跑，最後整份資產只押著一個故事。"
   }
  ]
 }
