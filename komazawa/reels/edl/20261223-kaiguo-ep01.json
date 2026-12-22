@@ -1,0 +1,359 @@
+{
+ "slug": "20261223-kaiguo-ep01",
+ "series": "客人最常問",
+ "ep": 1,
+ "format": "開鍋組",
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.1,
+ "caption_y": 0.24,
+ "caption_size": 62,
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/thud.wav",
+   "at": 0,
+   "vol": 0.7
+  }
+ ],
+ "clips": [
+  {
+   "id": "16qYVZGddarfna_9Eyc6QR3f9Yq7z_qJU",
+   "start": 0.3,
+   "end": 1.9,
+   "speed": 1,
+   "tag": "下肉",
+   "gain_db": 6,
+   "close": true,
+   "punch": true
+  },
+  {
+   "id": "1xdp8vLYxH1-krQpfolZK7tfQFMzUlFhw",
+   "start": 0.5,
+   "end": 2.06,
+   "speed": 1,
+   "tag": "和牛盤",
+   "gain_db": 0
+  },
+  {
+   "id": "1GdwF3Soa4HVprfE2NglSMHEMGHlztxIV",
+   "start": 4.0,
+   "end": 5.56,
+   "speed": 1,
+   "tag": "擺盤",
+   "gain_db": 0
+  },
+  {
+   "id": "1Oou-Sub5aK43ypyMsfQfF78qqNOqXP00",
+   "start": 2.1,
+   "end": 3.18,
+   "speed": 1,
+   "tag": "肉在鍋",
+   "gain_db": 0
+  },
+  {
+   "id": "16qYVZGddarfna_9Eyc6QR3f9Yq7z_qJU",
+   "start": 1.0,
+   "end": 2.08,
+   "speed": 1,
+   "tag": "夾肉",
+   "gain_db": 0
+  },
+  {
+   "id": "1ztpwds7pHSJ_GZh2jvue_BvmqZwitjKf",
+   "start": 2.0,
+   "end": 3.43,
+   "speed": 1,
+   "tag": "撒糖",
+   "gain_db": 0
+  },
+  {
+   "id": "1ztpwds7pHSJ_GZh2jvue_BvmqZwitjKf",
+   "start": 3.4,
+   "end": 4.83,
+   "speed": 1,
+   "tag": "糖化開",
+   "gain_db": 0
+  },
+  {
+   "id": "1ztpwds7pHSJ_GZh2jvue_BvmqZwitjKf",
+   "start": 8.3,
+   "end": 9.5,
+   "speed": 1,
+   "tag": "肉貼糖",
+   "gain_db": 0
+  },
+  {
+   "id": "1Oou-Sub5aK43ypyMsfQfF78qqNOqXP00",
+   "start": 1.9,
+   "end": 3.09,
+   "speed": 1,
+   "tag": "肉貼糖近",
+   "gain_db": 0
+  },
+  {
+   "id": "16qYVZGddarfna_9Eyc6QR3f9Yq7z_qJU",
+   "start": 1.2,
+   "end": 2.67,
+   "speed": 1,
+   "tag": "滋滋",
+   "gain_db": 0
+  },
+  {
+   "id": "1Oou-Sub5aK43ypyMsfQfF78qqNOqXP00",
+   "start": 5.0,
+   "end": 6.47,
+   "speed": 1,
+   "tag": "醬泡",
+   "gain_db": 0
+  },
+  {
+   "id": "1KVNBYKcnn1e102-oSVbXy3xs8e2HRYNl",
+   "start": 3.0,
+   "end": 4.12,
+   "speed": 1,
+   "tag": "淋醬油",
+   "gain_db": 0
+  },
+  {
+   "id": "1bVaFsq2QCRyOtiznZ38wCyn--Cgz5SSU",
+   "start": 5.3,
+   "end": 6.42,
+   "speed": 1,
+   "tag": "淋醬油2",
+   "gain_db": 0
+  },
+  {
+   "id": "1ztpwds7pHSJ_GZh2jvue_BvmqZwitjKf",
+   "start": 10.0,
+   "end": 11.38,
+   "speed": 1,
+   "tag": "醬油淋肉",
+   "gain_db": 0
+  },
+  {
+   "id": "1Oou-Sub5aK43ypyMsfQfF78qqNOqXP00",
+   "start": 6.3,
+   "end": 7.68,
+   "speed": 1,
+   "tag": "醬色肉",
+   "gain_db": 0
+  },
+  {
+   "id": "1Hw7Vf46Zcmn2V3vMiXIw2izLKICVNvMz",
+   "start": 0.7,
+   "end": 1.84,
+   "speed": 1,
+   "tag": "夾起",
+   "gain_db": 0
+  },
+  {
+   "id": "1Hw7Vf46Zcmn2V3vMiXIw2izLKICVNvMz",
+   "start": 3.9,
+   "end": 5.05,
+   "speed": 1,
+   "tag": "沾蛋",
+   "gain_db": 0
+  },
+  {
+   "id": "1xnU5bvrZAH3ttDYtl5nNKOERGVfAMTmM",
+   "start": 6.0,
+   "end": 7.26,
+   "speed": 1,
+   "tag": "擺盤2",
+   "gain_db": 0
+  },
+  {
+   "id": "1xnU5bvrZAH3ttDYtl5nNKOERGVfAMTmM",
+   "start": 10.0,
+   "end": 11.26,
+   "speed": 1,
+   "tag": "擺盤3",
+   "gain_db": 0
+  },
+  {
+   "id": "1rL_KLiJ1P5VqJrZZdX_ePrv3FVtEFaPN",
+   "start": 1.0,
+   "end": 2.14,
+   "speed": 1,
+   "tag": "生肉盤",
+   "gain_db": 0
+  },
+  {
+   "id": "1bVaFsq2QCRyOtiznZ38wCyn--Cgz5SSU",
+   "start": 0.5,
+   "end": 1.65,
+   "speed": 1,
+   "tag": "焦糖泡",
+   "gain_db": 0
+  },
+  {
+   "id": "1Q90MD06irssBUzTD3UzQZcefh1FbwMav",
+   "start": 1.0,
+   "end": 2.14,
+   "speed": 1,
+   "tag": "豆腐蔥",
+   "gain_db": 0
+  },
+  {
+   "id": "1KVNBYKcnn1e102-oSVbXy3xs8e2HRYNl",
+   "start": 0.3,
+   "end": 1.45,
+   "speed": 1,
+   "tag": "焦糖",
+   "gain_db": 0
+  },
+  {
+   "id": "1bVaFsq2QCRyOtiznZ38wCyn--Cgz5SSU",
+   "start": 7.6,
+   "end": 9.4,
+   "speed": 1,
+   "tag": "收尾醬油",
+   "gain_db": 0
+  },
+  {
+   "id": "1KVNBYKcnn1e102-oSVbXy3xs8e2HRYNl",
+   "start": 6.0,
+   "end": 7.6,
+   "speed": 1,
+   "tag": "收尾醬汁",
+   "gain_db": 0
+  }
+ ],
+ "captions": [
+  {
+   "start": 1.6,
+   "end": 6.9,
+   "text": "為什麼糖要先下？",
+   "color": "0xD18F36",
+   "size": 104,
+   "y": 0.09
+  },
+  {
+   "start": 1.6,
+   "end": 6.9,
+   "text": "開鍋組｜客人最常問 EP01",
+   "size": 54,
+   "y": 0.16
+  },
+  {
+   "start": 1.6,
+   "end": 4.66,
+   "text": "很多客人第一次來，都會問我一題"
+  },
+  {
+   "start": 4.72,
+   "end": 6.82,
+   "text": "欸，為什麼糖要先下？"
+  },
+  {
+   "start": 6.88,
+   "end": 9.68,
+   "text": "先撒糖，讓它在鍋裡化開"
+  },
+  {
+   "start": 9.74,
+   "end": 12.08,
+   "text": "肉直接貼著糖煎喔"
+  },
+  {
+   "start": 12.14,
+   "end": 15.02,
+   "text": "聽到滋滋聲，香味就出來了"
+  },
+  {
+   "start": 15.08,
+   "end": 17.25,
+   "text": "醬油，最後才淋上去"
+  },
+  {
+   "start": 17.31,
+   "end": 20.01,
+   "text": "先後一換，就不是關西風了"
+  },
+  {
+   "start": 20.07,
+   "end": 22.3,
+   "text": "煎好夾起來，沾一下蛋"
+  },
+  {
+   "start": 22.36,
+   "end": 24.82,
+   "text": "下一桌的肉，已經在擺盤了"
+  },
+  {
+   "start": 24.88,
+   "end": 27.11,
+   "text": "你還想問什麼？留言給我們"
+  },
+  {
+   "start": 27.17,
+   "end": 29.4,
+   "text": "追蹤我們，下一集回答你"
+  }
+ ],
+ "voiceover": [
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/01.mp3",
+   "at": 1.6,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/02.mp3",
+   "at": 4.72,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/03.mp3",
+   "at": 6.88,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/04.mp3",
+   "at": 9.74,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/05.mp3",
+   "at": 12.14,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/06.mp3",
+   "at": 15.08,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/07.mp3",
+   "at": 17.31,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/08.mp3",
+   "at": 20.07,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/09.mp3",
+   "at": 22.36,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/10.mp3",
+   "at": 24.88,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261223-kaiguo-ep01/11.mp3",
+   "at": 27.17,
+   "vol": 1.0
+  }
+ ]
+}

@@ -934,8 +934,8 @@ def main(edl_path):
         for k, x in enumerate(vo):
             inputs += ["-i", str(repo / x["file"])]
             ms = int(float(x["at"]) * 1000)
-            mix.append(f"[{base_idx + len(sfx) + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={float(x.get('vol', 1.0))},adelay={ms}|{ms}[v{k}]")
-            names.append(f"[v{k}]")
+            mix.append(f"[{base_idx + len(sfx) + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={float(x.get('vol', 1.0))},adelay={ms}|{ms}[vo{k}]")
+            names.append(f"[vo{k}]")
         if music:  # 12/03 自動配樂：循環到片長、壓在現場聲底下、最後 1.5 秒淡出
             inputs += ["-stream_loop", "-1", "-i", str(repo / music["file"])]
             mi = base_idx + len(sfx) + len(vo)
