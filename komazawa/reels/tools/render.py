@@ -914,22 +914,32 @@ def main(edl_path):
     # 音效：[{"file": "komazawa/reels/sfx/pop.wav", "at": 4.8, "vol": 0.5}]，疊在現場聲音上
     sfx = [x for x in e.get("sfx", []) if (repo / x["file"]).exists() and float(x["at"]) < total]
     music = pick_music(e)
+    # 12/22 老闆同意：小編旁白（Fish Audio 台灣女聲）。剪輯單 "voiceover": [{"file": "komazawa/reels/vo/<slug>/01.mp3", "at": 1.5, "vol": 1.0}]
+    # 有旁白時配樂自動壓低（"vo_music_duck" 預設 0.45 倍）、現場聲再小一點，讓口白清楚
+    vo = [x for x in e.get("voiceover", []) if (repo / x["file"]).exists() and float(x["at"]) < total]
+    if e.get("voiceover") and len(vo) != len(e["voiceover"]):
+        print(f"⚠️ 旁白 {len(e['voiceover'])} 段只找到 {len(vo)} 段檔案")
     alabel = "0:a"
-    if sfx or music:
+    if sfx or music or vo:
         base_idx = len(inputs) // 2
         live_lufs = e.get("live_lufs")
         live_chain = f"loudnorm=I={float(live_lufs)}:TP=-3:LRA=11," if live_lufs is not None else ""
-        mix = [f"[0:a]{live_chain}volume={float(e.get('live_vol', 1.0))}[live]"]
+        mix = [f"[0:a]{live_chain}volume={float(e.get('live_vol', 1.0)) * (0.6 if vo else 1.0)}[live]"]
         names = ["[live]"]
         for k, x in enumerate(sfx):
             inputs += ["-i", str(repo / x["file"])]
             ms = int(float(x["at"]) * 1000)
             mix.append(f"[{base_idx + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={float(x.get('vol', 0.6))},adelay={ms}|{ms}[s{k}]")
             names.append(f"[s{k}]")
+        for k, x in enumerate(vo):
+            inputs += ["-i", str(repo / x["file"])]
+            ms = int(float(x["at"]) * 1000)
+            mix.append(f"[{base_idx + len(sfx) + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={float(x.get('vol', 1.0))},adelay={ms}|{ms}[v{k}]")
+            names.append(f"[v{k}]")
         if music:  # 12/03 自動配樂：循環到片長、壓在現場聲底下、最後 1.5 秒淡出
             inputs += ["-stream_loop", "-1", "-i", str(repo / music["file"])]
-            mi = base_idx + len(sfx)
-            mv = float(e.get("music_vol", MUSIC_VOL))
+            mi = base_idx + len(sfx) + len(vo)
+            mv = float(e.get("music_vol", MUSIC_VOL)) * (float(e.get("vo_music_duck", 0.45)) if vo else 1.0)
             mix.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
                        f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, min(total, float(music.get('seconds') or total)) - 1.5):.2f}:d=1.5,{music_dyn(e, mv, total, music)}[mus]")
             names.append("[mus]")
@@ -942,7 +952,7 @@ def main(edl_path):
         cmd += ["-filter_complex", ";".join(filters), "-map", f"[{last}]" if last != "0:v" else "0:v"]
     else:
         cmd += ["-map", "0:v"]
-    cmd += ["-map", alabel, *([] if sfx else ["-af", f"loudnorm=I={float(e.get('live_lufs', -14))}:TP=-1.5:LRA=11"]), "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+    cmd += ["-map", alabel, *([] if (sfx or music or vo) else ["-af", f"loudnorm=I={float(e.get('live_lufs', -14))}:TP=-1.5:LRA=11"]), "-c:v", "libx264", "-preset", "medium", "-crf", "17",
             "-pix_fmt", "yuv420p", *COLOR, "-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)]
     run(cmd)
