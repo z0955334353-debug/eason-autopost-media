@@ -1,24 +1,48 @@
 {
- "id": "2026-12-23-盤中",
+ "id": "2026-12-23-下班",
  "date": "2026-12-23",
- "slot": "盤中",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "bcycomedy",
-   "url": "https://www.threads.com/@bcycomedy/post/Dg_5Lgvkrlw",
-   "summary": "許願台股 12/31 前回五萬點，救救我的庫存",
-   "traffic": 2705,
-   "comments": 103,
-   "comment": "被套牢的人最容易犯的錯，是把「回到我的成本價」當成唯一的出場計畫。先問這檔現在還值不值得留，再決定要不要等，兩件事不要混在一起。"
+   "username": "lisa.shiu.90",
+   "url": "https://www.threads.com/@lisa.shiu.90/post/DhSDo0NmKqG",
+   "summary": "今天大跌、法人買超卻照跌，發文者嗆「跌個什麼毛」",
+   "traffic": 3193,
+   "comments": 151,
+   "comment": "大跌天最容易看錯的，是拿單一天的買賣超當答案。法人買得多，只代表有人在接，不代表賣壓消失，當天的量價結構比數字誠實。"
   },
   {
-   "username": "modsgin",
-   "url": "https://www.threads.com/@modsgin/post/DhA83S3E-H5",
-   "summary": "天赦日補財庫，許願台股農曆年前回五萬點",
-   "traffic": 2476,
-   "comments": 275,
-   "comment": "許願之外，我教學生把願望換成一條規則：跌到哪裡先減碼、減多少，在下單前就寫下來。有規則的人，行情給什麼都接得住。"
+   "username": "singsangsung.life",
+   "url": "https://www.threads.com/@singsangsung.life/post/DhP9jS4kjyz",
+   "summary": "被個股傷到，宣布以後加碼只買0050",
+   "traffic": 1460,
+   "comments": 76,
+   "comment": "被股票傷過就想換個方式很常見，但風險不會因為換了選擇就消失，決定睡不睡得著的是部位大小。抓在就算腰斬也不影響生活的金額，才叫真的安全。"
+  },
+  {
+   "username": "stock_glee",
+   "url": "https://www.threads.com/@stock_glee/post/DhSDA5QEuGd",
+   "summary": "今天加權跌近1400點，法人買超但沒人接手",
+   "traffic": 458,
+   "comments": 35,
+   "comment": "我做指標時發現，跌得比國外市場還重的日子，賣壓多半來自自己人。這種時候先看量有沒有放大、收盤守不守得住當天低點，比猜底有用。"
+  },
+  {
+   "username": "elephant_gogo",
+   "url": "https://www.threads.com/@elephant_gogo/post/DhSAIVSm3Ib",
+   "summary": "新手一打開看到大跌嚇到：又發生什麼事了",
+   "traffic": 338,
+   "comments": 57,
+   "comment": "打開看到一片綠，第一反應通常是想立刻做點什麼，但這時候最貴的就是衝動。先問自己：這個部位會不會讓我睡不著？不會就先不動，會就是部位太大。"
+  },
+  {
+   "username": "seanmindset",
+   "url": "https://www.threads.com/@seanmindset/post/DhPeYr1GAW5",
+   "summary": "問：大家都說交易心態重要，為什麼教的人都只教技術",
+   "traffic": 38,
+   "comments": 65,
+   "comment": "教學生時最常講的是：心態不用修，先把它寫成規則。單筆最多賠多少、連賠幾次就停手，進場前寫下來。技術好教是因為能量化，心態一樣可以。"
   }
  ]
 }
