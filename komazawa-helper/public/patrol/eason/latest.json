@@ -1,48 +1,40 @@
 {
- "id": "2026-12-23-下班",
+ "id": "2026-12-23-晚上",
  "date": "2026-12-23",
- "slot": "下班",
+ "slot": "晚上",
  "account": "@eason55058",
  "items": [
   {
-   "username": "lisa.shiu.90",
-   "url": "https://www.threads.com/@lisa.shiu.90/post/DhSDo0NmKqG",
-   "summary": "今天大跌、法人買超卻照跌，發文者嗆「跌個什麼毛」",
-   "traffic": 3193,
-   "comments": 151,
-   "comment": "大跌天最容易看錯的，是拿單一天的買賣超當答案。法人買得多，只代表有人在接，不代表賣壓消失，當天的量價結構比數字誠實。"
+   "username": "habota168",
+   "url": "https://www.threads.com/@habota168/post/DhP78wnEY3W",
+   "summary": "美股：發文者問「美股 100 萬放 10 年戰」，大家在討論長期持有",
+   "traffic": 435,
+   "comments": 29,
+   "comment": "100 萬放 10 年，難的不是選標的，是中途那次跌三成的時候還抱不抱得住。那斯達克 2022 年全年就跌了三成多，十年的結果是靠撐過這種年份換來的。"
   },
   {
-   "username": "singsangsung.life",
-   "url": "https://www.threads.com/@singsangsung.life/post/DhP9jS4kjyz",
-   "summary": "被個股傷到，宣布以後加碼只買0050",
-   "traffic": 1460,
-   "comments": 76,
-   "comment": "被股票傷過就想換個方式很常見，但風險不會因為換了選擇就消失，決定睡不睡得著的是部位大小。抓在就算腰斬也不影響生活的金額，才叫真的安全。"
+   "username": "jj.investnote",
+   "url": "https://www.threads.com/@jj.investnote/post/DhRxZvdGGcN",
+   "summary": "技術分析：反彈後若跌破所有均線，老師說代表反彈結束",
+   "traffic": 281,
+   "comments": 81,
+   "comment": "跌破均線更像是在說「原本的假設失效了」，而不是宣告反彈結束。均線真正的用途，是讓你知道什麼時候該認錯，不是當預言家。"
   },
   {
-   "username": "stock_glee",
-   "url": "https://www.threads.com/@stock_glee/post/DhSDA5QEuGd",
-   "summary": "今天加權跌近1400點，法人買超但沒人接手",
-   "traffic": 458,
-   "comments": 35,
-   "comment": "我做指標時發現，跌得比國外市場還重的日子，賣壓多半來自自己人。這種時候先看量有沒有放大、收盤守不守得住當天低點，比猜底有用。"
+   "username": "csccqd123456",
+   "url": "https://www.threads.com/@csccqd123456/post/DhRn0daAGvj",
+   "summary": "台股：發文者說把正二跟主動式 ETF 當存股的人都是勇者",
+   "traffic": 180,
+   "comments": 83,
+   "comment": "正二當存股最大的坑是每日重設：行情上下震盪時，就算最後回到原點，淨值也會被磨掉一截。長抱之前，先問自己受不受得了跌一半。"
   },
   {
-   "username": "elephant_gogo",
-   "url": "https://www.threads.com/@elephant_gogo/post/DhSAIVSm3Ib",
-   "summary": "新手一打開看到大跌嚇到：又發生什麼事了",
-   "traffic": 338,
-   "comments": 57,
-   "comment": "打開看到一片綠，第一反應通常是想立刻做點什麼，但這時候最貴的就是衝動。先問自己：這個部位會不會讓我睡不著？不會就先不動，會就是部位太大。"
-  },
-  {
-   "username": "seanmindset",
-   "url": "https://www.threads.com/@seanmindset/post/DhPeYr1GAW5",
-   "summary": "問：大家都說交易心態重要，為什麼教的人都只教技術",
-   "traffic": 38,
-   "comments": 65,
-   "comment": "教學生時最常講的是：心態不用修，先把它寫成規則。單筆最多賠多少、連賠幾次就停手，進場前寫下來。技術好教是因為能量化，心態一樣可以。"
+   "username": "beyo12334",
+   "url": "https://www.threads.com/@beyo12334/post/DhPoagtIzvD",
+   "summary": "台股：存股族自嘲為了買 0056 婉拒朋友聚餐，問大家受不了存股族什麼行為",
+   "traffic": 166,
+   "comments": 20,
+   "comment": "存股族被朋友放生是日常，但更該怕的是急用錢：沒有三個月生活費墊底，大跌時就被逼著賣，再會抱也抱不住。先把預備金放好，再把錢放進去。"
   }
  ]
 }
