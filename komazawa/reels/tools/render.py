@@ -915,7 +915,7 @@ def main(edl_path):
     sfx = [x for x in e.get("sfx", []) if (repo / x["file"]).exists() and float(x["at"]) < total]
     music = pick_music(e)
     # 12/22 老闆同意：小編旁白（Fish Audio 台灣女聲）。剪輯單 "voiceover": [{"file": "komazawa/reels/vo/<slug>/01.mp3", "at": 1.5, "vol": 1.0}]
-    # 有旁白時配樂自動壓低（"vo_music_duck" 預設 0.45 倍）、現場聲再小一點，讓口白清楚
+    # 有旁白時配樂自動壓低（"vo_music_duck" 預設 0.25 倍；12/22 老闆嫌 0.45 倍太吵）、現場聲再小一點，讓口白清楚
     vo = [x for x in e.get("voiceover", []) if (repo / x["file"]).exists() and float(x["at"]) < total]
     if e.get("voiceover") and len(vo) != len(e["voiceover"]):
         print(f"⚠️ 旁白 {len(e['voiceover'])} 段只找到 {len(vo)} 段檔案")
@@ -939,7 +939,7 @@ def main(edl_path):
         if music:  # 12/03 自動配樂：循環到片長、壓在現場聲底下、最後 1.5 秒淡出
             inputs += ["-stream_loop", "-1", "-i", str(repo / music["file"])]
             mi = base_idx + len(sfx) + len(vo)
-            mv = float(e.get("music_vol", MUSIC_VOL)) * (float(e.get("vo_music_duck", 0.45)) if vo else 1.0)
+            mv = float(e.get("music_vol", MUSIC_VOL)) * (float(e.get("vo_music_duck", 0.25)) if vo else 1.0)
             mix.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
                        f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, min(total, float(music.get('seconds') or total)) - 1.5):.2f}:d=1.5,{music_dyn(e, mv, total, music)}[mus]")
             names.append("[mus]")
@@ -954,7 +954,7 @@ def main(edl_path):
         cmd += ["-map", "0:v"]
     cmd += ["-map", alabel, *([] if (sfx or music or vo) else ["-af", f"loudnorm=I={float(e.get('live_lufs', -14))}:TP=-1.5:LRA=11"]), "-c:v", "libx264", "-preset", "medium", "-crf", "17",
             "-pix_fmt", "yuv420p", *COLOR, "-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1",
-            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)]
+            "-c:a", "aac", "-aac_coder", "fast", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(final)]  # 12/23：預設的 twoloop 壓縮偶爾會冒出 0.01 秒爆音（EP01 v5 第 5.4 秒 0.99），改 fast＋256k 就沒有
     run(cmd)
     run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(final), "-frames:v", "1", "-q:v", "3", str(out_dir / f"{e['slug']}.jpg")])
     # IG 主頁格子預覽（中間 3:4），檢查標題有沒有完整出現在格子裡
