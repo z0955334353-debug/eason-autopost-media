@@ -5,7 +5,7 @@
         並記錄長度、解析度、是否有聲音（inbox/<日期>/<檔名>.json）
 - 照片：縮到長邊 1600px 存到 inbox/<日期>/photos/
 - 已處理過的檔案記在 manifest.json，不重複處理
-- 影片另外轉成 1080p 輕量備份存到 raw/<檔案ID>.mp4（店員常把雲端舊片刪掉；render.py 先用備份、沒有才去雲端抓）。
+- 影片另外轉成 1440p 備份存到 raw/<檔案ID>.v2.mp4（店員常把雲端舊片刪掉；render.py 先用雲端 4K 原檔，刪了才用備份）。
   舊素材還沒備份的，每次順手補備份最多 BACKFILL 支；雲端已刪的記成 raw_gone，不再重試。
 """
 import html
@@ -60,18 +60,21 @@ def download(fid, dest):
 
 
 def backup(src, fid):
-    """轉成短邊 1080、H.264 輕量版；iPhone HDR 先轉一般色彩（標成 bt709，render 就不會再轉一次）。"""
+    """雲端原檔被刪時的備用檔。iPhone HDR 先轉一般色彩（標成 bt709，render 就不會再轉一次）。
+    12/23 老闆嫌影片畫質不好：原本縮到 1080p、crf 23 veryfast，剪片 zoom 後會糊 → 改短邊 1440、30 格、H.265，
+    同一支比舊備份清楚，檔案還小一點（6.7 → 6.1 MB）。正常情況 render.py 會直接用雲端 4K 原檔。"""
     RAW.mkdir(exist_ok=True)
     dest = RAW / f"{fid}.v2.mp4"  # 12/13：v2＝HDR 有正確轉色的新版備份
     trc = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=color_transfer",
                           "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().strip(",")  # 12/13：iPhone 檔結尾多逗號，以前認不出 HDR
-    scale = "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'"
-    tail = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-colorspace", "bt709",
-            "-color_primaries", "bt709", "-color_trc", "bt709", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dest)]
+    scale = "scale='if(gt(iw,ih),-2,min(1440,iw))':'if(gt(iw,ih),min(1440,ih),-2)':flags=lanczos,fps=30"
+    tail = ["-c:v", "libx265", "-preset", "fast", "-crf", "23", "-tag:v", "hvc1", "-x265-params", "log-level=error",
+            "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+            "-map_metadata", "-1", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(dest)]  # 不帶拍攝地點等資訊（repo 公開）
     base = ["ffmpeg", "-v", "error", "-y", "-i", str(src), "-map", "0:v:0", "-map", "0:a:0?"]
     ok = False
     if trc in ("arib-std-b67", "smpte2084"):
-        ok = subprocess.run(base + ["-vf", f"{TONEMAP},{scale}"] + tail).returncode == 0
+        ok = subprocess.run(base + ["-vf", f"{scale},{TONEMAP}"] + tail).returncode == 0  # 先縮小再轉色，快很多
     if not ok:
         subprocess.run(base + ["-vf", scale] + tail, check=True)
     print(f"  備份 {dest.name}：{dest.stat().st_size / 1e6:.1f} MB")

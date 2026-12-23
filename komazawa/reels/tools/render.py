@@ -62,6 +62,7 @@ hook 可改寫 "stack": ["台中北區", "半夜十二點", "還能開這一鍋"
   命中就直接停止、不出片；推 LINE 前請把文案也放進剪輯單讓程式檢查。
 """
 import json
+import os
 import re
 from datetime import datetime, timedelta, timezone
 import subprocess
@@ -91,24 +92,31 @@ def run(cmd, check=True):
 
 
 def fetch(fid, tmp):
-    """先用 repo 裡的備份（raw/<ID>.mp4），沒有才去雲端抓；雲端被刪就清楚說明。"""
-    # 12/13：舊備份（<id>.mp4）因 HDR 沒認出來從沒轉色（灰、暗、肉偏紫）→ 只信新版備份 <id>.v2.mp4；沒有就抓雲端原片自己轉；雲端也沒了才用舊備份
-    raw2 = ROOT / "raw" / f"{fid}.v2.mp4"
-    if raw2.exists():
-        return raw2
-    old_raw = ROOT / "raw" / f"{fid}.mp4"
-    src = tmp / f"src_{fid}"
+    """12/23 老闆：影片畫質不好 → 優先用雲端的 4K 原檔。備份是縮成 1080p 又壓過的，zoom 之後會糊；雲端刪了才用備份。
+    原檔放在 KZ_ORIG（預設 /tmp/kz_orig），同一支不重抓。"""
+    orig = Path(os.environ.get("KZ_ORIG", "/tmp/kz_orig"))
+    orig.mkdir(parents=True, exist_ok=True)
+    src = orig / fid
     if not src.exists():
-        run(["curl", "-sSL", "-A", "Mozilla/5.0", "-o", str(src),
+        part = orig / f"{fid}.part"
+        run(["curl", "-sSL", "--retry", "2", "-m", "900", "-A", "Mozilla/5.0", "-o", str(part),
              f"https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t"], check=False)
-        kind = subprocess.run(["file", "-b", "--mime-type", str(src)], capture_output=True, text=True).stdout.strip() if src.exists() else ""
-        if not kind.startswith("video/"):
-            src.unlink(missing_ok=True)
-            if old_raw.exists():
-                print(f"⚠️ {fid} 雲端原片已刪，只能用舊備份（顏色可能偏灰）")
-                return old_raw
-            sys.exit(f"素材 {fid} 沒有備份，雲端也抓不到（可能已被刪除）→ 這支剪輯單請換片段")
-    return src
+        kind = subprocess.run(["file", "-b", "--mime-type", str(part)], capture_output=True, text=True).stdout.strip() if part.exists() else ""
+        if kind.startswith("video/"):
+            part.rename(src)
+        else:
+            part.unlink(missing_ok=True)
+    if src.exists():
+        return src
+    # 12/13：舊備份（<id>.mp4）因 HDR 沒認出來從沒轉色（灰、暗、肉偏紫）→ 先用新版備份 <id>.v2.mp4，再沒有才用舊備份
+    raw2, old_raw = ROOT / "raw" / f"{fid}.v2.mp4", ROOT / "raw" / f"{fid}.mp4"
+    if raw2.exists():
+        print(f"⚠️ {fid} 雲端原檔抓不到，改用備份（畫質較差）：這一刀不要 zoom，或換一支還有原檔的")
+        return raw2
+    if old_raw.exists():
+        print(f"⚠️ {fid} 雲端原檔已刪，只能用舊備份（顏色可能偏灰、畫質差）")
+        return old_raw
+    sys.exit(f"素材 {fid} 沒有備份，雲端也抓不到（可能已被刪除）→ 這支剪輯單請換片段")
 
 
 def probe(src, entries):
@@ -836,7 +844,7 @@ def main(edl_path):
             if c.get("gain_db") is not None:  # 單刀現場聲加減（B 套：鍋裡大聲、備料小聲）
                 af += f",volume={float(c['gain_db'])}dB"
             amap = ["-map", "0:v:0", "-map", "0:a:0", "-af", af]
-        tail = [*amap, "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", *COLOR,
+        tail = [*amap, "-c:v", "libx264", "-preset", "fast", "-crf", "10", "-pix_fmt", "yuv420p", *COLOR,  # 12/23：中間檔 16→10，少一次畫質損失
                 "-c:a", "aac", "-ar", "48000", "-ac", "2", "-shortest", str(out)]
         if c.get("punch"):  # 開場快速放大回彈：前 0.35 秒從 1.15 倍縮回 1 倍
             base = (f"{trim(c)}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,setpts=PTS/{speed},fps=30,"
@@ -850,7 +858,7 @@ def main(edl_path):
             base = f"{base},{GRADE}"
         ok = False
         if hdr:  # iPhone 的 HDR（HLG）影片要轉成一般色彩，不然上傳後會變灰變淡
-            ok = run(cmd + ["-vf", f"{TONEMAP},{base}"] + tail, check=False).returncode == 0
+            ok = run(cmd + ["-vf", f"{base},{TONEMAP}"] + tail, check=False).returncode == 0  # 12/23：先裁切縮小再轉色，4K 原檔才跑得快
         if not ok:
             run(cmd + ["-vf", base] + tail)
         parts.append(out)
@@ -952,7 +960,9 @@ def main(edl_path):
         cmd += ["-filter_complex", ";".join(filters), "-map", f"[{last}]" if last != "0:v" else "0:v"]
     else:
         cmd += ["-map", "0:v"]
+    cap = min(22.0, 88 * 8 / max(total, 1))  # IG 建議上限 25 Mbps；檔案也要小於 GitHub 的 100 MB
     cmd += ["-map", alabel, *([] if (sfx or music or vo) else ["-af", f"loudnorm=I={float(e.get('live_lufs', -14))}:TP=-1.5:LRA=11"]), "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+            "-maxrate", f"{cap:.1f}M", "-bufsize", f"{cap * 2:.1f}M",
             "-pix_fmt", "yuv420p", *COLOR, "-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1",
             "-c:a", "aac", "-aac_coder", "fast", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(final)]  # 12/23：預設的 twoloop 壓縮偶爾會冒出 0.01 秒爆音（EP01 v5 第 5.4 秒 0.99），改 fast＋256k 就沒有
     run(cmd)
