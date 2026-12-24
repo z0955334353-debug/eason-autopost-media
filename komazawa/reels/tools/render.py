@@ -932,7 +932,7 @@ def main(edl_path):
         base_idx = len(inputs) // 2
         live_lufs = e.get("live_lufs")
         live_chain = f"loudnorm=I={float(live_lufs)}:TP=-3:LRA=11," if live_lufs is not None else ""
-        mix = [f"[0:a]{live_chain}volume={float(e.get('live_vol', 1.0)) * (0.6 if vo else 1.0)}[live]"]
+        mix = [f"[0:a]aresample=async=1:min_hard_comp=0.01:first_pts=0,{live_chain}volume={float(e.get('live_vol', 1.0)) * (0.6 if vo else 1.0)}[live]"]
         names = ["[live]"]
         for k, x in enumerate(sfx):
             inputs += ["-i", str(repo / x["file"])]
@@ -952,7 +952,7 @@ def main(edl_path):
                        f"afade=t=in:d={0.05 if music.get('vocal') else 0.4},afade=t=out:st={max(0, min(total, float(music.get('seconds') or total)) - 1.5):.2f}:d=1.5,{music_dyn(e, mv, total, music)}[mus]")
             names.append("[mus]")
         mix.append("".join(names) + f"amix=inputs={len(names)}:duration=first:normalize=0,"
-                   + "loudnorm=I=-13:TP=-2.5:LRA=11,alimiter=limit=0.75:level=false[amx]")  # 12/06（單次 loudnorm 實測會少約 1.5 dB，設 -13 成片約 -14.5）：有 live_lufs 時以前只過 alimiter → 成片只有 -22～-25 LUFS（太小聲），一律拉到 IG／抖音的 -14
+                   + "loudnorm=I=-13:TP=-2.5:LRA=11,alimiter=limit=0.75:level=false,aresample=48000,asetpts=N/SR/TB[amx]")  # 12/06（單次 loudnorm 實測會少約 1.5 dB，設 -13 成片約 -14.5）：有 live_lufs 時以前只過 alimiter → 成片只有 -22～-25 LUFS（太小聲），一律拉到 IG／抖音的 -14
         filters += mix
         alabel = "[amx]"
     cmd = ["ffmpeg", "-v", "error", "-y", *inputs]
@@ -966,6 +966,10 @@ def main(edl_path):
             "-pix_fmt", "yuv420p", *COLOR, "-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1",
             "-c:a", "aac", "-aac_coder", "fast", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(final)]  # 12/23：預設的 twoloop 壓縮偶爾會冒出 0.01 秒爆音（EP01 v5 第 5.4 秒 0.99），改 fast＋256k 就沒有
     run(cmd)
+    # 12/24：各刀聲音比畫面長一點點，接起來時間碼會重疊（開鍋師的手 EP01 第一版多出 0.8 秒聲音、結尾會卡）→ 上面用 aresample／asetpts 對齊，這裡再驗一次
+    dv, da = (float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", k, "-count_packets", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(final)], capture_output=True, text=True).stdout.strip().strip(",") or 0) * u for k, u in (("v:0", 1 / 30), ("a:0", 1024 / 48000)))
+    if abs(dv - da) > 0.15:
+        print(f"⚠️ 聲音 {da:.2f} 秒、畫面 {dv:.2f} 秒，差太多：結尾會卡住或聲音對不上，不要發")
     run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(final), "-frames:v", "1", "-q:v", "3", str(out_dir / f"{e['slug']}.jpg")])
     # IG 主頁格子預覽（中間 3:4），檢查標題有沒有完整出現在格子裡
     run(["ffmpeg", "-v", "error", "-y", "-i", str(out_dir / f"{e['slug']}.jpg"), "-vf", "crop=1080:1440:0:240", "-q:v", "3",

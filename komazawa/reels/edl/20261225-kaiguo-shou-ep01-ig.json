@@ -1,0 +1,500 @@
+{
+ "slug": "20261225-kaiguo-shou-ep01-ig",
+ "series": "開鍋師的手",
+ "ep": 1,
+ "format": "開鍋組",
+ "clips": [
+  {
+   "id": "19lO5JYE5zQGPIOGZ4LwI_qxvEhM2FVsn",
+   "start": 1.2,
+   "end": 2.7333,
+   "speed": 1,
+   "tag": "和牛一片疊上",
+   "close": true,
+   "punch": true,
+   "gain_db": 6,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.52,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1fmRFHeyy3ohshmb7hxtWPoSIehysGquH",
+   "start": 7.2,
+   "end": 8.4333,
+   "speed": 1,
+   "tag": "撒糖"
+  },
+  {
+   "id": "1koVU7S3qwmEU91G3R5P-dTk4NFLlPTKF",
+   "start": 0.42,
+   "end": 1.4533,
+   "speed": 1,
+   "tag": "擺和牛的手"
+  },
+  {
+   "id": "10I-GWWWcfGJ1j29BzRZpHQPkOtbovvy8",
+   "start": 0.15,
+   "end": 1.1833,
+   "speed": 1,
+   "tag": "熟肉起鍋",
+   "zoom": {
+    "x": 0.45,
+    "y": 0.66,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1AJCWzAydi4_NOCfbUwLZQxtb1FL-Yrw9",
+   "start": 1.0,
+   "end": 1.7,
+   "speed": 1,
+   "tag": "沒開燈的店",
+   "nofood": true,
+   "zoom": {
+    "x": 0.62,
+    "y": 0.68,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "1AJCWzAydi4_NOCfbUwLZQxtb1FL-Yrw9",
+   "start": 5.45,
+   "end": 7.1167,
+   "speed": 1,
+   "tag": "開燈",
+   "nofood": true
+  },
+  {
+   "id": "1UdlFyz69Ha81e-2vB_GTwOoscOBcZB9n",
+   "start": 1.2,
+   "end": 2.2,
+   "speed": 1,
+   "tag": "切蔥"
+  },
+  {
+   "id": "1UdlFyz69Ha81e-2vB_GTwOoscOBcZB9n",
+   "start": 3.9,
+   "end": 4.9333,
+   "speed": 1,
+   "tag": "切蔥近拍",
+   "zoom": {
+    "x": 0.4,
+    "y": 0.52,
+    "w": 0.7
+   }
+  },
+  {
+   "id": "1UdlFyz69Ha81e-2vB_GTwOoscOBcZB9n",
+   "start": 5.2,
+   "end": 6.1667,
+   "speed": 1,
+   "tag": "排隊的蔥",
+   "zoom": {
+    "x": 0.74,
+    "y": 0.28,
+    "w": 0.52
+   }
+  },
+  {
+   "id": "1UdlFyz69Ha81e-2vB_GTwOoscOBcZB9n",
+   "start": 8.0,
+   "end": 8.9333,
+   "speed": 1,
+   "tag": "切蔥收刀"
+  },
+  {
+   "id": "19lO5JYE5zQGPIOGZ4LwI_qxvEhM2FVsn",
+   "start": 3.6,
+   "end": 4.2667,
+   "speed": 1,
+   "tag": "和牛第一片",
+   "zoom": {
+    "x": 0.6,
+    "y": 0.4,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "19lO5JYE5zQGPIOGZ4LwI_qxvEhM2FVsn",
+   "start": 5.0,
+   "end": 5.7,
+   "speed": 1,
+   "tag": "和牛第二片"
+  },
+  {
+   "id": "19lO5JYE5zQGPIOGZ4LwI_qxvEhM2FVsn",
+   "start": 6.25,
+   "end": 7.0167,
+   "speed": 1,
+   "tag": "和牛第三片",
+   "zoom": {
+    "x": 0.42,
+    "y": 0.5,
+    "w": 0.78
+   }
+  },
+  {
+   "id": "1koVU7S3qwmEU91G3R5P-dTk4NFLlPTKF",
+   "start": 2.95,
+   "end": 3.75,
+   "speed": 1,
+   "tag": "最後一片"
+  },
+  {
+   "id": "1koVU7S3qwmEU91G3R5P-dTk4NFLlPTKF",
+   "start": 4.3,
+   "end": 5.1667,
+   "speed": 1,
+   "tag": "端走"
+  },
+  {
+   "id": "1R-E9lA5Qu99WzOxsJnl1_PXRBnjqboT9",
+   "start": 1.75,
+   "end": 2.6167,
+   "speed": 1,
+   "tag": "放鍋",
+   "nofood": true
+  },
+  {
+   "id": "1R-E9lA5Qu99WzOxsJnl1_PXRBnjqboT9",
+   "start": 4.85,
+   "end": 5.5167,
+   "speed": 1,
+   "tag": "按開火",
+   "nofood": true,
+   "zoom": {
+    "x": 0.55,
+    "y": 0.66,
+    "w": 0.62
+   }
+  },
+  {
+   "id": "11z1utkwez5roIhDC6yDDO7xEthm0ISJ3",
+   "start": 1.1,
+   "end": 2.1,
+   "speed": 1,
+   "tag": "俯拍撒糖"
+  },
+  {
+   "id": "1fmRFHeyy3ohshmb7hxtWPoSIehysGquH",
+   "start": 9.9,
+   "end": 10.8667,
+   "speed": 1,
+   "tag": "側拍撒糖"
+  },
+  {
+   "id": "11z1utkwez5roIhDC6yDDO7xEthm0ISJ3",
+   "start": 3.0,
+   "end": 4.2333,
+   "speed": 1,
+   "tag": "糖撒勻",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.52,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "11z1utkwez5roIhDC6yDDO7xEthm0ISJ3",
+   "start": 6.3,
+   "end": 7.6,
+   "speed": 1,
+   "tag": "糖起煙",
+   "zoom": {
+    "x": 0.52,
+    "y": 0.52,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1itSCAwie_mfHfG4Dv49H9m-3C9OgvCoz",
+   "start": 9.85,
+   "end": 11.05,
+   "speed": 1,
+   "tag": "肉下鍋",
+   "gain_db": 5
+  },
+  {
+   "id": "1itSCAwie_mfHfG4Dv49H9m-3C9OgvCoz",
+   "start": 11.05,
+   "end": 12.3833,
+   "speed": 1,
+   "tag": "肉冒煙",
+   "gain_db": 5,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.68,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "10I-GWWWcfGJ1j29BzRZpHQPkOtbovvy8",
+   "start": 1.025,
+   "end": 2.0083,
+   "speed": 0.5,
+   "tag": "熟肉上盤",
+   "zoom": {
+    "x": 0.52,
+    "y": 0.62,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1UdlFyz69Ha81e-2vB_GTwOoscOBcZB9n",
+   "start": 9.2,
+   "end": 9.7,
+   "speed": 1,
+   "tag": "快切"
+  },
+  {
+   "id": "19lO5JYE5zQGPIOGZ4LwI_qxvEhM2FVsn",
+   "start": 7.62,
+   "end": 8.1533,
+   "speed": 1,
+   "tag": "快疊"
+  },
+  {
+   "id": "1fmRFHeyy3ohshmb7hxtWPoSIehysGquH",
+   "start": 11.85,
+   "end": 12.45,
+   "speed": 1,
+   "tag": "快撒"
+  },
+  {
+   "id": "1koVU7S3qwmEU91G3R5P-dTk4NFLlPTKF",
+   "start": 1.4,
+   "end": 2.9667,
+   "speed": 1,
+   "tag": "和牛滿盤",
+   "push": true
+  },
+  {
+   "id": "1AJCWzAydi4_NOCfbUwLZQxtb1FL-Yrw9",
+   "start": 12.6,
+   "end": 14.3,
+   "speed": 1,
+   "tag": "亮燈的店",
+   "nofood": true
+  },
+  {
+   "id": "19lO5JYE5zQGPIOGZ4LwI_qxvEhM2FVsn",
+   "start": 0.0,
+   "end": 1.2,
+   "speed": 1,
+   "tag": "和牛一片疊上",
+   "loop": true,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.52,
+    "w": 0.8
+   }
+  }
+ ],
+ "captions": [
+  {
+   "start": 1.6,
+   "end": 7.1,
+   "text": "開店前在忙什麼？",
+   "color": "0xD18F36",
+   "size": 104,
+   "y": 0.09
+  },
+  {
+   "start": 1.6,
+   "end": 7.1,
+   "text": "開鍋組｜開鍋師的手 EP01",
+   "size": 54,
+   "y": 0.16
+  },
+  {
+   "start": 1.6,
+   "end": 2.79,
+   "text": "幫你開這一鍋"
+  },
+  {
+   "start": 2.83,
+   "end": 4.84,
+   "text": "新人至少要練一個半月"
+  },
+  {
+   "start": 4.88,
+   "end": 7.16,
+   "text": "而且從開燈，就開始忙"
+  },
+  {
+   "start": 7.26,
+   "end": 9.24,
+   "text": "先切蔥，一刀一刀來"
+  },
+  {
+   "start": 9.28,
+   "end": 11.14,
+   "text": "旁邊還有一把在排隊"
+  },
+  {
+   "start": 11.18,
+   "end": 13.26,
+   "text": "再來和牛，一片一片排好"
+  },
+  {
+   "start": 13.3,
+   "end": 14.91,
+   "text": "別急，等一下就是你的"
+  },
+  {
+   "start": 14.99,
+   "end": 16.44,
+   "text": "鍋子上桌，開火"
+  },
+  {
+   "start": 16.5,
+   "end": 18.45,
+   "text": "糖先下，慢慢撒勻"
+  },
+  {
+   "start": 18.49,
+   "end": 20.97,
+   "text": "那一個半月，就在練看糖色"
+  },
+  {
+   "start": 21.01,
+   "end": 23.49,
+   "text": "肉一下去，香味就藏不住了"
+  },
+  {
+   "start": 23.55,
+   "end": 25.46,
+   "text": "忙這麼久，就等你這一口"
+  },
+  {
+   "start": 25.5,
+   "end": 27.09,
+   "text": "開店以後，更忙"
+  },
+  {
+   "start": 27.17,
+   "end": 28.74,
+   "text": "想看的，先追蹤我們"
+  }
+ ],
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 2.9,
+ "end_y": 0.1,
+ "caption_y": 0.24,
+ "caption_size": 62,
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/click.wav",
+   "at": 6.03,
+   "vol": 0.9
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 14.12,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/thud.wav",
+   "at": 15.35,
+   "vol": 0.5
+  },
+  {
+   "file": "komazawa/reels/sfx/ding.wav",
+   "at": 28.65,
+   "vol": 0.5
+  }
+ ],
+ "music": "今晚駒澤屋 副歌",
+ "vo_music_duck": 0.25,
+ "voiceover": [
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/01.mp3",
+   "at": 1.6,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/02.mp3",
+   "at": 2.83,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/03.mp3",
+   "at": 4.88,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/04.mp3",
+   "at": 7.26,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/05.mp3",
+   "at": 9.28,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/06.mp3",
+   "at": 11.18,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/07.mp3",
+   "at": 13.3,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/08.mp3",
+   "at": 14.99,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/09.mp3",
+   "at": 16.5,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/10.mp3",
+   "at": 18.49,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/11.mp3",
+   "at": 21.01,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/12.mp3",
+   "at": 23.55,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/13.mp3",
+   "at": 25.5,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-shou-ep01/14.mp3",
+   "at": 27.17,
+   "vol": 1.0
+  }
+ ],
+ "copy": {
+  "ig": "幫你開這一鍋，新人至少要練一個半月。\n【開鍋組｜開鍋師的手 EP01】練什麼？看糖的顏色、看肉的熟度。\n不過鍋子上桌以前，還有一段客人看不到的：開燈、切蔥、把和牛一片一片排好。\n你六點推門進來的時候，我們已經忙完一輪了。\n你上班第一件事都在做什麼？跟我們換一下，看誰比較忙。\n\n住台中的先追蹤，下次揪人吃鍋就不用重找。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "幫你開這一鍋，新人至少要練一個半月｜開鍋師的手 EP01：你六點推門進來以前，我們在忙這些｜台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
