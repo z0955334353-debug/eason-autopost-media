@@ -1,32 +1,64 @@
 {
- "id": "2026-12-24-下班",
+ "id": "2026-12-24-晚上",
  "date": "2026-12-24",
- "slot": "下班",
+ "slot": "晚上",
  "account": "@eason55058",
  "items": [
   {
-   "username": "elepabc",
-   "url": "https://www.threads.com/@elepabc/post/DhSkMNVIymK",
-   "summary": "台股：大跌後的迷因文「散戶昏倒要坐救護車」，17 萬次瀏覽、大家都在笑自己",
-   "traffic": 3375,
-   "comments": 111,
-   "comment": "大跌的日子，最危險的不是帳面數字，是急著把虧的追回來。我的做法是當天只做一件事：把部位縮到睡得著，隔天再看圖。"
+   "username": "quantcatsaid",
+   "url": "https://www.threads.com/@quantcatsaid/post/DhQEIbPn0K5",
+   "summary": "台股：「寧願每天當沖也不要被套牢」的自嘲文，兩天內 252 讚、30 轉發",
+   "traffic": 252,
+   "comments": 36,
+   "comment": "當沖和被套牢，其實是同一個問題：進場前沒決定看錯怎麼辦。有停損的當沖，虧損是固定的；沒有出場條件的長抱，虧損會一直拖著走。"
   },
   {
-   "username": "murasakii22",
-   "url": "https://www.threads.com/@murasakii22/post/DhR4oRemPvE",
-   "summary": "美股：新手問長期投資要選 VOO 還是 QQQ，用複委託放十年以上",
-   "traffic": 273,
-   "comments": 66,
-   "comment": "選 VOO 或 QQQ 前，先問自己：資產腰斬還抱得住嗎？納斯達克 100 在 2000 到 2002 年跌八成多，十幾年才回到原點。抱得住，再談波動大的。"
+   "username": "anna.1inl27",
+   "url": "https://www.threads.com/@anna.1inl27/post/DhS1hf2mDy2",
+   "summary": "台股：小資族期貨當沖紀錄第 45 天，每天公開記錄心得",
+   "traffic": 237,
+   "comments": 29,
+   "comment": "連續記錄 45 天本身就是優勢，多數人撐不過兩週。建議多加一欄「今天有沒有照計畫做」，長期看，紀律分數比單日損益更能看出自己有沒有進步。"
   },
   {
-   "username": "___brianlai",
-   "url": "https://www.threads.com/@___brianlai/post/DhR_jUKkuEE",
-   "summary": "存股：提醒中鋼早已不是好的存股標的，股東仍有 129 萬人",
-   "traffic": 138,
-   "comments": 12,
-   "comment": "教學生時我最常講：存股不是買了就不管。每年回頭看三件事：配息是不是來自本業盈餘、近五年盈餘有沒有縮水、當初買的理由還在不在。"
+   "username": "sys_kl_stock",
+   "url": "https://www.threads.com/@sys_kl_stock/post/DhUJvyTH9nR",
+   "summary": "台股：聊「戒當沖」與年輕短沖主力，提醒用一兩百萬額度跟人比心情，7,600 次瀏覽",
+   "traffic": 189,
+   "comments": 23,
+   "comment": "散戶最吃虧的地方，往往不是資金，而是出手理由：對方每一筆都先算好風報比，我們常是「感覺要漲」就進。教學生時我最常講，進場前先寫好停損，寫不出來就不做。"
+  },
+  {
+   "username": "_mouad__k",
+   "url": "https://www.threads.com/@_mouad__k/post/DhU24ODmKyK",
+   "summary": "台股：一天虧 780 萬「當沖還是當場超渡」的自嘲梗文，89 則留言",
+   "traffic": 171,
+   "comments": 89,
+   "comment": "大虧的那天，回頭看通常不是第一筆害的，而是虧了之後想一次拗回來的第三、第四筆。給自己訂一個單日虧損上限，碰到就收手，比任何進場技巧都管用。"
+  },
+  {
+   "username": "aaaa_10103",
+   "url": "https://www.threads.com/@aaaa_10103/post/DhUfchCEvlW",
+   "summary": "台股：當沖今日損益 -47,455，「做錯邊的一天」，連假前看法被打臉",
+   "traffic": 104,
+   "comments": 42,
+   "comment": "「覺得連假前會出貨」是預設立場，盤面不照劇本走，就是該認錯的訊號。進場前先寫好「什麼情況代表我看錯」，到了就出場，不跟盤面爭論。"
+  },
+  {
+   "username": "mcgwire0208",
+   "url": "https://www.threads.com/@mcgwire0208/post/DhU0UE7kqQh",
+   "summary": "投資理財：新手分享決定入坑 0050 的五個理由，4 小時內 98 讚",
+   "traffic": 98,
+   "comments": 21,
+   "comment": "新手入坑最大的風險不是選錯標的，而是第一次回檔 10% 時受不了。先想清楚自己能承受帳面虧多少，再決定一次投入還是分批，定期定額的意義就在這。"
+  },
+  {
+   "username": "pin_xuan_520",
+   "url": "https://www.threads.com/@pin_xuan_520/post/DhSmNKGmJ5R",
+   "summary": "美股：問現在哪間複委託券商最好用，59 則留言在討論",
+   "traffic": 23,
+   "comments": 59,
+   "comment": "挑複委託券商，我會先比三件事：手續費有沒有最低收費門檻、能不能小額定期定額、匯兌成本怎麼算。小額投資人常被最低收費吃掉一大截，比品牌更重要。"
   }
  ]
 }
