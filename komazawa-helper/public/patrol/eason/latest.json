@@ -1,40 +1,48 @@
 {
- "id": "2026-12-23-晚上",
- "date": "2026-12-23",
- "slot": "晚上",
+ "id": "2026-12-24-盤中",
+ "date": "2026-12-24",
+ "slot": "盤中",
  "account": "@eason55058",
  "items": [
   {
-   "username": "habota168",
-   "url": "https://www.threads.com/@habota168/post/DhP78wnEY3W",
-   "summary": "美股：發文者問「美股 100 萬放 10 年戰」，大家在討論長期持有",
-   "traffic": 435,
-   "comments": 29,
-   "comment": "100 萬放 10 年，難的不是選標的，是中途那次跌三成的時候還抱不抱得住。那斯達克 2022 年全年就跌了三成多，十年的結果是靠撐過這種年份換來的。"
+   "username": "banini31",
+   "url": "https://www.threads.com/@banini31/post/DhM_IZrGSaA",
+   "summary": "台股：大帳號 meme 文「明天要是又回撤，就去買地蓋廟」，大家在笑回撤太痛",
+   "traffic": 8796,
+   "comments": 931,
+   "comment": "行情大震盪的日子，傷人的常常不是跌幅，而是部位大到你睡不著。我教學生的第一件事，就是把倉位縮到半夜不會想滑手機看盤。"
   },
   {
-   "username": "jj.investnote",
-   "url": "https://www.threads.com/@jj.investnote/post/DhRxZvdGGcN",
-   "summary": "技術分析：反彈後若跌破所有均線，老師說代表反彈結束",
-   "traffic": 281,
-   "comments": 81,
-   "comment": "跌破均線更像是在說「原本的假設失效了」，而不是宣告反彈結束。均線真正的用途，是讓你知道什麼時候該認錯，不是當預言家。"
+   "username": "benwu22",
+   "url": "https://www.threads.com/@benwu22/post/DhStBeRiJkR",
+   "summary": "台股：股民版《割錢》惡搞歌，一起祈禱台股",
+   "traffic": 2705,
+   "comments": 82,
+   "comment": "成本價是個很會騙人的數字：市場根本不知道你買在哪。續抱之前先問自己，如果今天是空手，我還會用現在這個價錢買進嗎？"
   },
   {
-   "username": "csccqd123456",
-   "url": "https://www.threads.com/@csccqd123456/post/DhRn0daAGvj",
-   "summary": "台股：發文者說把正二跟主動式 ETF 當存股的人都是勇者",
-   "traffic": 180,
-   "comments": 83,
-   "comment": "正二當存股最大的坑是每日重設：行情上下震盪時，就算最後回到原點，淨值也會被磨掉一截。長抱之前，先問自己受不受得了跌一半。"
+   "username": "pkeynet",
+   "url": "https://www.threads.com/@pkeynet/post/DhRt6CdhPgO",
+   "summary": "投資理財：星宇股東套牢自救會破 7800 人，狂跌又要增資",
+   "traffic": 1696,
+   "comments": 127,
+   "comment": "被通知要增資的時候，最該重算的是剩下的資金還能承受幾次，而不是怎麼回本。成本價是你的紀錄，不是市場欠你的。"
   },
   {
-   "username": "beyo12334",
-   "url": "https://www.threads.com/@beyo12334/post/DhPoagtIzvD",
-   "summary": "台股：存股族自嘲為了買 0056 婉拒朋友聚餐，問大家受不了存股族什麼行為",
-   "traffic": 166,
-   "comments": 20,
-   "comment": "存股族被朋友放生是日常，但更該怕的是急用錢：沒有三個月生活費墊底，大跌時就被逼著賣，再會抱也抱不住。先把預備金放好，再把錢放進去。"
+   "username": "sian880120",
+   "url": "https://www.threads.com/@sian880120/post/DhR4bNYn17A",
+   "summary": "台股：「全世界就台股最弱」，散戶吐苦水",
+   "traffic": 696,
+   "comments": 71,
+   "comment": "覺得自己待的市場最弱時，先分清楚是被指數拖累，還是被自己的持股太集中拖累。分散不是為了漲更多，是讓你在跌的時候還能照計畫做事。"
+  },
+  {
+   "username": "tetsu_chang_",
+   "url": "https://www.threads.com/@tetsu_chang_/post/DhQT4xJHXc7",
+   "summary": "美股：那斯達克小跌，指出反彈縮量、價格跑得比資金快",
+   "traffic": 134,
+   "comments": 5,
+   "comment": "連漲幾天卻是縮量時，我會先打折看待這波反彈：量沒跟上，代表願意追價的人還不多。與其猜方向，不如把部位留點彈性。"
   }
  ]
 }
