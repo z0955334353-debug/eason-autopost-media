@@ -1,0 +1,459 @@
+{
+ "slug": "20261225-kaiguo-riji-ep01-ig",
+ "series": "今晚第幾鍋",
+ "ep": 1,
+ "format": "開鍋組",
+ "clips": [
+  {
+   "id": "1x0zgPvARQrpRNNicJwjuNM5wvdEvgmde",
+   "start": 1.15,
+   "end": 3.7167,
+   "speed": 1,
+   "tag": "同事在跳舞",
+   "close": true,
+   "punch": true,
+   "gain_db": -30,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.5,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "1bZjGAlyzJKTYarb04UeGbe8uM35izf1f",
+   "start": 1.1,
+   "end": 2.0333,
+   "speed": 1,
+   "tag": "一排鍋子",
+   "nofood": true
+  },
+  {
+   "id": "1zSII7jmk_xoFP7IjyWbel10_N3mvUPjA",
+   "start": 0.3,
+   "end": 1.1667,
+   "speed": 1,
+   "tag": "和牛盤"
+  },
+  {
+   "id": "1wjClotiJNug1ZxwYgSfRfFLC99B0i-F9",
+   "start": 6.55,
+   "end": 8.65,
+   "speed": 1,
+   "tag": "桌邊開鍋",
+   "nofood": true,
+   "zoom": {
+    "x": 0.57,
+    "y": 0.617,
+    "w": 0.4
+   }
+  },
+  {
+   "id": "1zSII7jmk_xoFP7IjyWbel10_N3mvUPjA",
+   "start": 2.2,
+   "end": 3.7333,
+   "speed": 1,
+   "tag": "和牛近拍",
+   "push": true,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.58,
+    "w": 0.62
+   }
+  },
+  {
+   "id": "1SmuQeDYG5FcyBf5ham_TgeTjMf2Eg9B2",
+   "start": 2.6,
+   "end": 3.8333,
+   "speed": 1,
+   "tag": "牛油抹鍋"
+  },
+  {
+   "id": "1SmuQeDYG5FcyBf5ham_TgeTjMf2Eg9B2",
+   "start": 4.35,
+   "end": 5.55,
+   "speed": 1,
+   "tag": "牛油抹鍋近拍",
+   "zoom": {
+    "x": 0.52,
+    "y": 0.52,
+    "w": 0.7
+   }
+  },
+  {
+   "id": "1SmuQeDYG5FcyBf5ham_TgeTjMf2Eg9B2",
+   "start": 9.15,
+   "end": 10.3833,
+   "speed": 1,
+   "tag": "撒糖"
+  },
+  {
+   "id": "1Q0I2KThAtn3gswjsxEYmXhcYY07CoR5Y",
+   "start": 0.55,
+   "end": 2.1833,
+   "speed": 1,
+   "tag": "肉下鍋",
+   "gain_db": 5
+  },
+  {
+   "id": "1VAclwcSUnog9wQ_Jhcf2gbSVWvylpUz1",
+   "start": 8.1,
+   "end": 9.5333,
+   "speed": 1,
+   "tag": "淋醬油",
+   "gain_db": 5,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.56,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1VAclwcSUnog9wQ_Jhcf2gbSVWvylpUz1",
+   "start": 9.5,
+   "end": 10.2333,
+   "speed": 1,
+   "tag": "白煙",
+   "gain_db": 5,
+   "zoom": {
+    "x": 0.45,
+    "y": 0.56,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1JeqDXSOYFg4ZzQrp2NVdoLlQGma6_pNH",
+   "start": 18.2,
+   "end": 19.2667,
+   "speed": 1,
+   "tag": "夾起來"
+  },
+  {
+   "id": "1JeqDXSOYFg4ZzQrp2NVdoLlQGma6_pNH",
+   "start": 19.25,
+   "end": 20.6167,
+   "speed": 1,
+   "tag": "夾給你"
+  },
+  {
+   "id": "1JeqDXSOYFg4ZzQrp2NVdoLlQGma6_pNH",
+   "start": 20.6,
+   "end": 22.4667,
+   "speed": 1,
+   "tag": "第一片肉",
+   "push": true,
+   "zoom": {
+    "x": 0.55,
+    "y": 0.52,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1Rrv8EpbstnSUgcCiN_ozflks4q7hheVj",
+   "start": 1.4,
+   "end": 3.4667,
+   "speed": 1,
+   "tag": "桌上的肉",
+   "zoom": {
+    "x": 0.55,
+    "y": 0.64,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1x0zgPvARQrpRNNicJwjuNM5wvdEvgmde",
+   "start": 4.1,
+   "end": 5.3333,
+   "speed": 1,
+   "tag": "又跳起來",
+   "gain_db": -30,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.5,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "1x0zgPvARQrpRNNicJwjuNM5wvdEvgmde",
+   "start": 1.95,
+   "end": 4.3833,
+   "speed": 1,
+   "tag": "旁邊的同事擦桌子",
+   "gain_db": -30
+  },
+  {
+   "id": "1wjClotiJNug1ZxwYgSfRfFLC99B0i-F9",
+   "start": 8.9,
+   "end": 10.4,
+   "speed": 1,
+   "tag": "認真的樣子",
+   "nofood": true,
+   "zoom": {
+    "x": 0.57,
+    "y": 0.617,
+    "w": 0.4
+   }
+  },
+  {
+   "id": "1Q0I2KThAtn3gswjsxEYmXhcYY07CoR5Y",
+   "start": 2.1,
+   "end": 3.4333,
+   "speed": 1,
+   "tag": "肉在鍋裡",
+   "push": true,
+   "gain_db": 5
+  },
+  {
+   "id": "1zSII7jmk_xoFP7IjyWbel10_N3mvUPjA",
+   "start": 4.2,
+   "end": 5.8667,
+   "speed": 1,
+   "tag": "和牛盤收尾",
+   "push": true
+  },
+  {
+   "id": "1x0zgPvARQrpRNNicJwjuNM5wvdEvgmde",
+   "start": 0.0,
+   "end": 1.1,
+   "speed": 1,
+   "tag": "同事在跳舞",
+   "loop": true,
+   "gain_db": -30,
+   "zoom": {
+    "x": 0.42,
+    "y": 0.5,
+    "w": 0.6
+   }
+  }
+ ],
+ "captions": [
+  {
+   "start": 0,
+   "end": 2.58,
+   "text": "沒客人模式",
+   "color": "0xFFC300",
+   "size": 150,
+   "y": 0.09
+  },
+  {
+   "start": 0,
+   "end": 2.58,
+   "text": "開鍋組｜店員日記 EP01",
+   "size": 54,
+   "y": 0.185
+  },
+  {
+   "start": 2.58,
+   "end": 4.35,
+   "text": "有客人模式",
+   "color": "0xFFFFFF",
+   "size": 150,
+   "y": 0.09
+  },
+  {
+   "start": 21.83,
+   "end": 25.51,
+   "text": "沒客人模式",
+   "color": "0xFFC300",
+   "size": 150,
+   "y": 0.09
+  },
+  {
+   "start": 0.35,
+   "end": 2.57,
+   "text": "沒有客人的時候，我們是這樣的"
+  },
+  {
+   "start": 2.63,
+   "end": 4.32,
+   "text": "但是，客人要來了"
+  },
+  {
+   "start": 4.4,
+   "end": 6.47,
+   "text": "客人一坐下，馬上開鍋"
+  },
+  {
+   "start": 6.51,
+   "end": 8.02,
+   "text": "先把肉，端上桌"
+  },
+  {
+   "start": 8.06,
+   "end": 10.44,
+   "text": "先拿牛油，把鍋子抹一圈"
+  },
+  {
+   "start": 10.48,
+   "end": 11.67,
+   "text": "糖，撒下去"
+  },
+  {
+   "start": 11.71,
+   "end": 13.31,
+   "text": "肉，貼著糖煎"
+  },
+  {
+   "start": 13.35,
+   "end": 14.74,
+   "text": "接著，淋上醬油"
+  },
+  {
+   "start": 14.78,
+   "end": 16.56,
+   "text": "白煙一上來，最香"
+  },
+  {
+   "start": 16.6,
+   "end": 17.85,
+   "text": "第一片，先夾給你"
+  },
+  {
+   "start": 17.95,
+   "end": 19.42,
+   "text": "你看，我們很認真吧"
+  },
+  {
+   "start": 19.81,
+   "end": 21.8,
+   "text": "不過，只要沒有客人"
+  },
+  {
+   "start": 21.88,
+   "end": 23.01,
+   "text": "就又跳起來了"
+  },
+  {
+   "start": 23.13,
+   "end": 25.28,
+   "text": "旁邊的同事，繼續擦桌子"
+  },
+  {
+   "start": 25.56,
+   "end": 28.36,
+   "text": "每天六點開門，來看我們認真的樣子"
+  }
+ ],
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 2.75,
+ "end_y": 0.1,
+ "caption_y": 0.24,
+ "caption_size": 62,
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 0.05,
+   "vol": 0.6
+  },
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 2.58,
+   "vol": 0.8
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 16.65,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 21.83,
+   "vol": 0.6
+  },
+  {
+   "file": "komazawa/reels/sfx/ding.wav",
+   "at": 28.35,
+   "vol": 0.5
+  }
+ ],
+ "music": "肉一下 副歌",
+ "vo_music_duck": 0.25,
+ "voiceover": [
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/01.mp3",
+   "at": 0.35,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/02.mp3",
+   "at": 2.63,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/03.mp3",
+   "at": 4.4,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/04.mp3",
+   "at": 6.51,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/05.mp3",
+   "at": 8.06,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/06.mp3",
+   "at": 10.48,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/07.mp3",
+   "at": 11.71,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/08.mp3",
+   "at": 13.35,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/09.mp3",
+   "at": 14.78,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/10.mp3",
+   "at": 16.6,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/11.mp3",
+   "at": 17.95,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/12.mp3",
+   "at": 19.81,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/13.mp3",
+   "at": 21.88,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/14.mp3",
+   "at": 23.13,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261225-kaiguo-riji-ep01/15.mp3",
+   "at": 25.56,
+   "vol": 1.0
+  }
+ ],
+ "copy": {
+  "ig": "沒客人模式 vs 有客人模式，差很多。\n【開鍋組｜店員日記 EP01】沒有客人的時候，有人在吧台裡跳舞，旁邊的同事照樣擦桌子。\n客人一坐下，牛油抹鍋、撒糖、下肉、淋醬油，手就沒停過。\n你們公司，也有這種同事嗎？\n\n今天聖誕節一樣有開，住台中的先追蹤，下次揪人吃鍋就不用重找。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "沒客人模式 vs 有客人模式，差很多｜開鍋組店員日記 EP01｜你們公司也有這種同事嗎？台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
