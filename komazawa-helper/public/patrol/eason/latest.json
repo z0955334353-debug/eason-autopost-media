@@ -1,40 +1,32 @@
 {
- "id": "2026-12-26-盤中",
+ "id": "2026-12-26-下班",
  "date": "2026-12-26",
- "slot": "盤中",
+ "slot": "下班",
  "account": "@eason55058",
  "items": [
   {
-   "username": "city1234",
-   "url": "https://www.threads.com/@city1234/post/DhXbXjXEya2",
-   "summary": "聖誕節許願：希望來年台股是好的一年，16 小時 108 則留言、1,666 讚",
-   "traffic": 1666,
-   "comments": 108,
-   "comment": "年底大家都在許願，但我更相信一個小習慣：先把「跌到哪裡我就減碼」寫進備忘錄。行情你管不了，這條線你管得了。"
+   "username": "dob688",
+   "url": "https://www.threads.com/@dob688/post/DhUd_gDJaQJ",
+   "summary": "年底停損砍倉、認賠 40 萬、帳面剩 20 萬，宣告明年再見（2 天、344 讚、26 則留言）",
+   "traffic": 344,
+   "comments": 26,
+   "comment": "認賠出場不是失敗，是把剩下的本金留住。年底先休息，把今年每筆虧損的原因寫下來，比急著回來更重要。"
   },
   {
-   "username": "sky311091",
-   "url": "https://www.threads.com/@sky311091/post/DhWflz1k4dE",
-   "summary": "美股後半段突然下殺，解讀晶片法案與輝達的關鍵，4 萬次瀏覽、69 則留言、415 讚",
-   "traffic": 415,
-   "comments": 69,
-   "comment": "我做指標時發現，假期前後成交量薄，一則消息就能把走勢帶歪。這種日子先等價量收斂再決定，少追一次高就少一次後悔。"
+   "username": "firelife1825",
+   "url": "https://www.threads.com/@firelife1825/post/DhZLYkPGVPR",
+   "summary": "存股第四年，回檔後未實現縮水一百多萬，懷疑自己該不該放著不動（8 小時、249 讚、71 則留言）",
+   "traffic": 249,
+   "comments": 71,
+   "comment": "回檔時最先該問的不是放不放，是當初買的理由還在不在。理由沒變，帳面縮水只是過程；理由變了，才是該重新檢視的時候。"
   },
   {
-   "username": "witch_hana",
-   "url": "https://www.threads.com/@witch_hana/post/DhYInhfHxKr",
-   "summary": "個股三大主力成本比較（外資 800、投信 650、主力 430），問大家成本有沒有比主力低，31 則留言、132 讚",
-   "traffic": 132,
-   "comments": 31,
-   "comment": "主力成本線很好參考，但它只是對方「當時」進場的位置，之後加碼或減碼你看不到。當地圖看就好，進出還是要回到自己的停損計畫。"
-  },
-  {
-   "username": "yuancheng.liang.9",
-   "url": "https://www.threads.com/@yuancheng.liang.9/post/DhX9MmBmDAb",
-   "summary": "完全外行的新手問「如何入門股票」，1.7 萬次瀏覽、37 則留言、41 讚",
-   "traffic": 41,
-   "comments": 37,
-   "comment": "教學生時最常講的是：新手第一年的功課不是選股，是先決定單筆最多賠多少。把虧損鎖在本金 1～2%，連錯十次也還在場上。"
+   "username": "fasheji.42",
+   "url": "https://www.threads.com/@fasheji.42/post/DhWspa5zVHE",
+   "summary": "每月存 3～5 萬、十年提早退休的存股計畫，問大家進度（1 天、181 讚、24 則留言）",
+   "traffic": 181,
+   "comments": 24,
+   "comment": "教學生時最常講的是：存得久比選得準重要。每月自動扣款、行情好壞都不去碰，十年後的差別通常不在選哪一檔。"
   }
  ]
 }
