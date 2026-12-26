@@ -1,16 +1,40 @@
 {
- "id": "2026-12-25-晚上",
- "date": "2026-12-25",
- "slot": "晚上",
+ "id": "2026-12-26-盤中",
+ "date": "2026-12-26",
+ "slot": "盤中",
  "account": "@eason55058",
  "items": [
   {
-   "username": "po20250601",
-   "url": "https://www.threads.com/@po20250601/post/DhVb8kzje3t",
-   "summary": "台指期：貼出盤勢看法「終於上岸、壓力到了、基本震盪」，並祝大家聖誕快樂，33 則留言、203 讚",
-   "traffic": 203,
-   "comments": 33,
-   "comment": "終於回到成本區的那一刻，最容易手癢加碼。我帶學生的習慣是先看量有沒有跟上，量縮的反彈就當出場機會，空手也算一種部位。"
+   "username": "city1234",
+   "url": "https://www.threads.com/@city1234/post/DhXbXjXEya2",
+   "summary": "聖誕節許願：希望來年台股是好的一年，16 小時 108 則留言、1,666 讚",
+   "traffic": 1666,
+   "comments": 108,
+   "comment": "年底大家都在許願，但我更相信一個小習慣：先把「跌到哪裡我就減碼」寫進備忘錄。行情你管不了，這條線你管得了。"
+  },
+  {
+   "username": "sky311091",
+   "url": "https://www.threads.com/@sky311091/post/DhWflz1k4dE",
+   "summary": "美股後半段突然下殺，解讀晶片法案與輝達的關鍵，4 萬次瀏覽、69 則留言、415 讚",
+   "traffic": 415,
+   "comments": 69,
+   "comment": "我做指標時發現，假期前後成交量薄，一則消息就能把走勢帶歪。這種日子先等價量收斂再決定，少追一次高就少一次後悔。"
+  },
+  {
+   "username": "witch_hana",
+   "url": "https://www.threads.com/@witch_hana/post/DhYInhfHxKr",
+   "summary": "個股三大主力成本比較（外資 800、投信 650、主力 430），問大家成本有沒有比主力低，31 則留言、132 讚",
+   "traffic": 132,
+   "comments": 31,
+   "comment": "主力成本線很好參考，但它只是對方「當時」進場的位置，之後加碼或減碼你看不到。當地圖看就好，進出還是要回到自己的停損計畫。"
+  },
+  {
+   "username": "yuancheng.liang.9",
+   "url": "https://www.threads.com/@yuancheng.liang.9/post/DhX9MmBmDAb",
+   "summary": "完全外行的新手問「如何入門股票」，1.7 萬次瀏覽、37 則留言、41 讚",
+   "traffic": 41,
+   "comments": 37,
+   "comment": "教學生時最常講的是：新手第一年的功課不是選股，是先決定單筆最多賠多少。把虧損鎖在本金 1～2%，連錯十次也還在場上。"
   }
  ]
 }
