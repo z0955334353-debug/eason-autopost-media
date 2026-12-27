@@ -1,0 +1,357 @@
+{
+ "slug": "20261228-kaiguo-shou-ep02-tiktok",
+ "series": "開鍋師的手",
+ "ep": 2,
+ "format": "開鍋組",
+ "clips": [
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 16.0,
+   "end": 17.5,
+   "speed": 1,
+   "tag": "淋醬油",
+   "close": true,
+   "punch": true,
+   "gain_db": 6,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.58,
+    "w": 0.85
+   }
+  },
+  {
+   "id": "1tnIpdG7a1E14rpmfe0dtn5-kgcPp2paB",
+   "start": 0.1,
+   "end": 1.7,
+   "speed": 1,
+   "tag": "醬色和牛",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.62,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1vfOa7gUPiTIOhOtvrclok4Zkbo5qGnPz",
+   "start": 0.4,
+   "end": 2.8,
+   "speed": 1,
+   "tag": "兩盤和牛",
+   "push": true,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.72,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1DzggXfk9RUVBTWUOHK--8UPJWUuxtA03",
+   "start": 0.2,
+   "end": 1.8,
+   "speed": 1,
+   "tag": "抹鍋"
+  },
+  {
+   "id": "1DzggXfk9RUVBTWUOHK--8UPJWUuxtA03",
+   "start": 4.8,
+   "end": 6.4,
+   "speed": 1,
+   "tag": "抹到鍋邊"
+  },
+  {
+   "id": "1DzggXfk9RUVBTWUOHK--8UPJWUuxtA03",
+   "start": 8.9,
+   "end": 10.4,
+   "speed": 1,
+   "tag": "撒糖"
+  },
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 7.6,
+   "end": 9.3,
+   "speed": 1,
+   "tag": "焦糖",
+   "gain_db": 4,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.55,
+    "w": 0.85
+   }
+  },
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 12.2,
+   "end": 13.5,
+   "speed": 1,
+   "tag": "和牛下鍋",
+   "gain_db": 4
+  },
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 14.0,
+   "end": 15.0,
+   "speed": 1,
+   "tag": "貼著糖煎",
+   "gain_db": 5
+  },
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 17.7,
+   "end": 19.4,
+   "speed": 1,
+   "tag": "醬汁滾",
+   "gain_db": 6
+  },
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 19.4,
+   "end": 21.0,
+   "speed": 1,
+   "tag": "夾肉翻面",
+   "gain_db": 5
+  },
+  {
+   "id": "1tOTYweQNqDzNuNko8asOjxSAVcP-02mu",
+   "start": 0.9,
+   "end": 2.4,
+   "speed": 1,
+   "tag": "起鍋上盤",
+   "zoom": {
+    "x": 0.55,
+    "y": 0.62,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1Ndlez2MCDeKC0e5YVZsXQuhYB-Re_E_2",
+   "start": 0.8,
+   "end": 3.0,
+   "speed": 1,
+   "tag": "同事淋醬汁",
+   "zoom": {
+    "x": 0.56,
+    "y": 0.6,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1Ndlez2MCDeKC0e5YVZsXQuhYB-Re_E_2",
+   "start": 4.2,
+   "end": 6.8,
+   "speed": 1,
+   "tag": "同事看鍋",
+   "zoom": {
+    "x": 0.56,
+    "y": 0.6,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1RntEbDA2_F4PtH2TCCZtG7a8tvDiULv7",
+   "start": 12.1,
+   "end": 14.1,
+   "speed": 1,
+   "tag": "另一鍋下肉",
+   "gain_db": 4,
+   "zoom": {
+    "x": 0.5,
+    "y": 0.55,
+    "w": 0.8
+   }
+  },
+  {
+   "id": "1-Zc3se9YiVdAuxWvxTtlnfWuDsz9g5Ug",
+   "start": 0.0,
+   "end": 1.6,
+   "speed": 1,
+   "tag": "鍋裡夾一片"
+  },
+  {
+   "id": "1-Zc3se9YiVdAuxWvxTtlnfWuDsz9g5Ug",
+   "start": 2.0,
+   "end": 4.7,
+   "speed": 1,
+   "tag": "滿盤和牛",
+   "push": true
+  }
+ ],
+ "captions": [
+  {
+   "start": 1.5,
+   "end": 5.4,
+   "text": "為什麼糖先下？",
+   "color": "0xD18F36",
+   "size": 104,
+   "y": 0.09
+  },
+  {
+   "start": 1.5,
+   "end": 5.4,
+   "text": "開鍋組｜開鍋師的手 EP02",
+   "size": 54,
+   "y": 0.16
+  },
+  {
+   "start": 1.55,
+   "end": 3.67,
+   "text": "你以為先倒的是醬汁嗎"
+  },
+  {
+   "start": 5.55,
+   "end": 7.04,
+   "text": "先看開鍋師的手"
+  },
+  {
+   "start": 7.15,
+   "end": 8.59,
+   "text": "鍋子先抹一圈"
+  },
+  {
+   "start": 8.75,
+   "end": 10.21,
+   "text": "對，先撒的是糖"
+  },
+  {
+   "start": 10.27,
+   "end": 12.44,
+   "text": "糖慢慢變成焦糖色"
+  },
+  {
+   "start": 12.5,
+   "end": 14.28,
+   "text": "和牛貼著糖煎"
+  },
+  {
+   "start": 14.34,
+   "end": 16.25,
+   "text": "最後淋上去，滾起來了"
+  },
+  {
+   "start": 16.31,
+   "end": 17.72,
+   "text": "看熟度，夾起來"
+  },
+  {
+   "start": 17.78,
+   "end": 19.69,
+   "text": "熟度，要用眼睛看"
+  },
+  {
+   "start": 19.75,
+   "end": 21.76,
+   "text": "所以新人至少練一個半月"
+  },
+  {
+   "start": 21.82,
+   "end": 23.39,
+   "text": "第一鍋，我們幫你開"
+  },
+  {
+   "start": 23.85,
+   "end": 25.57,
+   "text": "下一鍋見，先追蹤"
+  }
+ ],
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.1,
+ "caption_y": 0.24,
+ "caption_size": 62,
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "健行路837號",
+  "最後入座 00:30"
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0.0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 1.5,
+   "vol": 0.5
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 18.75,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 26.9,
+   "vol": 0.5
+  }
+ ],
+ "vo_music_duck": 0.25,
+ "voiceover": [
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/q.mp3",
+   "at": 1.55,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/hand.mp3",
+   "at": 5.55,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/02.mp3",
+   "at": 7.15,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/sugar.mp3",
+   "at": 8.75,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/04.mp3",
+   "at": 10.27,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/05.mp3",
+   "at": 12.5,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/06.mp3",
+   "at": 14.34,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/07.mp3",
+   "at": 16.31,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/eye.mp3",
+   "at": 17.78,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/new.mp3",
+   "at": 19.75,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/10.mp3",
+   "at": 21.82,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261228-kaiguo-shou-ep02/11.mp3",
+   "at": 23.85,
+   "vol": 1.0
+  }
+ ],
+ "copy": {
+  "ig": "壽喜燒，為什麼糖要先下鍋？\n【開鍋組｜開鍋師的手 EP02】這一集的主角是手。\n鍋子先抹一圈，糖先撒下去，等它慢慢變成焦糖色；和牛貼著糖煎，醬油最後才淋。\n糖色跟熟度都要用看的，所以新人至少練一個半月，才上桌幫你開第一鍋。\n你自己煮壽喜燒，是糖先下，還是醬油先下？\n\n住台中的先追蹤，下次揪人吃鍋就不用重找。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "壽喜燒為什麼糖先下？開鍋師的手直接給你看｜開鍋組 EP02｜台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
