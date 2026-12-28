@@ -1,0 +1,324 @@
+{
+ "slug": "20261229-kaiguo-riji-ep03-ig",
+ "series": "今晚第幾鍋",
+ "ep": 3,
+ "format": "開鍋組",
+ "clips": [
+  {
+   "id": "1hj4BGdhz5q2ryM-6j8GIQIoXeDoe3UcQ",
+   "start": 3.6,
+   "end": 5.3,
+   "speed": 0.8,
+   "tag": "沾蛋拉起",
+   "close": true,
+   "punch": true,
+   "gain_db": 3
+  },
+  {
+   "id": "1K9FrBLKz-gHPODG3AHvxzK4QDJbul9qg",
+   "start": 0.0,
+   "end": 1.3,
+   "speed": 1,
+   "tag": "空菜吧",
+   "nofood": true
+  },
+  {
+   "id": "1K9FrBLKz-gHPODG3AHvxzK4QDJbul9qg",
+   "start": 2.0,
+   "end": 3.6,
+   "speed": 1,
+   "tag": "擺菜"
+  },
+  {
+   "id": "1K9FrBLKz-gHPODG3AHvxzK4QDJbul9qg",
+   "start": 5.0,
+   "end": 7.1,
+   "speed": 1,
+   "tag": "同事排菜"
+  },
+  {
+   "id": "1ijAL94DT9Yks0V8uVXHlZ-s0KczQTQW-",
+   "start": 0.2,
+   "end": 3.2,
+   "speed": 1,
+   "tag": "和牛盤",
+   "push": true,
+   "zoom": {
+    "x": 0.55,
+    "y": 0.68,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 3.2,
+   "end": 4.6,
+   "speed": 1,
+   "tag": "抹油"
+  },
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 10.9,
+   "end": 12.1,
+   "speed": 1,
+   "tag": "撒糖"
+  },
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 12.2,
+   "end": 13.8,
+   "speed": 1,
+   "tag": "焦糖",
+   "gain_db": 3
+  },
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 15.0,
+   "end": 16.0,
+   "speed": 1,
+   "tag": "貼糖煎",
+   "gain_db": 4
+  },
+  {
+   "id": "1so8JuXD9naRBKB_O9WPHDz5ewK2TKbDi",
+   "start": 1.8,
+   "end": 3.1,
+   "speed": 1,
+   "tag": "拎起和牛"
+  },
+  {
+   "id": "1so8JuXD9naRBKB_O9WPHDz5ewK2TKbDi",
+   "start": 8.4,
+   "end": 10.0,
+   "speed": 1,
+   "tag": "肉邊變色",
+   "gain_db": 4
+  },
+  {
+   "id": "1so8JuXD9naRBKB_O9WPHDz5ewK2TKbDi",
+   "start": 10.4,
+   "end": 11.9,
+   "speed": 1,
+   "tag": "淋醬油",
+   "gain_db": 5
+  },
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 20.0,
+   "end": 22.0,
+   "speed": 1,
+   "tag": "醬汁滾",
+   "gain_db": 6
+  },
+  {
+   "id": "1bfj2yR98Wfh9uvLIori_u__-fHM4z0cT",
+   "start": 0.8,
+   "end": 3.2,
+   "speed": 1,
+   "tag": "夾肉翻面",
+   "gain_db": 4
+  },
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 23.4,
+   "end": 25.6,
+   "speed": 1,
+   "tag": "夾起熟肉",
+   "gain_db": 3
+  },
+  {
+   "id": "1HyMOHQff5hMvWKRvV40mzJxc4cjCG9kd",
+   "start": 22.9,
+   "end": 26.0,
+   "speed": 1,
+   "tag": "滑進蛋"
+  },
+  {
+   "id": "1hj4BGdhz5q2ryM-6j8GIQIoXeDoe3UcQ",
+   "start": 2.4,
+   "end": 3.6,
+   "speed": 1,
+   "tag": "沾蛋拉起",
+   "loop": true
+  }
+ ],
+ "captions": [
+  {
+   "start": 1.5,
+   "end": 5.4,
+   "text": "菜吧是誰排的？",
+   "color": "0xD18F36",
+   "size": 104,
+   "y": 0.09
+  },
+  {
+   "start": 1.5,
+   "end": 5.4,
+   "text": "開鍋組｜店員日記 EP03",
+   "size": 54,
+   "y": 0.16
+  },
+  {
+   "start": 2.15,
+   "end": 4.35,
+   "text": "你以為菜會自己變出來？"
+  },
+  {
+   "start": 4.45,
+   "end": 6.95,
+   "text": "是同事一樣一樣擺的"
+  },
+  {
+   "start": 7.2,
+   "end": 9.9,
+   "text": "排好菜，換和牛上場"
+  },
+  {
+   "start": 10.2,
+   "end": 11.5,
+   "text": "再來，換我開鍋"
+  },
+  {
+   "start": 11.6,
+   "end": 14.2,
+   "text": "先撒的是糖，等它冒泡"
+  },
+  {
+   "start": 14.4,
+   "end": 16.4,
+   "text": "和牛貼著糖煎"
+  },
+  {
+   "start": 16.5,
+   "end": 18.15,
+   "text": "我就盯著它變色"
+  },
+  {
+   "start": 18.25,
+   "end": 19.95,
+   "text": "最後，才淋醬汁"
+  },
+  {
+   "start": 20.05,
+   "end": 21.6,
+   "text": "滾起來了"
+  },
+  {
+   "start": 21.8,
+   "end": 23.6,
+   "text": "翻面，看熟度"
+  },
+  {
+   "start": 23.75,
+   "end": 25.45,
+   "text": "第一片，給你沾蛋"
+  },
+  {
+   "start": 25.6,
+   "end": 27.35,
+   "text": "下一鍋見，先追蹤"
+  }
+ ],
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.1,
+ "caption_y": 0.24,
+ "caption_size": 62,
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ],
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0.0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 1.5,
+   "vol": 0.5
+  },
+  {
+   "file": "komazawa/reels/sfx/whoosh.wav",
+   "at": 9.88,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/pop.wav",
+   "at": 27.43,
+   "vol": 0.5
+  }
+ ],
+ "vo_music_duck": 0.25,
+ "voiceover": [
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/00.mp3",
+   "at": 2.15,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/01.mp3",
+   "at": 4.45,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/02.mp3",
+   "at": 7.2,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/03.mp3",
+   "at": 10.2,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/04.mp3",
+   "at": 11.6,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/05.mp3",
+   "at": 14.4,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/06.mp3",
+   "at": 16.5,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/07.mp3",
+   "at": 18.25,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/08.mp3",
+   "at": 20.05,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/09.mp3",
+   "at": 21.8,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/10.mp3",
+   "at": 23.75,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20261229-kaiguo-riji-ep03/11.mp3",
+   "at": 25.6,
+   "vol": 1.0
+  }
+ ],
+ "copy": {
+  "ig": "菜吧是誰排的？你以為菜會自己變出來嗎？\n【開鍋組｜店員日記 EP03】開店前，菜吧還是空的。\n同事一樣一樣擺上去，排到整整齊齊，才輪到我上場開鍋。\n糖先撒下去，等它冒泡；和牛貼著糖煎，醬油最後才淋。第一片夾起來，給你沾蛋。\n你猜，開店前菜吧要擺幾樣菜？留言猜猜看\n\n住台中的先追蹤，下次揪人吃鍋就不用重找。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "菜吧是誰排的？開店前的開鍋組｜店員日記 EP03｜台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食"
+ }
+}
