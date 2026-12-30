@@ -5,6 +5,10 @@
 
 
 
+## 【2026-12-30 17:25｜剪片前必讀】1/1～1/3 用舊素材剪，不催員工
+- 老闆 12/30 17:19：不要讓員工拍攝太趕。新清單期限是 1/3 13:00（雲端文件 https://docs.google.com/document/d/1SNG4zJ_IQEYMHcjFv5iQhNxKEvRvwqSr59txm1s7XFA/edit ）。
+- 12/31 14:13 起：新素材不夠就用沒剪過的舊素材（目前約 610 秒沒進過任何剪輯單，挑沒客人臉的；IMG_3564/3568/3579/3588/3632/3637 有客人不要用），照常出片。
+
 ## 【2026-12-30 01:25】抖音待補版改小標「開鍋組 EP○」（1/2 補發用）
 - 12/26 起的《開鍋組》抖音版要換成新小標，**沿用原本的 -tiktok-first.mp4 檔名**（直接覆蓋）；新剪輯單 edl/2026-kaiguo-epNN-tt.json，tiktok_caption 用裡面的 copy.tiktok。工作腳本邏輯：改字幕 EP 那條→render→接回舊片聲音→cover_first 用新封面。
 - 進度：EP03～EP07 全部完成（12/30 01:55 抽畫面檢查過）。1/2 補發直接用：EP03＝20261225-kaiguo-shou-ep01、EP04＝20261227-kaiguo-riji-ep02-v3、EP05＝20261228-kaiguo-shou-ep02、EP06＝20261229-kaiguo-riji-ep03-v4、EP07＝20261230-kaiguo-wen-ep02-v3（都是 -tiktok-first.mp4）。
