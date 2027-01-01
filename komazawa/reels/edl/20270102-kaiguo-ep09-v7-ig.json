@@ -1,0 +1,285 @@
+{
+ "slug": "20270102-kaiguo-ep09-v7-ig",
+ "series": "00:30 的駒澤屋",
+ "ep": 9,
+ "format": "開鍋組",
+ "clips": [
+  {
+   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
+   "start": 23.4,
+   "end": 25.0,
+   "speed": 1,
+   "tag": "夾起熟肉",
+   "punch": true,
+   "close": true,
+   "gain_db": 3
+  },
+  {
+   "id": "1xdp8vLYxH1-krQpfolZK7tfQFMzUlFhw",
+   "start": 0.5,
+   "end": 3.3,
+   "speed": 1,
+   "tag": "和牛盤",
+   "push": 0.08
+  },
+  {
+   "id": "1xiu0tq8IKP8lJ3NEM3gbDpIbbuAkLX0X",
+   "start": 5.0,
+   "end": 7.0,
+   "speed": 1,
+   "tag": "補菜吧"
+  },
+  {
+   "id": "1DzggXfk9RUVBTWUOHK--8UPJWUuxtA03",
+   "start": 8.9,
+   "end": 10.4,
+   "speed": 1,
+   "tag": "撒糖"
+  },
+  {
+   "id": "1Q0I2KThAtn3gswjsxEYmXhcYY07CoR5Y",
+   "start": 0.5,
+   "end": 2.5,
+   "speed": 1,
+   "tag": "和牛下鍋",
+   "gain_db": 4
+  },
+  {
+   "id": "1sYUeZ5CRu7aiqDIdAo7gdyi4gy6GYoHS",
+   "start": 19.4,
+   "end": 21.4,
+   "speed": 1,
+   "tag": "夾肉翻面"
+  },
+  {
+   "id": "1VAclwcSUnog9wQ_Jhcf2gbSVWvylpUz1",
+   "start": 7.9,
+   "end": 9.3,
+   "speed": 1,
+   "tag": "淋醬油",
+   "gain_db": 4
+  },
+  {
+   "id": "1tnIpdG7a1E14rpmfe0dtn5-kgcPp2paB",
+   "start": 0.1,
+   "end": 1.8,
+   "speed": 1,
+   "tag": "醬色和牛"
+  },
+  {
+   "id": "1Q90MD06irssBUzTD3UzQZcefh1FbwMav",
+   "start": 1.0,
+   "end": 2.8,
+   "speed": 1,
+   "tag": "下蔥段",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.62,
+    "w": 0.7
+   }
+  },
+  {
+   "id": "1bfj2yR98Wfh9uvLIori_u__-fHM4z0cT",
+   "start": 0.5,
+   "end": 2.8,
+   "speed": 1,
+   "tag": "翻肉收汁"
+  },
+  {
+   "id": "10I-GWWWcfGJ1j29BzRZpHQPkOtbovvy8",
+   "start": 0.2,
+   "end": 2.0,
+   "speed": 1,
+   "tag": "熟肉起鍋"
+  },
+  {
+   "id": "1HyMOHQff5hMvWKRvV40mzJxc4cjCG9kd",
+   "start": 23.0,
+   "end": 25.3,
+   "speed": 1,
+   "tag": "滑進蛋"
+  },
+  {
+   "id": "1hj4BGdhz5q2ryM-6j8GIQIoXeDoe3UcQ",
+   "start": 3.3,
+   "end": 5.9,
+   "speed": 1,
+   "tag": "沾蛋拉起"
+  },
+  {
+   "id": "1IeDVkUCtEY-jiYKUMgSrfiuIG6Fh00zj",
+   "start": 21.0,
+   "end": 22.6,
+   "speed": 1,
+   "tag": "醬汁滾",
+   "gain_db": 4
+  },
+  {
+   "id": "1IeDVkUCtEY-jiYKUMgSrfiuIG6Fh00zj",
+   "start": 25.8,
+   "end": 28.4,
+   "speed": 1,
+   "tag": "夾進蛋碗"
+  }
+ ],
+ "captions": [
+  {
+   "start": 1.6,
+   "end": 3.4,
+   "text": "半夜也能開鍋",
+   "color": "0xD18F36",
+   "size": 104,
+   "y": 0.09
+  },
+  {
+   "start": 1.6,
+   "end": 3.4,
+   "text": "開鍋組 EP09",
+   "size": 54,
+   "y": 0.16
+  },
+  {
+   "start": 1.7,
+   "end": 3.47,
+   "text": "你以為半夜就沒得吃？"
+  },
+  {
+   "start": 4.5,
+   "end": 6.09,
+   "text": "最後入座，十二點半"
+  },
+  {
+   "start": 6.5,
+   "end": 8.82,
+   "text": "糖先下，和牛再貼上去"
+  },
+  {
+   "start": 10.0,
+   "end": 11.75,
+   "text": "換一面，顏色剛好"
+  },
+  {
+   "start": 13.4,
+   "end": 14.54,
+   "text": "醬色上來了"
+  },
+  {
+   "start": 15.1,
+   "end": 16.32,
+   "text": "蔥段跟著下"
+  },
+  {
+   "start": 19.2,
+   "end": 20.48,
+   "text": "夾起來，先別急"
+  },
+  {
+   "start": 21.0,
+   "end": 22.64,
+   "text": "放進蛋裡滾一圈"
+  },
+  {
+   "start": 22.74,
+   "end": 24.83,
+   "text": "傳給那個半夜肚子餓的朋友"
+  },
+  {
+   "start": 24.93,
+   "end": 26.62,
+   "text": "下一鍋見，先追蹤"
+  }
+ ],
+ "live_lufs": -30,
+ "live_vol": 1.0,
+ "keep_audio": true,
+ "logo": false,
+ "end_secs": 3.2,
+ "end_y": 0.1,
+ "caption_y": 0.24,
+ "caption_size": 62,
+ "music": "今晚駒澤屋 副歌",
+ "sfx": [
+  {
+   "file": "komazawa/reels/sfx/hit.wav",
+   "at": 0.0,
+   "vol": 0.7
+  },
+  {
+   "file": "komazawa/reels/sfx/sparkle.wav",
+   "at": 1.6,
+   "vol": 0.3
+  },
+  {
+   "file": "komazawa/reels/sfx/swish.wav",
+   "at": 18.85,
+   "vol": 0.45
+  },
+  {
+   "file": "komazawa/reels/sfx/ding.wav",
+   "at": 26.83,
+   "vol": 0.5
+  }
+ ],
+ "vo_music_duck": 0.2,
+ "voiceover": [
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/00.mp3",
+   "at": 1.7,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/01.mp3",
+   "at": 4.5,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/02.mp3",
+   "at": 6.5,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/03.mp3",
+   "at": 10.0,
+   "vol": 1.4
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/04.mp3",
+   "at": 13.4,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/05.mp3",
+   "at": 15.1,
+   "vol": 1.4
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/07.mp3",
+   "at": 19.2,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/08.mp3",
+   "at": 21.0,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270102-kaiguo-ep09/11.mp3",
+   "at": 22.74,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270101-kaiguo-ep08/08.mp3",
+   "at": 24.93,
+   "vol": 1.0
+  }
+ ],
+ "copy": {
+  "ig": "說好連假要早睡，結果十二點半還在想壽喜燒？\n【開鍋組 EP09】連假第二天，晚餐拖到很晚也沒關係。\n我們最後入座是 00:30，糖先下、和牛貼著糖煎；第一鍋由店員在桌邊幫你開，之後換你自己煮。\n白飯、時蔬、冷飲自己拿。\n傳給那個半夜肚子餓的朋友。\n你最晚幾點吃過壽喜燒？\n\n半夜餓了才知道去哪，先追蹤一下。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #台中宵夜 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "半夜肚子餓？最後入座 00:30 的壽喜燒🍲 傳給那個半夜肚子餓的朋友｜台中北區健行路 #台中壽喜燒 #台中宵夜 #北區美食 #台中美食 #北區宵夜"
+ },
+ "end_text": [
+  "駒澤屋壽喜燒",
+  "台中北區健行路837號",
+  "每天 18:00 開門｜最後入座 00:30"
+ ]
+}
