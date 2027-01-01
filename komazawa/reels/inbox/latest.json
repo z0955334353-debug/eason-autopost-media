@@ -1,4 +1,16 @@
 {
- "date": "20261231",
- "new": []
+ "date": "20270101",
+ "new": [
+  {
+   "id": "1P6EtRp8NNgFW7GZZ7sYteeTobGJTp16M",
+   "name": "IMG_3835.MOV",
+   "type": "video",
+   "duration": 8.25,
+   "width": 3840,
+   "height": 2160,
+   "has_audio": true,
+   "sheet": "inbox/20270101/IMG_3835_1P6EtR.jpg",
+   "raw": "raw/1P6EtRp8NNgFW7GZZ7sYteeTobGJTp16M.v2.mp4"
+  }
+ ]
 }
