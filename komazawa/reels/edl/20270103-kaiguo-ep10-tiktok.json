@@ -5,118 +5,125 @@
  "format": "開鍋組",
  "clips": [
   {
-   "id": "19FDp2uPERBLRTc4liXXfI-Se2olq1bzx",
-   "start": 13.2,
-   "end": 15.2,
+   "id": "12tGhUKQg-ET6HqqbM5jsxjA00xK6NpqP",
+   "start": 3.6,
+   "end": 6.0,
    "speed": 1,
-   "tag": "醬色和牛",
+   "tag": "淋醬油冒煙",
    "punch": true,
    "close": true,
-   "gain_db": 3
-  },
-  {
-   "id": "1CFBYZRcEHjWt1SExWWXeGOZwa2n6gKwh",
-   "start": 0.3,
-   "end": 2.1,
-   "speed": 1,
-   "tag": "一人一鍋"
-  },
-  {
-   "id": "1zwdSbrlNo-D9uFCJz_S7J9cUgygEoWdj",
-   "start": 3.0,
-   "end": 4.6,
-   "speed": 1,
-   "tag": "肉盤上桌",
+   "gain_db": 4,
    "zoom": {
-    "x": 0.38,
-    "y": 0.72,
+    "x": 0.42,
+    "y": 0.5,
     "w": 0.62
    }
   },
   {
-   "id": "19FDp2uPERBLRTc4liXXfI-Se2olq1bzx",
-   "start": 1.0,
-   "end": 2.4,
+   "id": "1yXZnYSNBla-JInX3L2RgUkoysAZ1uet5",
+   "start": 0.5,
+   "end": 2.5,
    "speed": 1,
-   "tag": "撒糖"
+   "tag": "一人一鍋"
+  },
+  {
+   "id": "1yXZnYSNBla-JInX3L2RgUkoysAZ1uet5",
+   "start": 2.6,
+   "end": 4.4,
+   "speed": 1,
+   "tag": "店員夾肉"
+  },
+  {
+   "id": "1ijAL94DT9Yks0V8uVXHlZ-s0KczQTQW-",
+   "start": 1.6,
+   "end": 3.6,
+   "speed": 1,
+   "tag": "和牛盤",
+   "push": 0.08
+  },
+  {
+   "id": "1HyMOHQff5hMvWKRvV40mzJxc4cjCG9kd",
+   "start": 9.2,
+   "end": 10.6,
+   "speed": 1,
+   "tag": "撒糖",
+   "gain_db": -5
   },
   {
    "id": "1so8JuXD9naRBKB_O9WPHDz5ewK2TKbDi",
    "start": 1.8,
-   "end": 3.6,
+   "end": 3.4,
    "speed": 1,
    "tag": "和牛下鍋",
-   "gain_db": 4
+   "gain_db": -3
   },
   {
    "id": "1so8JuXD9naRBKB_O9WPHDz5ewK2TKbDi",
    "start": 8.0,
-   "end": 10.0,
+   "end": 9.6,
    "speed": 1,
    "tag": "肉邊變色"
   },
   {
-   "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
-   "start": 18.0,
-   "end": 19.2,
+   "id": "1so8JuXD9naRBKB_O9WPHDz5ewK2TKbDi",
+   "start": 10.2,
+   "end": 11.6,
    "speed": 1,
    "tag": "淋醬油",
-   "gain_db": 4
+   "gain_db": 0
   },
   {
    "id": "1ajiuFGp3sWB2PUna8Rkmj93eQwaIVW7O",
-   "start": 0.3,
-   "end": 2.7,
+   "start": 0.2,
+   "end": 2.6,
    "speed": 1,
    "tag": "醬汁滾",
-   "gain_db": 3
-  },
-  {
-   "id": "1xiu0tq8IKP8lJ3NEM3gbDpIbbuAkLX0X",
-   "start": 7.4,
-   "end": 9.6,
-   "speed": 1,
-   "tag": "菜吧"
+   "zoom": {
+    "x": 0.5,
+    "y": 0.66,
+    "w": 0.72
+   },
+   "gain_db": -4
   },
   {
    "id": "1ajiuFGp3sWB2PUna8Rkmj93eQwaIVW7O",
    "start": 4.6,
-   "end": 6.6,
+   "end": 6.8,
    "speed": 1,
-   "tag": "熟肉起鍋"
+   "tag": "熟肉起鍋",
+   "zoom": {
+    "x": 0.5,
+    "y": 0.66,
+    "w": 0.72
+   }
+  },
+  {
+   "id": "1xiu0tq8IKP8lJ3NEM3gbDpIbbuAkLX0X",
+   "start": 7.8,
+   "end": 9.8,
+   "speed": 1,
+   "tag": "菜吧"
+  },
+  {
+   "id": "1j0QfvCu5hJDAcFsDcRJXKaVkTXUDw_oG",
+   "start": 1.8,
+   "end": 4.2,
+   "speed": 1,
+   "tag": "店員上菜"
   },
   {
    "id": "1hh9D8PTG5vEdqE4qCNNVqiX2v0K4Ol93",
-   "start": 26.0,
-   "end": 28.0,
+   "start": 25.6,
+   "end": 28.4,
    "speed": 1,
    "tag": "夾進蛋碗"
   },
   {
    "id": "1tmVzAA7KMPEqpgFzZfVITUcmc3_Po7AF",
    "start": 1.6,
-   "end": 4.6,
+   "end": 4.0,
    "speed": 1,
    "tag": "沾蛋拉起"
-  },
-  {
-   "id": "1zwdSbrlNo-D9uFCJz_S7J9cUgygEoWdj",
-   "start": 7.6,
-   "end": 9.8,
-   "speed": 1,
-   "tag": "盯著你",
-   "zoom": {
-    "x": 0.38,
-    "y": 0.72,
-    "w": 0.62
-   }
-  },
-  {
-   "id": "1CFBYZRcEHjWt1SExWWXeGOZwa2n6gKwh",
-   "start": 26.6,
-   "end": 28.8,
-   "speed": 1,
-   "tag": "夾起和牛"
   },
   {
    "id": "19FDp2uPERBLRTc4liXXfI-Se2olq1bzx",
@@ -129,72 +136,67 @@
  "captions": [
   {
    "start": 1.6,
-   "end": 3.6,
-   "text": "自己來吃？",
+   "end": 3.0,
+   "text": "一個人吃？",
    "color": "0xD18F36",
    "size": 104,
    "y": 0.09
   },
   {
    "start": 1.6,
-   "end": 3.6,
+   "end": 3.0,
    "text": "開鍋組 EP10",
    "size": 54,
    "y": 0.16
   },
   {
-   "start": 1.7,
-   "end": 4.13,
+   "start": 3.05,
+   "end": 5.48,
    "text": "一個人吃壽喜燒，會怪嗎？"
   },
   {
-   "start": 4.3,
-   "end": 6.08,
+   "start": 5.55,
+   "end": 7.33,
    "text": "不會，一人一鍋剛剛好"
   },
   {
-   "start": 6.3,
-   "end": 8.91,
-   "text": "糖先下，和牛貼著糖煎"
-  },
-  {
-   "start": 9.0,
-   "end": 10.73,
+   "start": 7.4,
+   "end": 9.13,
    "text": "第一鍋，店員幫你開"
   },
   {
-   "start": 11.9,
-   "end": 13.0,
+   "start": 9.2,
+   "end": 10.25,
+   "text": "糖先撒下去"
+  },
+  {
+   "start": 10.4,
+   "end": 11.94,
+   "text": "和牛貼著糖煎"
+  },
+  {
+   "start": 14.4,
+   "end": 15.5,
    "text": "之後換你自己煮"
   },
   {
-   "start": 14.3,
-   "end": 15.95,
+   "start": 18.9,
+   "end": 20.55,
    "text": "白飯跟青菜，自己拿"
   },
   {
-   "start": 16.5,
-   "end": 18.15,
+   "start": 21.0,
+   "end": 22.65,
    "text": "整鍋都是你的，不用搶"
   },
   {
-   "start": 20.5,
-   "end": 21.78,
-   "text": "沾一下蛋再吃"
-  },
-  {
-   "start": 21.95,
-   "end": 24.09,
+   "start": 23.4,
+   "end": 25.54,
    "text": "還想問什麼？留言下一集回答"
   },
   {
-   "start": 24.2,
-   "end": 25.48,
-   "text": "放心，我幫你盯著"
-  },
-  {
-   "start": 25.9,
-   "end": 27.44,
+   "start": 26.3,
+   "end": 27.84,
    "text": "下一鍋見，先追蹤"
   }
  ],
@@ -225,7 +227,7 @@
   },
   {
    "file": "komazawa/reels/sfx/ding.wav",
-   "at": 27.6,
+   "at": 28.2,
    "vol": 0.5
   }
  ],
@@ -233,63 +235,58 @@
  "voiceover": [
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/00.mp3",
-   "at": 1.7,
+   "at": 3.05,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/01.mp3",
-   "at": 4.3,
-   "vol": 1.0
-  },
-  {
-   "file": "komazawa/reels/vo/20270103-kaiguo-ep10/02.mp3",
-   "at": 6.3,
+   "at": 5.55,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/03.mp3",
-   "at": 9.0,
+   "at": 7.4,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270101-kaiguo-ep08/05.mp3",
+   "at": 9.2,
+   "vol": 1.0
+  },
+  {
+   "file": "komazawa/reels/vo/20270101-kaiguo-ep08/06.mp3",
+   "at": 10.4,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/04.mp3",
-   "at": 11.9,
+   "at": 14.4,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/05.mp3",
-   "at": 14.3,
+   "at": 18.9,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/06.mp3",
-   "at": 16.5,
-   "vol": 1.0
-  },
-  {
-   "file": "komazawa/reels/vo/20270103-kaiguo-ep10/07.mp3",
-   "at": 20.5,
+   "at": 21.0,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270103-kaiguo-ep10/09.mp3",
-   "at": 21.95,
-   "vol": 1.0
-  },
-  {
-   "file": "komazawa/reels/vo/20270103-kaiguo-ep10/08.mp3",
-   "at": 24.2,
+   "at": 23.4,
    "vol": 1.0
   },
   {
    "file": "komazawa/reels/vo/20270101-kaiguo-ep08/08.mp3",
-   "at": 25.9,
+   "at": 26.3,
    "vol": 1.0
   }
  ],
  "copy": {
-  "ig": "一個人，可以來吃壽喜燒嗎？\n【開鍋組 EP10】收假前最後一晚，想一個人好好吃一鍋。\n可以。每人最低消費一鍋，一個人就是一整鍋。\n第一鍋由店員在桌邊幫你開，糖先下、和牛貼著糖煎；之後換你自己煮。\n白飯、時蔬、冷飲自己拿，整鍋都是你的，沒人跟你搶。\n還想問開鍋組什麼？留言，下一集回答你。\n\n想知道下一題答案，先追蹤一下。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #一個人吃飯 #北區美食 #關西風壽喜燒 #台中美食",
-  "tiktok": "一個人吃壽喜燒會怪嗎？一人一鍋剛剛好🍲 台中北區健行路 #台中壽喜燒 #一個人吃飯 #北區美食 #台中美食 #台中宵夜"
+  "ig": "一個人吃壽喜燒，會怪嗎？\n【開鍋組 EP10】收假前最後一晚，想一個人好好吃一鍋。\n可以。每人最低消費一鍋，一個人就是一整鍋。\n第一鍋由店員在桌邊幫你開，糖先下、肉貼著糖煎；之後換你自己煮。\n白飯、時蔬、冷飲自己拿，整鍋都是你的，沒人跟你搶。\n還想問開鍋組什麼？留言，下一集回答你。\n\n想知道下一題答案，先追蹤一下。\n📍台中市北區健行路837號\n每天 18:00 開門｜最後入座 00:30（週一也有開）\n📞訂位 04-2207-0068｜訂位連結在主頁\n#台中壽喜燒 #一個人吃飯 #北區美食 #關西風壽喜燒 #台中美食",
+  "tiktok": "一個人吃壽喜燒會怪嗎？【開鍋組 EP10】一人一鍋剛剛好🍲 台中北區健行路 #台中壽喜燒 #一個人吃飯 #北區美食 #台中美食 #台中宵夜"
  },
  "end_text": [
   "駒澤屋壽喜燒",
